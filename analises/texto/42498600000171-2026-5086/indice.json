@@ -1,0 +1,66 @@
+{
+ "id": "42498600000171-2026-5086",
+ "extraidoEm": "2026-11-30T19:31:38.227Z",
+ "pncpUrl": "https://pncp.gov.br/app/editais/42498600000171/2026/5086",
+ "documentos": [
+  {
+   "ordem": 1,
+   "arquivo": "01-SEI-147341752-Edital-de-Licitacao-NI-003-2026.txt",
+   "titulo": "SEI_147341752_Edital_de_Licitacao_NI_003_2026.pdf",
+   "tipo": "Edital",
+   "paginas": 22,
+   "caracteres": 81139
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02-SEI-146721114-Estudo-Tecnico-Preliminar-2.txt",
+   "titulo": "SEI_146721114_Estudo_Tecnico_Preliminar__2_.pdf",
+   "tipo": "Outros Documentos",
+   "paginas": 33,
+   "caracteres": 113249
+  },
+  {
+   "ordem": 3,
+   "arquivo": "03-SEI-147350157-Anexo-v-1.txt",
+   "titulo": "SEI_147350157_Anexo_v 1.pdf",
+   "tipo": "Outros Documentos",
+   "paginas": 3,
+   "caracteres": 2453
+  },
+  {
+   "ordem": 4,
+   "arquivo": "04-SEI-147348310-Anexo-VI-1-1.txt",
+   "titulo": "SEI_147348310_Anexo_VI____1___1_.pdf",
+   "tipo": "Outros Documentos",
+   "paginas": 5,
+   "caracteres": 3037
+  },
+  {
+   "ordem": 5,
+   "arquivo": "05-SEI-144713992-Anexo-IV-Documentacao-Exigida-para-Habilitacao.txt",
+   "titulo": "SEI_144713992_Anexo_IV___Documentacao_Exigida_para_Habilitacao__ 2.pdf",
+   "tipo": "Outros Documentos",
+   "paginas": 4,
+   "caracteres": 11923
+  },
+  {
+   "ordem": 6,
+   "arquivo": "06-Anexo-I-Termo-de-Referencia.txt",
+   "titulo": "Anexo_I_Termo_de_Referencia.pdf",
+   "tipo": "Outros Documentos",
+   "paginas": 39,
+   "caracteres": 129127
+  },
+  {
+   "ordem": 7,
+   "arquivo": "07-SEI-147342391-Minuta-de-Contrato.txt",
+   "titulo": "SEI_147342391_Minuta_de_Contrato.pdf",
+   "tipo": "Outros Documentos",
+   "paginas": 12,
+   "caracteres": 58893
+  }
+ ],
+ "totalPaginas": 118,
+ "totalCaracteres": 399821,
+ "comErro": 0
+}

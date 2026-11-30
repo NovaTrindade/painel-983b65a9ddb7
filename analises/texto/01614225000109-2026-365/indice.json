@@ -1,0 +1,26 @@
+{
+ "id": "01614225000109-2026-365",
+ "extraidoEm": "2026-11-30T19:31:42.464Z",
+ "pncpUrl": "https://pncp.gov.br/app/editais/01614225000109/2026/365",
+ "documentos": [
+  {
+   "ordem": 1,
+   "arquivo": "01a-EDITAL-PE-SRP-087-2026-OUTSOURCING.txt",
+   "titulo": "EDITAL PE SRP 087 - 2026 - OUTSOURCING.pdf",
+   "tipo": "Edital",
+   "paginas": 79,
+   "caracteres": 285984
+  },
+  {
+   "ordem": 1,
+   "arquivo": "01b-ESTUDO-TECNICO-PRELIMINAR-ETP.txt",
+   "titulo": "ESTUDO TÉCNICO PRELIMINAR - ETP.pdf",
+   "tipo": "Edital",
+   "paginas": 11,
+   "caracteres": 50693
+  }
+ ],
+ "totalPaginas": 90,
+ "totalCaracteres": 336677,
+ "comErro": 0
+}
