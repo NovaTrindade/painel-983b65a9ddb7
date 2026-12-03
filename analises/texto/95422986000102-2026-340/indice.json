@@ -1,0 +1,86 @@
+{
+ "id": "95422986000102-2026-340",
+ "extraidoEm": "2026-12-03T07:53:45.793Z",
+ "pncpUrl": "https://pncp.gov.br/app/editais/95422986000102/2026/340",
+ "documentos": [
+  {
+   "ordem": 1,
+   "arquivo": "01a-01-Edital-PE-123-2026.txt",
+   "titulo": "01 - Edital PE 123 - 2026.pdf",
+   "tipo": "Edital",
+   "paginas": 31,
+   "caracteres": 72893
+  },
+  {
+   "ordem": 1,
+   "arquivo": "01b-03-Anexo-I-Relacao-dos-Itens-da-Licitacao.txt",
+   "titulo": "03 - Anexo I - Relação dos Itens da Licitação.pdf",
+   "tipo": "Edital",
+   "paginas": 1,
+   "caracteres": 2282
+  },
+  {
+   "ordem": 1,
+   "arquivo": "01c-04-Anexo-II-Termo-de-Referencia.txt",
+   "titulo": "04 - Anexo II - Termo de Referência.pdf",
+   "tipo": "Edital",
+   "paginas": 132,
+   "caracteres": 268923
+  },
+  {
+   "ordem": 1,
+   "arquivo": "01d-05-Anexo-III-Documentos-para-habilitacao.txt",
+   "titulo": "05 - Anexo III - Documentos para habilitação.pdf",
+   "tipo": "Edital",
+   "paginas": 9,
+   "caracteres": 17574
+  },
+  {
+   "ordem": 1,
+   "arquivo": "01e-06-Anexo-IV-Minuta-de-Contrato.txt",
+   "titulo": "06 - Anexo IV - Minuta de Contrato.pdf",
+   "tipo": "Edital",
+   "paginas": 24,
+   "caracteres": 51452
+  },
+  {
+   "ordem": 1,
+   "arquivo": "01f-07-MODELO-DECLARACAO-DE-LIMITE-PARA-OBTENCAO-DOS-BENEFICIOS-.txt",
+   "titulo": "07 - MODELO DECLARAÇÃO DE LIMITE PARA OBTENÇÃO DOS BENEFÍCIOS DA LEI COMPLEMENTAR 123-2006.docx",
+   "tipo": "Edital",
+   "paginas": 0,
+   "caracteres": 1051,
+   "aviso": "DOCX sem paginação: citar por seção, não por página"
+  },
+  {
+   "ordem": 1,
+   "arquivo": "01g-08-MODELO-DECLARACAO-SUSTENTABILIDADE-AMBIENTAL.txt",
+   "titulo": "08 - MODELO DECLARAÇÃO SUSTENTABILIDADE AMBIENTAL.docx",
+   "tipo": "Edital",
+   "paginas": 0,
+   "caracteres": 1673,
+   "aviso": "DOCX sem paginação: citar por seção, não por página"
+  },
+  {
+   "ordem": 1,
+   "arquivo": "01h-09-MODELO-Indicacao-de-Preposto.txt",
+   "titulo": "09 - MODELO Indicação de Preposto.docx",
+   "tipo": "Edital",
+   "paginas": 0,
+   "caracteres": 1558,
+   "aviso": "DOCX sem paginação: citar por seção, não por página"
+  },
+  {
+   "ordem": 1,
+   "arquivo": "01i-10-Minuta-Termo-de-Confidencialidade-e-Nao-Divulgacao.txt",
+   "titulo": "10 - Minuta  Termo de Confidencialidade e Nao Divulgacao.docx",
+   "tipo": "Edital",
+   "paginas": 0,
+   "caracteres": 8956,
+   "aviso": "DOCX sem paginação: citar por seção, não por página"
+  }
+ ],
+ "totalPaginas": 197,
+ "totalCaracteres": 426362,
+ "comErro": 0
+}
