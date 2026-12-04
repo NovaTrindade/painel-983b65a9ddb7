@@ -1,0 +1,439 @@
+=== DOCUMENTO 2: 06 - ITEM_03___ESPECIFICACOES_TEC_WORKSTATION_CONSOLIDADO.pdf ===
+tipo: Edital | páginas: 10 | origem: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/339/arquivos/2
+
+--- [pag. PDF 1] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 1 de 10
+ESPECIFICAÇÕES TÉCNICAS
+ITEM DESCRIÇÃO
+03 WORKSTATION (64 GB DE RAM ECC / SSD DE 1 TB / GPU DE 16 GB)
+COM 2 MONITORES
+ITEM 03 - DESCRIÇÃO DOS REQUISITOS MÍNIMOS PARA WORKSTATION
+1. PROCESSADOR TIPO III
+a. Microcomputador com arquitetura x86 de 64 bits, de linha workstation (Intel ou AMD),
+com controlador de memória integrado com suporte a memória ECC. (Exigido)
+b. Quantidade mínima de núcleos físicos (reais): 16 (dezesseis). (Exigido)
+c. Quantidade mínima de threads: 20 (vinte). (Exigido)
+d. Frequência máxima (turbo) de, no mínimo, 5,3 GHz. (Exigido)
+e. Memória cache (L3 ou Smart Cache) de, no mínimo, 30 MB. (Exigido)
+f. Suporte ao conjunto de instruções AES (Advanced Encryption Standard) e à tecnologia de
+virtualização assistida por hardware (Intel VT-x/VT-d ou AMD-V). (Exigido)
+g. Unidade de processamento neural (NPU) integrada ao processador. Opcional
+h. O modelo do processador ofertado deverá ser explicitado na proposta de fornecimento.
+O processador deverá estar em linha de produção pelo seu fabricante e ter sido lançado
+a partir de outubro de 2023, inclusive. Não serão aceitos processadores descontinuados.
+(Exigido)
+i. Sistema de dissipação de calor (a ar ou líquido) dimensionado para a perfeita refrigeração
+do processador operando em sua capacidade máxima ininterruptamente, em ambiente
+não refrigerado, com controle de velocidade de acordo com a temperatura (rotação
+inteligente). (Exigido)
+j. A título meramente referencial, e sem caráter de indicação de marca, atendem aos
+requisitos deste tópico processadores como Intel Core i7-14700/14700K, Intel Core Ultra
+7 265/265K e Intel Core Ultra 9 285/285K, ou superiores.
+2. MEMÓRIA RAM TIPO III
+a. Memória SDRAM do tipo DDR5 com correção de erros (ECC) e frequência mínima de 4.800
+MT/s. (Exigido)
+b. Tamanho mínimo de 64 GB, em dois módulos idênticos de 32 GB ou em quatro módulos
+idênticos de 16 GB, operando em dual channel. (Exigido)
+c. Possuir, no mínimo, 4 (quatro) slots de memória, com suporte a expansão para, no
+mínimo, 128 GB. (Exigido)
+3. ARMAZENAMENTO TIPO III
+a. Unidade de armazenamento de estado sólido SSD (Solid State Drive) interna, padrão M.2,
+com memória flash NAND do tipo TLC ou superior. (Exigido)
+
+--- [pag. PDF 2] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 2 de 10
+b. Utilização do padrão NVMe com interface PCI Express Gen4 x4 ou superior e taxas
+sequenciais de, no mínimo, 5.000 MB/s para leitura e 4.000 MB/s para escrita,
+comprovadas por catálogo ou datasheet do fabricante do equipamento ou da unidade.
+(Exigido)
+c. Capacidade nominal de armazenamento em SSD de, no mínimo, 1 TB. (Exigido)
+d. Capacidade para instalação de, no mínimo, 1 (uma) unidade de armazenamento adicional
+interna (SSD M.2 ou disco SATA de 2,5" ou 3,5"), sem necessidade de adaptadores.
+(Exigido)
+e. Suporte à criptografia por hardware no padrão TCG Opal 2.0 (Self-Encrypting Drive).
+Opcional
+f. Suporte a RAID 0 e 1 nativo na controladora da placa-mãe. Opcional
+4. PLACA-MÃE TIPO III
+a. A placa-mãe deve prover suporte às especificações do respectivo equipamento para o
+processador, memória RAM, interface de vídeo e unidade de armazenamento. (Exigido)
+b. Chipset de linha workstation com suporte a memória ECC (por exemplo, Intel W680 ou
+W880, ou equivalente AMD), compatível com o processador ofertado e com todos os
+recursos exigidos nesta especificação. (Exigido)
+c. Suporte nativo a memória DDR5 e a barramento PCI Express Gen4 ou superior. Exigido
+d. Possuir, no mínimo, 2 (dois) slots M.2 NVMe PCIe 4.0 x4 ou superior destinados a
+unidades SSD (não computado o slot destinado à placa de rede sem fio). (Exigido)
+e. Possuir, no mínimo, 1 (um) slot PCI Express x16 (Gen4 ou superior) ocupado pela
+controladora de vídeo e, no mínimo, 1 (um) slot PCI Express adicional livre. (Exigido)
+f. Módulo de Plataforma Confiável (TPM) versão 2.0 ou superior, implementado em
+hardware (chip discreto ou integrado à placa-mãe). Não serão aceitas implementações
+exclusivamente por firmware. (Exigido)
+g. Sistema de detecção de intrusão de chassis, com acionador instalado no gabinete que
+permita a detecção de abertura, ainda que o equipamento esteja desligado da fonte de
+energia. (Exigido)
+h. Capacidade de inventário remoto de hardware e suporte aos padrões de gerenciamento
+WMI (Windows Management Instrumentation). (Exigido)
+i. Suporte a boot por dispositivo conectado à porta USB (exemplo: pendrive) e pela rede.
+(Exigido)
+j. A placa-mãe deverá ser projetada pelo fabricante do equipamento ou produzida sob sua
+especificação e exclusivamente para sua linha de produtos (regime ODM), não sendo
+aceitas placas de livre comercialização no mercado varejista. A comprovação poderá ser
+feita por catálogo, manual técnico ou declaração do fabricante. (Exigido)
+5. INTERFACE TIPO III
+a. Possuir, no mínimo, 01 (uma) interface RJ-45 Gigabit Ethernet (10/100/1000), nativa na
+placa-mãe, com autosense, full-duplex, configurável por software, suporte a Wake on
+LAN e PXE. (Exigido)
+b. Possuir, no mínimo, 6 (seis) interfaces USB integradas ao gabinete, das quais, no mínimo,
+4 (quatro) do padrão USB 3.2 (5 Gbps) ou superior e, no mínimo, 1 (uma) do tipo USB-C,
+padrão USB 3.2 Gen 2 (10 Gbps) ou superior, localizada na parte frontal do gabinete. Não
+será admitida a utilização de hubs ou adaptadores. (Exigido)
+
+--- [pag. PDF 3] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 3 de 10
+c. Possuir 2 (duas) ou mais interfaces USB-C. Opcional
+d. Possuir controladora de rede sem fio padrão IEEE 802.11ax (Wi-Fi 6) ou superior e
+Bluetooth 5.0 ou superior, integrados ao gabinete. Opcional
+e. Possuir conexão frontal universal para headset (microfone e fone de ouvido), sendo
+aceita interface do tipo combo, e, no mínimo, 1 (uma) saída de áudio (line-out) traseira.
+(Exigido)
+f. Não será aceita solução USB para as interfaces de conectividade. (Exigido)
+6. BIOS TIPO III – todos os itens exigidos, salvo os indicados como opcionais
+a. Suporte a UEFI Secure Boot, com interface de configuração gráfica.
+b. Suporte a Wake on LAN (WOL) nativo e a boot pela rede (PXE).
+c. Suporte a gerenciamento remoto de hardware fora de banda (out-of-band),
+independentemente do estado do sistema operacional, por meio da tecnologia Intel vPro
+Enterprise (AMT), AMD PRO com DASH ou equivalente.
+d. Total compatibilidade com ACPI (Advanced Configuration and Power Management
+Interface).
+e. Com suporte a plug-and-play e atualizável por software, tipo flash EPROM.
+f. Deve suportar atualizações remotas (via software de gerenciamento), atualizações do
+próprio BIOS em modo on-line (conectado à internet) ou por meio de utilitário do
+fabricante executado no sistema operacional.
+g. O fabricante do equipamento deverá desenvolver o BIOS ou possuir direitos de edição
+(copyright) sobre ele, com o fornecimento de atualizações sempre que necessário, seja
+para compatibilizar com novas versões do Sistema Operacional ou para corrigir qualquer
+problema verificado durante a vida útil do equipamento. Não serão aceitas soluções de
+BIOS de livre comercialização sem direitos de edição do fabricante do equipamento.
+h. Estar em conformidade com a especificação SMBIOS (System Management BIOS).
+i. Possuir suporte aos padrões de gerenciamento WMI (Windows Management
+Instrumentation).
+j. BIOS em português ou inglês, compatível com a especificação UEFI 2.x ou superior.
+k. Permitir iniciar o microcomputador a partir de uma imagem “.ISO” e/ou “.IMG” via
+dispositivos de armazenamento USB (pendrive).
+l. Permitir controle de permissões de acesso através de senhas, sendo uma para inicializar
+o computador e outra para alteração das configurações do BIOS.
+m. Permitir que a senha de acesso ao BIOS seja ativada e desativada via setup.
+n. Possuir sistema de controle de intrusão, compatível com o sensor de intrusão do
+gabinete, de forma a permitir a detecção de abertura do gabinete.
+o. Possuir funcionalidade que permita habilitar e desabilitar as interfaces USB,
+individualmente ou por grupo (frontais/traseiras).
+p. Possuir opção de restringir a utilização das portas USB para somente leitura, não sendo
+possível copiar dados do computador para dispositivos de armazenamento USB externos.
+Opcional
+q. Possuir campo não editável com o número de série do equipamento gravado em memória
+não volátil ou campo que permita inserir identificação customizada (identidade
+patrimonial com pelo menos 10 caracteres), capturáveis por aplicação de inventário (obs.:
+não será necessário o fornecimento do software de gerenciamento correspondente).
+r. Possuir sistema de diagnóstico de hardware executável a partir da UEFI ou do firmware
+do equipamento (por exemplo, por tecla de função durante o POST), independentemente
+
+--- [pag. PDF 4] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 4 de 10
+do sistema operacional, capaz de testar, no mínimo, a memória RAM e a unidade de
+armazenamento e de informar, em tela gráfica, o modelo do equipamento, o
+processador, a memória instalada e a versão do firmware.
+s. Possuir funcionalidade de desligamento do vídeo e do disco após tempo determinado no
+sistema operacional, com religamento por acionamento do teclado ou pela
+movimentação do mouse (função Suspend, Sleep ou Standby).
+t. O BIOS deve estar em conformidade com a normativa NIST 800-147 ou ISO/IEC 19678,
+baseado nos padrões de mercado, de maneira a usar métodos de criptografia robusta
+para verificar a integridade do BIOS antes de passar o controle de execução a ele.
+u. Deve possuir ferramenta que possibilite realizar a formatação definitiva dos dispositivos
+de armazenamento conectados ao equipamento, desenvolvida de acordo com o padrão
+de segurança NIST 800-88 ou ISO/IEC 27040, disponível no BIOS ou disponibilizada
+gratuitamente pelo fabricante do equipamento. Essa exigência deverá ser comprovada
+pela apresentação de link ou catálogo público que demonstre a existência e a operação
+desta ferramenta.
+v. O BIOS deverá ser resiliente a ataques, protegendo contra modificações não autorizadas
+de componentes críticos como o firmware e o BIOS, recuperando-se de eventuais ataques
+ou falhas de atualização a partir de cópia íntegra armazenada em área segura (NIST 800-
+193 ou mecanismo equivalente). Opcional
+w. Possuir recurso para recuperação do ambiente Windows original de fábrica (não
+considerando dados do usuário), por meio de recurso nativo do BIOS com conexão à
+internet, de partição de recuperação ou de mídia/imagem de recuperação disponibilizada
+gratuitamente pelo fabricante.
+x. O fabricante do equipamento deverá ser membro do Unified Extensible Firmware
+Interface Forum, em qualquer categoria, comprovado em https://uefi.org/members. O
+fabricante do equipamento ou o mantenedor do BIOS deverá possuir processo formal e
+público para reportar falhas e brechas de segurança identificadas, comprovado em
+https://uefi.org/security ou na página pública de resposta a incidentes de segurança
+(PSIRT) do fabricante.
+7. SISTEMA OPERACIONAL TIPO III – todos os itens exigidos
+a. Possuir instalado e licenciado o sistema operacional Microsoft® Windows 11 Professional
+64 bits, para uso corporativo, em Português do Brasil (PT-BR), na modalidade OEM, com
+a respectiva chave de ativação gravada na memória flash do BIOS, reconhecida
+automaticamente na instalação do Sistema Operacional e acompanhado da respectiva
+documentação. Suportar as atualizações do Microsoft® Windows 11 Professional 64 bits,
+conforme ciclo de atualização do fabricante.
+b. A imagem do sistema operacional instalado no microcomputador deve permitir a ativação
+do sistema operacional através da leitura da chave armazenada no BIOS.
+c. O fabricante deve disponibilizar website para download gratuito de todos os drivers de
+dispositivos, BIOS e firmwares para o microcomputador ofertado, incluindo correções e
+atualizações.
+d. O equipamento deverá ser fornecido com imagem padronizada e funcional do ambiente
+de trabalho do CONTRATANTE, incluídas cópias de todos os drivers do equipamento. O
+serviço de replicação de imagem completa do equipamento deverá ser prestado pela
+CONTRATADA. O prazo para criação e validação da imagem matriz será acrescido ao prazo
+total de entrega dos equipamentos. As despesas de transporte, seguros e embalagens,
+
+--- [pag. PDF 5] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 5 de 10
+referentes à entrega e à devolução do equipamento matriz correrão por conta da
+CONTRATADA.
+8. CONTROLADORA DE VÍDEO TIPO III
+a. Controladora de vídeo dedicada (off-board), de linha profissional para workstation,
+instalada em fábrica pelo fabricante do equipamento. (Exigido)
+b. Memória de vídeo dedicada de, no mínimo, 16 GB, do tipo GDDR6 ou superior. (Exigido)
+c. O modelo da controladora de vídeo ofertada deverá ser explicitado na proposta de
+fornecimento. A controladora deverá estar em linha de produção pelo seu fabricante e
+ter sido lançada a partir de janeiro de 2023, inclusive. Não serão aceitas controladoras
+descontinuadas ou de gerações anteriores. (Exigido)
+d. Desempenho mínimo de 19.000 (dezenove mil) pontos no índice PassMark G3D Mark,
+tendo como referência a listagem do sítio https://www.videocardbenchmark.net juntada
+ao processo. (Exigido)
+e. Suporte à plataforma de computação paralela NVIDIA CUDA ou equivalente, conforme
+justificativa técnica constante do Estudo Técnico Preliminar (softwares utilizados que
+dependem dessa plataforma). (Exigido)
+f. Suporte a traçado de raios (ray tracing) acelerado por hardware e aos padrões DirectX 12
+Ultimate, OpenGL 4.6 e Vulkan 1.3, ou versões superiores, com drivers de linha
+corporativa do fabricante da controladora, compatíveis com o Windows 11 64 bits.
+(Exigido)
+g. Possuir, no mínimo, 4 (quatro) saídas de vídeo digitais nativas do tipo DisplayPort 1.4a ou
+superior, sendo aceitas saídas mini-DisplayPort desde que fornecidos os respectivos
+adaptadores ou cabos para DisplayPort, em quantidade suficiente para a conexão dos
+monitores do conjunto. (Exigido)
+h. Suporte à utilização simultânea de, no mínimo, 4 (quatro) monitores, sendo ao menos 2
+(dois) com resolução 4K (3840x2160) a 60 Hz, com opções para imagem duplicada e
+extensão da área de trabalho. (Exigido)
+i. Possuir certificação ISV (Independent Software Vendor) para as principais aplicações de
+CAD, BIM, geoprocessamento e renderização, comprovada no sítio do fabricante do
+equipamento ou da controladora. (Exigido)
+j. A título meramente referencial, e sem caráter de indicação de marca ou modelo, atendem
+aos requisitos deste tópico controladoras como NVIDIA RTX 4000 Ada Generation, NVIDIA
+RTX PRO 2000 Blackwell e NVIDIA RTX PRO 4000 Blackwell, ou superiores.
+9. TECLADO TIPO III
+a. Possuir teclado padrão ABNT-2, com teclado numérico integrado, ajuste de inclinação e
+conexão USB com fio, integralmente compatível com o computador ofertado. (Exigido)
+b. A impressão sobre as teclas deverá ser do tipo permanente, não podendo apresentar
+desgaste por abrasão ou uso prolongado. (Exigido)
+c. Resistente a pequenos derramamentos de líquidos. Opcional
+d. Teclado do mesmo fabricante do equipamento ou fornecido em regime OEM com a
+logomarca do fabricante do microcomputador impressa, mantendo os padrões de cores
+do gabinete, visando à padronização do parque tecnológico. (Exigido)
+
+--- [pag. PDF 6] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 6 de 10
+10. MOUSE TIPO III
+a. Possuir mouse com tecnologia óptica ou laser, de conformação ambidestra (simétrico),
+com botões esquerdo, direito e scroll central (próprio para rolagem) e conexão USB,
+compatível com o computador ofertado. (Exigido)
+b. Deve ser acompanhado de mouse pad com superfície adequada para operação. Exigido
+c. Resolução mínima de 1.000 dpi. (Exigido)
+d. Mouse do mesmo fabricante do equipamento ou fornecido em regime OEM com a
+logomarca do fabricante do microcomputador impressa, mantendo os padrões de cores
+do gabinete, visando à padronização do parque tecnológico. (Exigido)
+11. GABINETE E FONTE DE ALIMENTAÇÃO TIPO III
+a. Gabinete no formato torre (tower), que permita refrigeração adequada para cargas
+contínuas de processamento. (Exigido)
+b. O gabinete do equipamento deve ter apresentação discreta, para uso corporativo. Não
+deve possuir cantos, arestas ou bordas cortantes. Não deve possuir “efeitos” de
+iluminação ou transparências. (Exigido)
+c. Permitir a abertura do gabinete e a remoção dos componentes (memória, unidades de
+armazenamento e placas de expansão) sem utilização de ferramentas (funcionalidade
+tool less), sendo aceitos parafusos recartilhados para a abertura do gabinete e parafusos
+para a fixação de unidades M.2. (Exigido)
+d. Possuir sistema de refrigeração adequado ao processador, à controladora de vídeo e
+demais componentes internos, dimensionado para garantir a temperatura de
+funcionamento e a vida útil dos componentes em operação contínua na capacidade
+máxima, em ambiente não refrigerado. (Exigido)
+e. Possuir chave liga/desliga (do tipo botão ou touch) e luz de indicação de computador
+ligado, na parte frontal do gabinete. (Exigido)
+f. Possuir luz de indicação de atividade da unidade de armazenamento na parte frontal do
+gabinete. Opcional
+g. Possuir alto-falante integrado ao gabinete ou à placa-mãe, interno ao gabinete, com
+capacidade de reproduzir os sons do sistema e áudios provenientes de arquivos, mídias e
+internet. (Exigido)
+h. Possuir fonte de alimentação interna, com tensão de entrada CA de 100 a 240 V, 50-60
+Hz, com seleção automática e PFC ativo, potência nominal de, no mínimo, 500 W,
+dimensionada pelo fabricante para suportar a configuração ofertada sem gargalos, com
+eficiência mínima de 90% (certificação 80 PLUS Gold ou superior), e acompanhada de
+cabo de alimentação no padrão NBR 14136. (Exigido)
+i. Apresentar baixo nível de ruído, conforme a NBR 10152, a ISO 7779 ou a ISO 9296.
+(Exigido)
+j. Possuir sistema de alerta primário, speaker (beep) interno, com capacidade de reproduzir
+os sons de alerta e alarmes gerados por problemas de inicialização, podendo o speaker
+(beep) estar integrado à placa-mãe. (Exigido)
+k. Possuir sensor de intrusão integrado, capaz de detectar a intrusão por abertura indevida
+do gabinete. (Exigido)
+l. Ser compatível com instalação de solução de segurança física padrão Kensington
+(anilha/abertura) ou similar. (Exigido)
+
+--- [pag. PDF 7] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 7 de 10
+m. Deverá possuir certificação EPEAT (Electronic Product Environmental Assessment Tool),
+em qualquer categoria, ou certificação ENERGY STAR, ou Rótulo Ecológico de acordo com
+as normas brasileiras ABNT NBR ISO 14020 e ABNT NBR ISO 14024, ou equivalentes, ou
+superiores. (Exigido)
+12. MONITOR DE VÍDEO TIPO III
+a. Quantidade de monitores de vídeo por workstation: 02 (dois) monitores.
+b. Possuir monitor de vídeo com tecnologia LED (LCD iluminada por LED), tela plana com
+dimensão de, no mínimo, 27 polegadas, formato widescreen (16:9), painel IPS ou de
+tecnologia equivalente com ângulo de visão de 178°/178°, com tratamento antirreflexo.
+(Exigido)
+c. Possuir resolução nativa de, no mínimo, 1920x1080 (Full HD), suporte mínimo a 16
+milhões de cores, brilho de, no mínimo, 250 cd/m² e tempo de resposta máximo de 8
+ms. (Exigido)
+d. Possuir resolução nativa de 2560x1440 (QHD) ou superior. Opcional
+e. Possuir taxa de atualização de, no mínimo, 60 Hz. (Exigido)
+f. Possuir taxa de atualização de 100 Hz ou superior. Opcional
+g. Possuir, no mínimo, 2 (duas) entradas de vídeo digitais nativas, sendo 1 (uma)
+DisplayPort e 1 (uma) HDMI, acompanhadas dos respectivos cabos para conexão à
+controladora de vídeo ofertada, sem utilização de adaptadores além dos fornecidos com
+a própria controladora. (Exigido)
+h. Possuir entrada USB-C com função DisplayPort (DP Alt Mode) e hub USB integrado com,
+no mínimo, 4 (quatro) portas USB 3.2 para downstream, sendo 1 (uma) USB-C com
+power delivery de, no mínimo, 15 W. Opcional
+i. Possuir chave liga/desliga (botão ou touch), luz de indicação de estado e controles
+digitais de brilho, contraste e posicionamento, com menu OSD (em português ou inglês).
+(Exigido)
+j. O monitor deverá possuir base com regulagem de inclinação, giro horizontal (swivel),
+rotação/pivô (retrato/paisagem) e ajuste de altura de, no mínimo, 100 mm. (Exigido)
+k. Ser compatível com o padrão de fixação VESA (100 x 100 mm). (Exigido)
+l. Fonte de alimentação do monitor interna ou externa, com tensão de entrada bivolt
+automática, 100 a 240 VAC, e faixa de frequência de 50 a 60 Hz automática,
+acompanhada de cabo de alimentação no padrão NBR 14136. (Exigido)
+m. Deverá possuir solução de software do fabricante do monitor que permita configuração
+e ajustes de brilho, contraste e cor e salvar configurações pré-definidas, disponível para
+download no site do fabricante, ou recursos equivalentes acessíveis pelo menu OSD do
+monitor. (Exigido)
+n. O monitor deverá possuir certificação EPEAT (Electronic Product Environmental
+Assessment Tool), ou certificação ENERGY STAR, ou Rótulo Ecológico de acordo com as
+normas brasileiras ABNT NBR ISO 14020 e ABNT NBR ISO 14024, ou equivalentes, ou
+superiores. Exigido
+o. Possuir certificação TCO Certified. Opcional
+p. Possuir tecnologia de conforto visual (Eye Comfort/Flicker Free) e de baixa emissão de
+luz azul (Low Blue Light), comprovada por certificado TÜV Rheinland
+(https://www.certipedia.com), TCO, Eyesafe ou documentação oficial do fabricante.
+Opcional
+
+--- [pag. PDF 8] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 8 de 10
+q. O monitor deverá ser predominantemente da mesma cor do conjunto ofertado e deverá
+possuir todos os cabos e acessórios para interconexão com o equipamento ofertado.
+(Exigido)
+r. O monitor poderá ser da mesma marca do fabricante do microcomputador ofertado,
+produzido em regime ODM para esse fabricante, ou de outro fabricante, desde que: (i) a
+garantia do monitor tenha o mesmo prazo e as mesmas condições de atendimento on-
+site exigidas para a workstation; e (ii) a abertura de chamados de todo o conjunto seja
+realizada por canal único, sob responsabilidade da CONTRATADA ou do fabricante da
+workstation. (Exigido)
+13. GARANTIA E ASSISTÊNCIA TÉCNICA TIPO III
+a. Os equipamentos devem possuir garantia técnica do fabricante por período de, no
+mínimo, 60 (sessenta) meses, com cobertura de assistência técnica on-site para todas as
+regiões do país, a ser prestada pelo vencedor do certame. Caso o vencedor do certame
+seja, também, o fabricante dos equipamentos, os serviços relacionados à garantia e à
+assistência técnica poderão ser executados por sua rede credenciada, permanecendo a
+licitante vencedora totalmente responsável por tais serviços. (Exigido)
+b. A garantia deverá abranger todo o conjunto (workstation, monitores, teclado, mouse,
+componentes e acessórios, inclusive a controladora de vídeo), com reposição de peças,
+mão de obra e atendimento on-site, e possuir canal único para abertura de chamados
+(telefone 0800, e-mail ou portal web). (Exigido)
+c. O fabricante ou a CONTRATADA deverá disponibilizar recurso em website para abertura
+e acompanhamento de chamados e/ou consulta da garantia a partir do número de série
+do equipamento. (Exigido)
+d. Em caso de substituição de unidade de armazenamento defeituosa durante a garantia, a
+unidade substituída permanecerá em posse do CONTRATANTE, para preservação dos
+dados. Opcional
+14. ACESSÓRIOS E CARACTERÍSTICAS GERAIS TIPO III
+a. Quando não especificadas exceções, não serão admitidos equipamentos modificados
+através de adaptadores, frisagens, usinagens em geral, furações, emprego de adesivos,
+fitas adesivas ou qualquer outro procedimento ou emprego de materiais inadequados
+que adaptem forçadamente o equipamento ou suas partes que sejam fisicamente ou
+logicamente incompatíveis. (Exigido)
+b. Todos os equipamentos a serem entregues deverão ser idênticos, ou seja, todos os
+componentes externos e internos devem ser dos mesmos modelos e marcas constantes
+na proposta comercial e utilizados nos equipamentos enviados para avaliação e/ou
+homologação. Caso o componente não mais se encontre disponível no mercado, admite-
+se substituição por componente com qualidade e características idênticas ou superiores,
+desde que aceito pelo CONTRATANTE, mediante nova homologação. (Exigido)
+c. Deverão ser entregues todos os cabos, drivers e manuais necessários à sua instalação,
+bem como à de seus componentes. Todos os cabos necessários ao funcionamento dos
+equipamentos deverão ser fornecidos, com comprimento de, no mínimo, 1,50 m (um
+metro e cinquenta centímetros). (Exigido)
+
+--- [pag. PDF 9] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 9 de 10
+d. Cada equipamento deverá ser acompanhado de 01 (um) cabo de aço com trava/lacre do
+padrão Kensington ou similar, do tipo chave/segredo. Todos os cabos de aço com
+trava/lacre devem ser fornecidos com o mesmo segredo/chave, para cada aquisição
+efetuada. Opcional
+e. O gabinete deve possuir pés de borracha ou base antiderrapante. (Exigido)
+f. Todos os equipamentos deverão ser entregues devidamente acondicionados em
+embalagens individuais adequadas, de forma a garantir a máxima proteção durante o
+transporte e a armazenagem. (Exigido)
+15. RESPONSABILIDADE AMBIENTAL E CONFORMIDADE TIPO III
+a. Comprovar a eficiência energética do equipamento mediante apresentação de certificado
+emitido por instituições públicas ou privadas. (Exigido)
+b. Demonstrar (mediante apresentação de catálogos, especificações, manuais etc.) que os
+equipamentos fornecidos, periféricos, acessórios e componentes da instalação não
+contêm substâncias perigosas como mercúrio (Hg), chumbo (Pb), cromo hexavalente
+(Cr(VI)), cádmio (Cd), bifenilpolibromados (PBBs) e éteres difenilpolibromados (PBDEs)
+em concentração acima da recomendada pela diretiva RoHS (Restriction of Certain
+Hazardous Substances). (Exigido)
+c. Comprovar que o equipamento está em conformidade com a norma IEC 60950 ou IEC
+62368-1, ou similar, emitida por instituição acreditada pelo INMETRO ou internacional
+equivalente, para segurança do usuário contra incidentes elétricos e combustão dos
+materiais elétricos. (Exigido)
+d. Todos os resíduos sólidos gerados pelos produtos fornecidos que necessitem de
+destinação ambientalmente adequada (incluindo embalagens vazias) deverão ter seu
+descarte adequado, obedecendo aos procedimentos de logística reversa, em
+atendimento à Lei nº 12.305/2010 (arts. 31 a 33) e ao Decreto nº 10.936/2022 (arts. 12 a
+20). A comprovação poderá ser feita por associação do fabricante a entidade gestora de
+logística reversa de eletroeletrônicos (ex.: Green Eletron, ABREE) ou por declaração do
+fabricante que descreva seu sistema próprio de logística reversa. (Exigido)
+e. O equipamento deverá possuir certificação ENERGY STAR, comprovada através do site
+https://www.energystar.gov, OU relatório de ensaio de eficiência energética emitido por
+laboratório acreditado pelo INMETRO (ABNT NBR ISO/IEC 17025), OU comprovação de
+conformidade com o Anexo E da Portaria INMETRO nº 170/2012 ou com a Portaria
+INMETRO nº 304/2023, conforme a norma vigente. (Exigido)
+f. O modelo de desktop ofertado deverá constar na lista de compatibilidade da Microsoft
+(Windows Compatible Products List/HCL). A comprovação será efetuada por consulta ao
+portal da Microsoft ou pela apresentação do documento “Hardware Compatibility Test
+Report” emitido para a versão do sistema operacional que o acompanha. (Exigido)
+g. Drivers do equipamento disponibilizados em pacotes que permitam distribuição
+corporativa automatizada (ex.: catálogo de atualizações de terceiros do Microsoft
+Configuration Manager – SCCM, Microsoft Intune ou ferramenta própria do fabricante).
+Opcional
+h. O fabricante deverá possuir certificação ISO 9001 e ISO 14001. Opcional
+i. O fabricante do equipamento deverá ser membro da RBA (Responsible Business Alliance),
+comprovado em http://www.responsiblebusiness.org/about/members/, ou possuir
+certificação ISO 45001 vigente. Opcional
+
+--- [pag. PDF 10] ---
+Especificações Técnicas – Workstation
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 10 de 10
+j. O FABRICANTE deve constar como membro do Forum of Incident Response and Security
+Teams (FIRST), confirmado via consulta ao site https://www.first.org/members/teams/,
+ou membro dos Computer Security Incident Response Teams (CSIRTs) brasileiros do
+CERT.br, comprovado via declaração, ou possuir certificação ISO/IEC 27001 vigente, ou
+declarar canal público e formal de reporte de vulnerabilidades de segurança (PSIRT). A
+CONTRATADA deverá disponibilizar um ou mais contatos para tratativas sobre
+vulnerabilidades de segurança. (Exigido)

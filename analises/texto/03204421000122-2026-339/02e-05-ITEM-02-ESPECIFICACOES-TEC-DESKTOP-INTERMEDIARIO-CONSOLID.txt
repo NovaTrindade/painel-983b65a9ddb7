@@ -1,0 +1,426 @@
+=== DOCUMENTO 2: 05 - ITEM_02___ESPECIFICACOES_TEC_DESKTOP_INTERMEDIARIO_CONSOLIDADO.pdf ===
+tipo: Edital | páginas: 9 | origem: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/339/arquivos/2
+
+--- [pag. PDF 1] ---
+Especificações Técnicas – Desktop Intermediário
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 1 de 9
+ESPECIFICAÇÕES TÉCNICAS
+ITEM DESCRIÇÃO
+02 DESKTOP INTERMEDIÁRIO (32 GB DE RAM / SSD DE 512
+GB) COM MONITOR
+ITEM 02 - DESCRIÇÃO DOS REQUISITOS MÍNIMOS PARA DESKTOP INTERMEDIÁRIO
+1. PROCESSADOR TIPO II
+a. Microcomputador com arquitetura x86 corporativa (Intel ou AMD), com suporte a 32 e
+64 bits, utilização de sistemas operacionais de 64 bits e controlador de memória
+integrado. (Exigido)
+b. Processamento gráfico integrado ao processador. (Opcional)
+c. Quantidade mínima de núcleos físicos (reais): 8 (oito). (Exigido)
+d. Quantidade mínima de threads: 16 (dezesseis). (Exigido)
+e. Tecnologia de ajuste dinâmico do consumo de energia através do controle do clock do
+processador com base na utilização da CPU. (Exigido)
+f. Sistema de dissipação de calor dimensionado para a perfeita refrigeração do processador,
+considerando que este esteja operando em sua capacidade máxima ininterruptamente,
+em ambiente não refrigerado, e sistema de arrefecimento (cooler) com controle de
+velocidade de acordo com a temperatura (rotação inteligente). Exigido
+g. Suporte ao conjunto de instruções AES (Advanced Encryption Standard) para criptografia
+de dados, ou superior. (Exigido)
+h. Suporte à tecnologia de virtualização assistida por hardware (Intel VT-x ou AMD-V).
+(Exigido)
+i. O modelo do processador ofertado deverá ser explicitado na proposta de fornecimento.
+O processador deverá estar em linha de produção pelo seu fabricante e ter sido lançado
+a partir de janeiro de 2024, inclusive. Não serão aceitos processadores descontinuados.
+(Exigido)
+j. TDP (Thermal Design Power) ou PBP (Processor Base Power) de, no máximo, 65 W.
+(Exigido)
+k. A título meramente referencial, e sem caráter de indicação de marca, atendem aos
+requisitos deste tópico processadores como Intel Core i7-14700/14700F, Intel Core Ultra
+7 265/265T e AMD Ryzen 7 PRO 8700G/8700GE, ou superiores.
+2. MEMÓRIA RAM TIPO II
+a. Memória SDRAM do tipo DDR5 com frequência mínima de 4.800 MT/s. (Exigido)
+b. Tamanho mínimo de 32 GB, em módulo único ou em dois módulos idênticos (dual
+channel). (Exigido)
+c. Possuir, no mínimo, 2 (dois) slots de memória, com suporte a expansão para, no mínimo,
+64 GB. (Exigido)
+3. ARMAZENAMENTO TIPO II
+a. Unidade de armazenamento de estado sólido SSD (Solid State Drive) interna, padrão M.2,
+com memória flash NAND do tipo TLC ou QLC, ou superior. (Exigido)
+
+--- [pag. PDF 2] ---
+Especificações Técnicas – Desktop Intermediário
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 2 de 9
+b. Utilização do padrão NVMe com interface PCI Express Gen3 x4 ou superior e taxas
+sequenciais de, no mínimo, 2.000 MB/s para leitura e 1.000 MB/s para escrita,
+comprovadas por catálogo ou datasheet do fabricante do equipamento ou da unidade.
+(Exigido)
+c. Capacidade nominal de armazenamento em SSD de, no mínimo, 512 GB. (Exigido)
+d. Suporte à criptografia por hardware no padrão TCG Opal 2.0 (Self-Encrypting Drive).
+(Opcional)
+e. Capacidade para instalação de unidade de armazenamento adicional interna (SSD M.2,
+SSD ou HDD SATA). (Opcional)
+4. PLACA-MÃE TIPO II
+a. A placa-mãe deve prover suporte às especificações do respectivo equipamento para o
+processador, memória RAM, interface de vídeo e unidade de armazenamento. (Exigido)
+b. Suporte ao Módulo de Plataforma Confiável (TPM), versão 2.0 ou superior, compatível
+com os requisitos do Microsoft Windows 11. Serão aceitas as formas de implementação
+discreta, integrada à placa-mãe ou integrada ao processador (firmware). (Exigido)
+c. Sistema de detecção de intrusão de chassis, com acionador instalado no gabinete que
+permita a detecção de abertura, ainda que o equipamento esteja desligado da fonte de
+energia. (Exigido)
+d. Capacidade de inventário remoto de hardware. (Exigido)
+e. Suporte a gerenciamento de energia EnergyStar EPA, APM/ACPI BIOS v1.0 ou superior.
+(Exigido)
+f. Suporte a boot por dispositivo conectado à porta USB (exemplo: pendrive) e pela rede.
+(Exigido)
+g. Suporte aos padrões de gerenciamento WMI (Windows Management Instrumentation).
+(Exigido)
+h. A placa-mãe deverá ser projetada pelo fabricante do equipamento ou produzida sob sua
+especificação e exclusivamente para sua linha de produtos (regime ODM), não sendo
+aceitas placas de livre comercialização no mercado varejista. A comprovação poderá ser
+feita por catálogo, manual técnico ou declaração do fabricante. (Exigido)
+i. Possuir, no mínimo, 1 (um) slot M.2 com suporte a unidade SSD NVMe PCIe. (Exigido)
+j. Chipset compatível com o processador ofertado e com todos os recursos exigidos nesta
+especificação. (Exigido)
+5. INTERFACE TIPO II
+a. Possuir, no mínimo, 01 (uma) interface de vídeo digital (HDMI ou DisplayPort) e 01 (uma)
+interface de vídeo analógica (VGA) ou, alternativamente, 02 (duas) interfaces de vídeo
+digital (HDMI ou DisplayPort) com o fornecimento obrigatório, nesse caso, do respectivo
+conversor para o padrão VGA; compatíveis com as interfaces disponíveis nos monitores
+ofertados, de forma a possibilitar a utilização de, no mínimo, 02 (dois) monitores
+simultâneos, com opções para imagem duplicada e extensão da área de trabalho.
+(Exigido)
+b. Possuir, no mínimo, 02 (duas) interfaces USB frontais, podendo ser ambas do tipo USB
+3.0 Tipo A (padrão) ou superiores, ou uma USB 3.0 Tipo A (padrão) ou superior e uma USB
+3.0 Tipo C ou superior; e, na parte traseira, 04 (quatro) interfaces de, no mínimo, USB 2.0
+Tipo A (padrão) ou superiores, não sendo permitida a utilização de hubs. (Exigido)
+c. Possuir, no mínimo, 01 (uma) interface compatível com a unidade de armazenamento
+ofertada (M.2 PCI Express NVMe ou SATA 3, 6 Gbps, ou superior). (Exigido)
+
+--- [pag. PDF 3] ---
+Especificações Técnicas – Desktop Intermediário
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 3 de 9
+d. Possuir, no mínimo, 01 (uma) interface RJ-45 Gigabit Ethernet (10/100/1000), com
+autosense, full-duplex, configurável por software, suporte aos padrões PXE 2.0. (Exigido)
+e. Controladora de rede sem fio com suporte ao padrão IEEE 802.11ac (Wi-Fi 5) ou superior,
+integrada ao gabinete, com antena interna ou externa. (Exigido)
+f. Possuir Bluetooth versão 5.0 ou superior integrado. (Opcional)
+g. Possuir interfaces para áudio estéreo de 16 bits (mic-in e line-out), sendo pelo menos 01
+(uma) mic-in e 01 (uma) line-out na parte frontal do gabinete, podendo ser do tipo
+combo. (Exigido)
+h. Não será aceita solução USB para as interfaces de conectividade. (Exigido)
+6. BIOS TIPO II – todos os itens exigidos, salvo os indicados como opcionais
+a. Total compatibilidade com ACPI (Advanced Configuration and Power Management
+Interface).
+b. Com suporte a plug-and-play e atualizável por software, tipo flash EPROM.
+c. Deve suportar atualizações remotas (via software de gerenciamento), atualizações do
+próprio BIOS em modo on-line (conectado à internet) ou por meio de utilitário do
+fabricante executado no sistema operacional.
+d. O fabricante do equipamento deverá desenvolver o BIOS ou possuir direitos de edição
+(copyright) sobre ele, com o fornecimento de atualizações sempre que necessário, seja
+para compatibilizar com novas versões do Sistema Operacional ou para corrigir qualquer
+problema verificado durante a vida útil do equipamento. Não serão aceitas soluções de
+BIOS de livre comercialização sem direitos de edição do fabricante do equipamento.
+e. Estar em conformidade com a especificação SMBIOS (System Management BIOS).
+f. Possuir suporte aos padrões de gerenciamento WMI (Windows Management
+Instrumentation).
+g. BIOS em português ou inglês, compatível com a especificação UEFI 2.x ou superior.
+h. Permitir iniciar o microcomputador a partir de uma imagem “.ISO” e/ou “.IMG” via
+dispositivos de armazenamento USB (pendrive).
+i. Permitir controle de permissões de acesso através de senhas, sendo uma para inicializar
+o computador e outra para alteração das configurações do BIOS.
+j. Permitir que a senha de acesso ao BIOS seja ativada e desativada via setup.
+k. Possuir sistema de controle de intrusão, compatível com o sensor de intrusão do
+gabinete, de forma a permitir a detecção de abertura do gabinete.
+l. Possuir funcionalidade que permita habilitar e desabilitar as interfaces USB,
+individualmente ou por grupo (frontais/traseiras).
+m. Possuir opção de restringir a utilização das portas USB para somente leitura, não sendo
+possível copiar dados do computador para dispositivos de armazenamento USB externos.
+(Opcional)
+n. Possuir campo não editável com o número de série do equipamento gravado em memória
+não volátil ou campo que permita inserir identificação customizada (identidade
+patrimonial com pelo menos 10 caracteres), capturáveis por aplicação de inventário (obs.:
+não será necessário o fornecimento do software de gerenciamento correspondente).
+o. Possuir sistema de diagnóstico de hardware executável a partir da UEFI ou do firmware
+do equipamento (por exemplo, por tecla de função durante o POST), independentemente
+do sistema operacional, capaz de testar, no mínimo, a memória RAM e a unidade de
+armazenamento e de informar, em tela gráfica, o modelo do equipamento, o
+processador, a memória instalada e a versão do firmware.
+
+--- [pag. PDF 4] ---
+Especificações Técnicas – Desktop Intermediário
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 4 de 9
+p. Possuir funcionalidade de desligamento do vídeo e do disco após tempo determinado no
+sistema operacional, com religamento por acionamento do teclado ou pela
+movimentação do mouse (função Suspend, Sleep ou Standby).
+q. O BIOS deve estar em conformidade com a normativa NIST 800-147 ou ISO/IEC 19678,
+baseado nos padrões de mercado, de maneira a usar métodos de criptografia robusta
+para verificar a integridade do BIOS antes de passar o controle de execução a ele.
+r. Deve possuir ferramenta que possibilite realizar a formatação definitiva dos dispositivos
+de armazenamento conectados ao equipamento, desenvolvida de acordo com o padrão
+de segurança NIST 800-88 ou ISO/IEC 27040, disponível no BIOS ou disponibilizada
+gratuitamente pelo fabricante do equipamento. Essa exigência deverá ser comprovada
+pela apresentação de link ou catálogo público que demonstre a existência e a operação
+desta ferramenta.
+s. O BIOS deverá ser resiliente a ataques, protegendo contra modificações não autorizadas
+de componentes críticos como o firmware e o BIOS, recuperando-se de eventuais ataques
+ou falhas de atualização a partir de cópia íntegra armazenada em área segura (NIST 800-
+193 ou mecanismo equivalente). (Opcional)
+t. Possuir recurso para recuperação do ambiente Windows original de fábrica (não
+considerando dados do usuário), por meio de recurso nativo do BIOS com conexão à
+internet, de partição de recuperação ou de mídia/imagem de recuperação disponibilizada
+gratuitamente pelo fabricante.
+u. O fabricante do equipamento deverá ser membro do Unified Extensible Firmware
+Interface Forum, em qualquer categoria, comprovado em https://uefi.org/members. O
+fabricante do equipamento ou o mantenedor do BIOS deverá possuir processo formal e
+público para reportar falhas e brechas de segurança identificadas, comprovado em
+https://uefi.org/security ou na página pública de resposta a incidentes de segurança
+(PSIRT) do fabricante.
+7. SISTEMA OPERACIONAL TIPO II – todos os itens exigidos
+a. Possuir instalado e licenciado o sistema operacional Microsoft® Windows 11 Professional
+64 bits, para uso corporativo, em Português do Brasil (PT-BR), na modalidade OEM, com
+a respectiva chave de ativação gravada na memória flash do BIOS, reconhecida
+automaticamente na instalação do Sistema Operacional e acompanhado da respectiva
+documentação. Suportar as atualizações do Microsoft® Windows 11 Professional 64 bits,
+conforme ciclo de atualização do fabricante.
+b. A imagem do sistema operacional instalado no microcomputador deve permitir a ativação
+do sistema operacional através da leitura da chave armazenada no BIOS.
+c. O fabricante deve disponibilizar website para download gratuito de todos os drivers de
+dispositivos, BIOS e firmwares para o microcomputador ofertado, incluindo correções e
+atualizações.
+d. O equipamento deverá ser fornecido com imagem padronizada e funcional do ambiente
+de trabalho do CONTRATANTE. O serviço de replicação de imagem completa do
+equipamento deverá ser prestado pela CONTRATADA. O prazo para criação e validação
+da imagem matriz será acrescido ao prazo total de entrega dos equipamentos. As
+despesas de transporte, seguros e embalagens, referentes à entrega e à devolução do
+equipamento matriz correrão por conta da CONTRATADA.
+
+--- [pag. PDF 5] ---
+Especificações Técnicas – Desktop Intermediário
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 5 de 9
+8. CONTROLADORA DE VÍDEO TIPO II
+a. Controladora de vídeo integrada ao processador ou dedicada (off-board). Caso o
+processador ofertado não possua processamento gráfico integrado, será obrigatório o
+fornecimento de controladora de vídeo dedicada. (Exigido)
+b. Suporte a alocação e fornecimento de memória de vídeo de, no mínimo, 4GB
+(compartilhada, nos casos de controladora integrada ao processador). (Exigido)
+c. Controladora de vídeo dedicada com, no mínimo, 4 GB de memória GDDR6 ou superior.
+(nos casos de o processador não possuir controladora de vídeo integrada) (Exigido)
+d. Resolução gráfica mínima de 1920x1080 a 60 Hz, suporte a todas as resoluções do
+monitor ofertado e suporte mínimo a 16 milhões de cores. (Exigido)
+e. Drivers compatíveis com o sistema operacional do equipamento (Windows 11 64 bits e
+atualizações). (Exigido)
+f. Suporte aos padrões OpenGL 4.5 e DirectX 12, ou versões superiores. (Exigido)
+g. Driver de vídeo compatível com WDDM (Windows Display Driver Model). (Exigido)
+h. Suporte para utilização de, no mínimo, 2 (dois) monitores simultâneos, com opções para
+imagem duplicada e extensão da área de trabalho. (Exigido)
+9. TECLADO TIPO II
+a. Possuir teclado padrão ABNT-2 com ajuste de inclinação e conexão USB, integralmente
+compatível com o computador ofertado. (Exigido)
+b. A impressão sobre as teclas deverá ser do tipo permanente, não podendo apresentar
+desgaste por abrasão ou uso prolongado. (Exigido)
+c. Resistente a pequenos derramamentos de líquidos. (Opcional)
+d. Teclado do mesmo fabricante do equipamento ou fornecido em regime OEM com a
+logomarca do fabricante do microcomputador impressa, mantendo os padrões de cores
+do gabinete, visando à padronização do parque tecnológico. (Exigido)
+10. MOUSE TIPO II
+a. Possuir mouse com tecnologia óptica ou laser, de conformação ambidestra (simétrico),
+com botões esquerdo, direito e scroll central (próprio para rolagem) e conexão USB,
+compatível com o computador ofertado. (Exigido)
+b. Deve ser acompanhado de mouse pad com superfície adequada para operação. Exigido
+c. Resolução mínima de 800 dpi. (Exigido)
+d. Mouse do mesmo fabricante do equipamento ou fornecido em regime OEM com a
+logomarca do fabricante do microcomputador impressa, mantendo os padrões de cores
+do gabinete, visando à padronização do parque tecnológico. (Exigido)
+11. GABINETE TIPO II
+a. Volume máximo do gabinete de 13 (treze) litros, em formato compacto do tipo Mini
+PC/Tiny/USFF (Ultra Small Form Factor), SFF (Small Form Factor) ou Slim. (Exigido)
+b. O gabinete do equipamento deve ter apresentação discreta, para uso corporativo. Não
+deve possuir cantos, arestas ou bordas cortantes. Não deve possuir “efeitos” de
+iluminação ou transparências. (Exigido)
+c. Permitir a abertura do gabinete e a remoção dos componentes (memória e unidade de
+armazenamento) sem utilização de ferramentas (funcionalidade tool less), sendo aceitos
+parafusos recartilhados para a abertura do gabinete. Caso a unidade de armazenamento
+ofertada seja do tipo M.2 (conectada diretamente à placa-mãe), serão aceitos parafusos
+para essa unidade (recartilhados ou outro padrão do fabricante). (Exigido)
+
+--- [pag. PDF 6] ---
+Especificações Técnicas – Desktop Intermediário
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 6 de 9
+d. Possuir sistema de refrigeração adequado ao processador e demais componentes
+internos ao gabinete, dimensionado para garantir a temperatura de funcionamento e a
+vida útil dos componentes, considerando a operação na capacidade máxima do
+microprocessador em ambiente não refrigerado. (Exigido)
+e. Possuir ventilação preferencialmente nas partes frontal e traseira, admitindo-se
+aberturas para ventilação adicional nas partes superior, inferior e lateral. (Exigido)
+f. Possuir chave liga/desliga (do tipo botão ou touch) e luz de indicação de computador
+ligado, na parte frontal do gabinete. (Exigido)
+g. Possuir luz de indicação de atividade da unidade de armazenamento na parte frontal do
+gabinete. (Opcional)
+h. Possuir conectores frontais para headphone e microfone, sendo aceita interface do tipo
+combo. (Exigido)
+i. Possuir alto-falante integrado ao gabinete ou à placa-mãe, interno ao gabinete, com
+capacidade de reproduzir os sons do sistema e áudios provenientes de arquivos, mídias e
+internet, desligando-se automaticamente quando da conexão de fone de ouvido ou caixas
+de som externas. (Exigido)
+j. Possuir fonte de alimentação interna ou externa (adaptador), com tensão de entrada CA
+de 100 a 240 V, 50-60 Hz, com seleção automática, dimensionada para suportar a
+configuração máxima do equipamento, com eficiência mínima de 80% (ou certificação 80
+PLUS Bronze ou superior, no caso de fonte interna), comprovada por laudo técnico ou
+certificado reconhecido, e acompanhada de cabo de alimentação no padrão NBR 14136
+ou conforme Portaria do INMETRO. (Exigido)
+k. Apresentar baixo nível de ruído, conforme a NBR 10152, a ISO 7779 ou a ISO 9296.
+(Exigido)
+l. Possuir sistema de alerta primário, speaker (beep) interno, com capacidade de reproduzir
+os sons de alerta e alarmes gerados por problemas de inicialização, podendo o speaker
+(beep) estar integrado à placa-mãe. (Exigido)
+m. Possuir sensor de intrusão integrado, capaz de detectar a intrusão por abertura indevida
+do gabinete. (Exigido)
+n. Ser compatível com instalação de solução de segurança física padrão Kensington
+(anilha/abertura) ou similar. (Exigido)
+12. MONITOR DE VÍDEO TIPO II
+a. Quantidade de monitores de vídeo por microcomputador/conjunto: 01 (um) monitor.
+b. Possuir monitor de vídeo com tecnologia LED (LED orgânico ou LCD iluminada por LED).
+Tela plana com dimensão de, no mínimo, 27 polegadas, formato widescreen (16:9),
+totalmente compatível com o computador ofertado. (Exigido)
+c. Possuir chave liga/desliga (botão ou touch), funcionalidades para auto-ajuste de tela e
+controles digitais de brilho e contraste. Possuir controle OSD para configuração do
+monitor (em português ou inglês). (Exigido)
+d. Possuir resolução gráfica mínima de 1920x1080 a 60 Hz, suporte mínimo a 16 milhões de
+cores, brilho de, no mínimo, 250 cd/m² e tempo de resposta máximo de 8 ms. Drivers
+compatíveis com o sistema operacional (Windows 11 64 bits). (Exigido)
+e. Possuir, no mínimo, 1 (uma) interface de vídeo digital (HDMI ou DisplayPort), compatível
+com uma das interfaces de vídeo digitais disponíveis no computador ofertado,
+acompanhada do seu respectivo cabo (obs.: deve-se atentar à disponibilidade dos
+padrões de interfaces de vídeo disponíveis no microcomputador ofertado, pois este
+
+--- [pag. PDF 7] ---
+Especificações Técnicas – Desktop Intermediário
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 7 de 9
+deverá suportar 2 (dois) monitores simultâneos em interfaces de padrões iguais ou
+distintos). (Exigido)
+f. Possuir hub USB integrado com, no mínimo, 3 (três) portas USB-A 3.2 e 1 (uma) porta
+USB-C com power delivery de, no mínimo, 15 W (downstream) para ligação de
+dispositivos. (Opcional)
+g. Permitir a conexão à interface de vídeo presente no microcomputador sem a utilização
+de acessórios externos (adaptadores, conversores, multiplicadores, divisores de sinal ou
+quaisquer outros dispositivos ou adaptações que não correspondam a uma solução
+integrada). (Exigido)
+h. Fonte de alimentação do monitor interna ou externa, com tensão de entrada bivolt
+automática, 100 a 240 VAC, e faixa de frequência de 50 a 60 Hz automática, acompanhada
+de cabo de alimentação no padrão NBR 14136, com extensão mínima de 1,50 metro, do
+tipo “Y” para conexão de dois equipamentos simultaneamente em uma única tomada.
+Caso seja apresentado conector do tipo “C5”, a empresa deverá fornecer TODOS os cabos
+compatíveis, equivalentes aos requisitos do cabo do tipo “Y”Y” (Exigido)
+i. O monitor deverá possuir certificação EPEAT (Electronic Product Environmental
+Assessment Tool), ou certificação ENERGY STAR, ou Rótulo Ecológico de acordo com as
+normas brasileiras ABNT NBR ISO 14020 e ABNT NBR ISO 14024, ou equivalentes, ou
+superiores. (Exigido)
+j. O monitor deverá ser predominantemente da mesma cor do conjunto ofertado e deverá
+possuir todos os cabos e acessórios para interconexão com o equipamento ofertado.
+(Exigido)
+k. O monitor deverá possuir base com regulagem de inclinação, giro horizontal (swivel),
+rotação/pivô (retrato/paisagem) e ajuste de altura de, no mínimo, 100 mm. (Exigido)
+l. Deverá possuir solução de software do fabricante do monitor que permita configuração
+e ajustes de brilho, contraste e cor e salvar configurações pré-definidas, disponível para
+download no site do fabricante, ou recursos equivalentes acessíveis pelo menu OSD do
+monitor. (Exigido)
+m. O monitor poderá ser da mesma marca do fabricante do microcomputador ofertado,
+produzido em regime ODM para esse fabricante, ou de outro fabricante, desde que: (i) a
+garantia do monitor tenha o mesmo prazo e as mesmas condições de atendimento on-
+site exigidas para o microcomputador; e (ii) a abertura de chamados de todo o conjunto
+seja realizada por canal único, sob responsabilidade da CONTRATADA ou do fabricante do
+microcomputador. (Exigido)
+n. Possuir tecnologia de conforto visual (Eye Comfort/Flicker Free) e de baixa emissão de luz
+azul (Low Blue Light), comprovada por certificado TÜV Rheinland
+(https://www.certipedia.com), TCO, Eyesafe ou documentação oficial do fabricante.
+(Opcional)
+13. GARANTIA E ASSISTÊNCIA TÉCNICA TIPO II
+a. Os equipamentos devem possuir garantia técnica do fabricante por período de, no
+mínimo, 60 (sessenta) meses, com cobertura de assistência técnica on-site para todas as
+regiões do país, a ser prestada pelo vencedor do certame. Caso o vencedor do certame
+seja, também, o fabricante dos equipamentos, os serviços relacionados à garantia e à
+assistência técnica poderão ser executados por sua rede credenciada, permanecendo a
+licitante vencedora totalmente responsável por tais serviços. (Exigido)
+b. A garantia deverá abranger todo o conjunto (microcomputador, monitor, teclado, mouse,
+componentes e acessórios), com reposição de peças, mão de obra e atendimento on-site,
+
+--- [pag. PDF 8] ---
+Especificações Técnicas – Desktop Intermediário
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 8 de 9
+e possuir canal único para abertura de chamados (telefone 0800, e-mail ou portal web).
+(Exigido)
+c. O fabricante ou a CONTRATADA deverá disponibilizar recurso em website para abertura
+e acompanhamento de chamados e/ou consulta da garantia a partir do número de série
+do equipamento. (Exigido)
+14. ACESSÓRIOS E CARACTERÍSTICAS GERAIS TIPO II
+a. Quando não especificadas exceções, não serão admitidos equipamentos modificados
+através de adaptadores, frisagens, usinagens em geral, furações, emprego de adesivos,
+fitas adesivas ou qualquer outro procedimento ou emprego de materiais inadequados
+que adaptem forçadamente o equipamento ou suas partes que sejam fisicamente ou
+logicamente incompatíveis. (Exigido)
+b. Todos os equipamentos a serem entregues deverão ser idênticos, ou seja, todos os
+componentes externos e internos devem ser dos mesmos modelos e marcas constantes
+na proposta comercial e utilizados nos equipamentos enviados para avaliação e/ou
+homologação. Caso o componente não mais se encontre disponível no mercado, admite-
+se substituição por componente com qualidade e características idênticas ou superiores,
+desde que aceito pelo CONTRATANTE, mediante nova homologação. (Exigido)
+c. Deverão ser entregues todos os cabos, drivers e manuais necessários à sua instalação,
+bem como à de seus componentes. Todos os cabos necessários ao funcionamento dos
+equipamentos deverão ser fornecidos, com comprimento de, no mínimo, 1,50 m (um
+metro e cinquenta centímetros). (Exigido)
+d. Cada equipamento deverá ser acompanhado de 01 (um) cabo de aço com trava/lacre do
+padrão Kensington ou similar, do tipo chave/segredo. Todos os cabos de aço com
+trava/lacre devem ser fornecidos com o mesmo segredo/chave, para cada aquisição
+efetuada. (Opcional)
+e. O gabinete deve vir acompanhado de base antiderrapante para fixação sobre mesa.
+(Exigido)
+f. Todos os equipamentos deverão ser entregues devidamente acondicionados em
+embalagens individuais adequadas, de forma a garantir a máxima proteção durante o
+transporte e a armazenagem. (Exigido)
+15. RESPONSABILIDADE AMBIENTAL E CONFORMIDADE TIPO II
+a. Comprovar a eficiência energética do equipamento mediante apresentação de certificado
+emitido por instituições públicas ou privadas. (Exigido)
+b. Demonstrar (mediante apresentação de catálogos, especificações, manuais etc.) que os
+equipamentos fornecidos, periféricos, acessórios e componentes da instalação não
+contêm substâncias perigosas como mercúrio (Hg), chumbo (Pb), cromo hexavalente
+(Cr(VI)), cádmio (Cd), bifenilpolibromados (PBBs) e éteres difenilpolibromados (PBDEs)
+em concentração acima da recomendada pela diretiva RoHS (Restriction of Certain
+Hazardous Substances). (Exigido)
+c. Comprovar que o equipamento está em conformidade com a norma IEC 60950 ou IEC
+62368-1, ou similar, emitida por instituição acreditada pelo INMETRO ou internacional
+equivalente, para segurança do usuário contra incidentes elétricos e combustão dos
+materiais elétricos. (Exigido)
+d. Todos os resíduos sólidos gerados pelos produtos fornecidos que necessitem de
+destinação ambientalmente adequada (incluindo embalagens vazias) deverão ter seu
+descarte adequado, obedecendo aos procedimentos de logística reversa, em
+
+--- [pag. PDF 9] ---
+Especificações Técnicas – Desktop Intermediário
+INCRA – Instituto Nacional de Colonização e Reforma Agrária Página 9 de 9
+atendimento à Lei nº 12.305/2010 (arts. 31 a 33) e ao Decreto nº 10.936/2022 (arts. 12 a
+20). A comprovação poderá ser feita por associação do fabricante a entidade gestora de
+logística reversa de eletroeletrônicos (ex.: Green Eletron, ABREE) ou por declaração do
+fabricante que descreva seu sistema próprio de logística reversa. (Exigido)
+e. O equipamento deverá possuir certificação ENERGY STAR, comprovada através do site
+https://www.energystar.gov, OU relatório de ensaio de eficiência energética emitido por
+laboratório acreditado pelo INMETRO (ABNT NBR ISO/IEC 17025), OU comprovação de
+conformidade com o Anexo E da Portaria INMETRO nº 170/2012 ou com a Portaria
+INMETRO nº 304/2023, conforme a norma vigente. (Exigido)
+f. O modelo de desktop ofertado deverá constar na lista de compatibilidade da Microsoft
+(Windows Compatible Products List/HCL). A comprovação será efetuada por consulta ao
+portal da Microsoft ou pela apresentação do documento “Hardware Compatibility Test
+Report” emitido para a versão do sistema operacional que o acompanha. (Exigido)
+g. Drivers do equipamento disponibilizados em pacotes que permitam distribuição
+corporativa automatizada (ex.: catálogo de atualizações de terceiros do Microsoft
+Configuration Manager – SCCM, Microsoft Intune ou ferramenta própria do fabricante).
+(Opcional)
+h. O fabricante deverá possuir certificação ISO 9001 e ISO 14001. (Opcional)
+i. O fabricante do equipamento deverá ser membro da RBA (Responsible Business Alliance),
+comprovado em http://www.responsiblebusiness.org/about/members/, ou possuir
+certificação ISO 45001 vigente. (Opcional)
+j. O FABRICANTE deve constar como membro do Forum of Incident Response and Security
+Teams (FIRST), confirmado via consulta ao site https://www.first.org/members/teams/,
+ou membro dos Computer Security Incident Response Teams (CSIRTs) brasileiros do
+CERT.br, comprovado via declaração, ou possuir certificação ISO/IEC 27001 vigente, ou
+declarar canal público e formal de reporte de vulnerabilidades de segurança (PSIRT). A
+CONTRATADA deverá disponibilizar um ou mais contatos para tratativas sobre
+vulnerabilidades de segurança. (Exigido)

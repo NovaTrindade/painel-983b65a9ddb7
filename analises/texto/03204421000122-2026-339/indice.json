@@ -1,0 +1,144 @@
+{
+ "id": "03204421000122-2026-339",
+ "extraidoEm": "2026-12-04T15:06:20.252Z",
+ "pncpUrl": "https://pncp.gov.br/app/editais/03204421000122/2026/339",
+ "documentos": [
+  {
+   "ordem": 1,
+   "arquivo": "01-DFD-373083-000109-2026-1.txt",
+   "titulo": "DFD_373083_000109_2026__1_.pdf",
+   "tipo": "Documento de Formalização da Demanda - DFD",
+   "paginas": 5,
+   "caracteres": 8840
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02a-01-Edital-2233.txt",
+   "titulo": "01 - Edital_2233.pdf",
+   "tipo": "Edital",
+   "paginas": 26,
+   "caracteres": 76405
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02b-02-TR.txt",
+   "titulo": "02 - TR.pdf",
+   "tipo": "Edital",
+   "paginas": 39,
+   "caracteres": 131260
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02c-03-ETP.txt",
+   "titulo": "03 - ETP.pdf",
+   "tipo": "Edital",
+   "paginas": 28,
+   "caracteres": 99511
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02d-04-ITEM-01-ESPECIFICACOES-TEC-DESKTOP-BASICO-CONSOLIDADO.txt",
+   "titulo": "04 - ITEM_01___ESPECIFICACOES_TEC_DESKTOP_BASICO_CONSOLIDADO.pdf",
+   "tipo": "Edital",
+   "paginas": 9,
+   "caracteres": 28348
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02e-05-ITEM-02-ESPECIFICACOES-TEC-DESKTOP-INTERMEDIARIO-CONSOLID.txt",
+   "titulo": "05 - ITEM_02___ESPECIFICACOES_TEC_DESKTOP_INTERMEDIARIO_CONSOLIDADO.pdf",
+   "tipo": "Edital",
+   "paginas": 9,
+   "caracteres": 28481
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02f-06-ITEM-03-ESPECIFICACOES-TEC-WORKSTATION-CONSOLIDADO.txt",
+   "titulo": "06 - ITEM_03___ESPECIFICACOES_TEC_WORKSTATION_CONSOLIDADO.pdf",
+   "tipo": "Edital",
+   "paginas": 10,
+   "caracteres": 29020
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02g-07-ITEM-04-ESPECIFICACOES-TEC-TABLET-CONSOLIDADO.txt",
+   "titulo": "07 - ITEM_04___ESPECIFICACOES_TEC_TABLET_CONSOLIDADO.pdf",
+   "tipo": "Edital",
+   "paginas": 3,
+   "caracteres": 3313
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02h-08-TIC-Termo-de-Ciencia.txt",
+   "titulo": "08 - TIC___Termo_de_Ciencia.pdf",
+   "tipo": "Edital",
+   "paginas": 2,
+   "caracteres": 2610
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02i-09-Termo-de-Compromisso-de-Manutencao-de-Sigilo.txt",
+   "titulo": "09 - Termo_de_Compromisso_de_Manutencao_de_Sigilo.pdf",
+   "tipo": "Edital",
+   "paginas": 6,
+   "caracteres": 13092
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02j-10-ANEXO-VIII-MODELO-PROPOSTA-DE-PRECOS.txt",
+   "titulo": "10 - ANEXO_VIII___MODELO_PROPOSTA_DE_PRECOS.pdf",
+   "tipo": "Edital",
+   "paginas": 2,
+   "caracteres": 2598
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02k-11-Anexo-IX-Planilha-de-distribuicao-de-demanda.txt",
+   "titulo": "11 - Anexo_IX___Planilha_de_distribuicao_de_demanda.pdf",
+   "tipo": "Edital",
+   "paginas": 4,
+   "caracteres": 4222
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02l-12-Minuta-de-Ata-de-Registro-de-Precos.txt",
+   "titulo": "12 - Minuta_de_Ata_de_Registro_de_Precos.pdf",
+   "tipo": "Edital",
+   "paginas": 8,
+   "caracteres": 21931
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02m-13-Minuta-de-Contrato.txt",
+   "titulo": "13 - Minuta_de_Contrato.pdf",
+   "tipo": "Edital",
+   "paginas": 8,
+   "caracteres": 21553
+  },
+  {
+   "ordem": 3,
+   "titulo": "Pesquisa_Painel_de_Precos__computadores (2).xlsx",
+   "tipo": "Outros Documentos",
+   "erro": "formato não suportado"
+  },
+  {
+   "ordem": 4,
+   "arquivo": "04-34-2026.txt",
+   "titulo": "34/2026.pdf",
+   "tipo": "Estudo Técnico Preliminar",
+   "paginas": 28,
+   "caracteres": 99511
+  },
+  {
+   "ordem": 5,
+   "arquivo": "05-91-2026.txt",
+   "titulo": "91/2026.pdf",
+   "tipo": "Termo de Referência",
+   "paginas": 39,
+   "caracteres": 131260
+  }
+ ],
+ "totalPaginas": 226,
+ "totalCaracteres": 701955,
+ "comErro": 1
+}

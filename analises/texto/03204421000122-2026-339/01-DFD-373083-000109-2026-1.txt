@@ -1,0 +1,171 @@
+=== DOCUMENTO 1: DFD_373083_000109_2026__1_.pdf ===
+tipo: Documento de Formalização da Demanda - DFD | páginas: 5 | origem: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/339/arquivos/1
+
+--- [pag. PDF 1] ---
+1 de 5
+INCRA-SEDE/DF
+Documento de Formalização da Demanda 109/2026
+Número do Documento de Formalização da Demanda: 109/2026
+1. Informações Gerais
+Área requisitante Data da conclusão da contratação UASG Editado por
+DE/DET - Coordenação-Geral de Tecnologia da Informação 31/08/2026 00:00 373083 MARCELLI PEREIRA MACHADO DE
+OLIVEIRA
+Descrição sucinta do objeto
+Aquisição de desktop básico, desktop de alto desempenho, estações gráficas (workstations) e dispositivos móveis
+- tablets.
+2. Justificativa de Necessidade
+2.1. Praticamente toda a missão institucional do Instituto Nacional de Colonização e Reforma Agrária – INCRA depende de
+recursos de Tecnologia da Informação e Comunicação – TIC, especialmente de equipamentos de microinformática adequados
+ao suporte das atividades administrativas, finalísticas, cartográficas, geoespaciais e operacionais executadas pelas unidades da
+Autarquia.
+2.2. A transformação digital intensificada nos últimos anos ampliou significativamente a dependência institucional de soluções
+computacionais capazes de garantir desempenho, disponibilidade, segurança e continuidade dos serviços públicos prestados pelo órgão.
+2.3. Nesse contexto, a presente contratação possui como objetivo promover a atualização tecnológica do parque computacional do
+INCRA, bem como suprir a insuficiência quantitativa e qualitativa de equipamentos atualmente disponíveis.
+2.4. A necessidade da contratação decorre principalmente dos seguintes fatores:
+2.4.1. Defasagem do parque computacional: Grande parte dos computadores, notebooks e monitores atualmente
+utilizados pelo INCRA encontra-se obsoleta ou fora do período de garantia do fabricante, ocasionando:
+redução da produtividade dos usuários;
+aumento da indisponibilidade dos equipamentos;
+elevação dos custos de manutenção corretiva;
+limitação da execução de sistemas corporativos e aplicações modernas;
+riscos à continuidade operacional das atividades institucionais.
+2.4.1.1. Mesmo com a aquisição de 1.200 (mil e duzentas) unidades de computadores desktops no ano de 2025 e 2026, o
+parque computacional do Incra ainda possui mais de 1.500 computadores tecnologicamente obsoletos e incompatíveis
+com as ferramentas de segurança da informação presentes nos modelos mais recentes de processadores. Esses
+equipamentos também não são compatíveis com a versão atual do sistema operacional Windows 11 Pro. A versão
+Windows 10, compatível com esses dispositivos, já não recebe patches de atualização de segurança e não conta com
+suporte da Microsoft. A permanência desses equipamentos na rede corporativa constitui uma vulnerabilidade a diversas
+ameaças cibernéticas e malwares, ou um risco a usuários, sistemas e dados institucionais.
+2.4.1.2. Além disso, o Plano Diretor de Tecnologia da Informação e Comunicação – PDTIC do INCRA prevê a renovação
+periódica do parque computacional, observando as melhores práticas de gestão de ativos de TIC e a necessidade de
+substituição gradual dos equipamentos.
+UASG 373083
+
+--- [pag. PDF 2] ---
+2 de 5
+2.4.2. Ampliação da demanda institucional: A ampliação do quadro de servidores e colaboradores do INCRA, especialmente
+após a realização de concursos públicos e movimentações institucionais recentes, demanda a disponibilização de novos
+equipamentos de TIC para garantir condições adequadas ao desempenho das atividades administrativas e finalísticas.
+2.4.2.1. A contratação pretendida também possibilitará melhor redistribuição dos equipamentos existentes, permitindo
+racionalização do uso dos ativos e melhoria da infraestrutura tecnológica das Superintendências Regionais e unidades
+descentralizadas.
+2.4.3. A execução de programas como o e a supervisão ocupacional em	Mobilidade e Atuação em Campo: Titula Brasil
+assentamentos requerem o uso de , resistentes a quedas e à água. Esses dispositivos são essenciais para a	tablets robustos
+inserção de dados em tempo real no e a emissão de documentos em localidades de difícil acesso e situações de	PGTcampo
+conflito agrário.
+2.4.4. Necessidade de equipamentos de alto desempenho: Diversas áreas técnicas do INCRA executam atividades que
+exigem elevado poder computacional, principalmente aquelas relacionadas às áreas de:
+cartografia;
+georreferenciamento;
+geoprocessamento;
+engenharia;
+topografia;
+comunicação social;
+produção gráfica;
+análise espacial;
+processamento de imagens;
+manipulação de bases geográficas.
+2.4.4.1. Os equipamentos atualmente disponíveis não possuem capacidade adequada para processamento eficiente
+dessas atividades, ocasionando lentidão, travamentos e comprometimento da produtividade.
+2.4.5. Necessidade específica das workstations: As estações gráficas de alto desempenho (workstations) são
+necessárias para atender demandas especializadas das áreas de cartografia, geomensura e geoprocessamento do INCRA.
+2.4.5.1. As atividades executadas envolvem processamento intensivo de dados espaciais, imagens aéreas, modelos
+digitais de terreno, manipulação de nuvens de pontos e análises geoespaciais complexas.
+2.4.5.2. Os principais sistemas utilizados pelas equipes técnicas incluem:
+Agisoft Metashape;
+OpenDroneMap (ODM);
+DJI Terra;
+QGIS;
+Métrica TOPO;
+DataGeosis;
+nanoCAD;
+LibreCAD;
+PgAdmin;
+DBeaver;
+RTKLIB;
+
+--- [pag. PDF 3] ---
+3 de 5
+Topcon Tools;
+Spectra Precision.
+2.4.5.3. Essas aplicações demandam:
+elevado processamento de CPU;
+grande capacidade de memória RAM;
+armazenamento SSD NVMe de alta velocidade;
+placas gráficas dedicadas de alto desempenho;
+capacidade de renderização e processamento paralelo.
+2.4.5.4. As workstations serão utilizadas principalmente para:
+processamento de imagens de drones;
+geração de ortomosaicos;
+processamento de modelos digitais de superfície;
+manipulação de nuvens de pontos LiDAR;
+elaboração de plantas e desenhos técnicos;
+análises espaciais complexas;
+processamento de dados GNSS;
+cálculos geodésicos;
+renderização de mapas e produtos cartográficos.
+2.4.5.5. A ausência de equipamentos compatíveis com essas necessidades compromete diretamente a execução das
+atividades técnicas especializadas do órgão.
+ALINHAMENTO ESTRATÉGICO
+3.1. A presente contratação encontra-se alinhada:
+ao Plano Diretor de Tecnologia da Informação e Comunicação – PDTIC do INCRA (2025-2027);
+A demanda está diretamente vinculada à do Plano de Metas e Ações, que	Meta 07 (Renovar parque computacional)
+prevê:
+Aquisição e distribuição de equipamentos de informática.	Ação:
+Cronograma de Entregas:
+até Dezembro de 2025.	1.000 equipamentos
+acumulados até Dezembro de 2026.	2.000 equipamentos
+acumulados até Dezembro de 2027.	3.000 equipamentos
+ao Plano de Contratações Anual – PCA;
+à Estratégia Federal de Governo Digital;
+às diretrizes da Instrução Normativa SGD/ME nº 94/2022;
+às necessidades institucionais de modernização da infraestrutura de TIC.
+4.1 Materiais
+Item Descrição Unidade Quantidade
+Estimada
+Valor Unitário
+Estimado Valor Total Estimado
+1 Desktop básico Unidade 1.500 R$ 9.000,00 R$ 13.500.000,00
+2 Desktop de alto desempenho Unidade 300 R$ 15.000,00 R$ 4.500.000,00
+3 Tablet corporativo Unidade 500 R$ 3.000,00 R$ 1.500.000,00
+
+--- [pag. PDF 4] ---
+4 de 5
+4 Workstation gráfica de alto desempenho com
+monitores e periféricos
+Unidade 63 R$ 35.000,00 R$ 2.205.000,00
+Observação: os quantitativos e valores acima são preliminares e poderão ser ajustados durante a elaboração do Estudo Técnico
+Preliminar e da pesquisa de preços.
+3. Materiais/Serviços
+3.1 Materiais
+Nº do item Classe PDM Descrição Qtd Val. unit. (R$) Val. total (R$)
+1 COMPUTADORES 1,00 13.500.000,00 13.500.000,00
+2 COMPUTADORES 1,00 2.205.000,00 2.205.000,00
+3 COMPUTADORES 1,00 4.500.000,00 4.500.000,00
+4 Computadores Tablet 1,00 1.500.000,00 1.500.000,00
+3.2 Serviços
+Nenhum serviço incluído.
+4. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do .	Decreto nº 10.543, de 13 de novembro de 2020
+Despacho: Integrante T´écnica da EqP
+DANIELA ALMEIDA
+Membro da comissão de contratação
+Despacho: Integrante administrativa da EqP
+MARCELLI PEREIRA MACHADO DE OLIVEIRA
+Membro da comissão de contratação
+Despacho: Requisitante
+PABLO ALVES DE SOUZA PONTES
+Membro da comissão de contratação
+
+--- [pag. PDF 5] ---
+5 de 5
+5. Acompanhamento
+IdAcompanhamento Responsável Data
+1 A demanda foi consolidada somente após o prazo de apresentação do PGC 2026. MARCELLI PEREIRA MACHADO DE OLIVEIRA 14/09/2026 10:50
+2 Devido a ajustes de demandas a serem executadas pela área requisitante. MARCO ANTONIO WANDERLEY FREIRE 18/08/2026 16:18
+3 Para inclusão de item MARCELLI PEREIRA MACHADO DE OLIVEIRA 11/08/2026 07:50
+4 Demanda consolidada após prazo de envio do PGC 2026. MARCELLI PEREIRA MACHADO DE OLIVEIRA 23/06/2026 12:23
+5 A demanda foi consolidada após aprovação do PGC 2026 MARCELLI PEREIRA MACHADO DE OLIVEIRA 23/06/2026 09:32
+6. Relacionamentos
+Nenhum relacionamento encontrado.
