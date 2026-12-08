@@ -1,6 +1,6 @@
 {
- "gerado": "2026-11-30T23:39:40.325Z",
- "referencia": "2026-11-30",
+ "gerado": "2026-12-08T00:01:03.589Z",
+ "referencia": "2026-12-07",
  "execucao": {
   "empresasConsultadas": 10,
   "buscasFalhadas": [],
@@ -10,9 +10,9 @@
  "resumo": {
   "contratos": 10,
   "janelasAbertas": 6,
-  "janelasProximas": 1,
-  "vigentes": 3,
-  "valorEmDisputa": 3429065.28,
+  "janelasProximas": 2,
+  "vigentes": 2,
+  "valorEmDisputa": 3546361.68,
   "valorTotal": 10331639.76,
   "ufs": 4
  },
@@ -32,7 +32,7 @@
    "inicio": "2026-09-21",
    "fimBase": "2027-09-21",
    "fimReal": "2027-09-21",
-   "diasRestantes": 295,
+   "diasRestantes": 288,
    "aditivos": [],
    "status": "vigente",
    "pncpUrl": "https://pncp.gov.br/app/contratos/01616171000102/2026/97"
@@ -52,7 +52,7 @@
    "inicio": "2024-04-09",
    "fimBase": "2025-04-09",
    "fimReal": "2025-04-09",
-   "diasRestantes": -600,
+   "diasRestantes": -607,
    "aditivos": [],
    "status": "janela-aberta",
    "pncpUrl": "https://pncp.gov.br/app/contratos/08761124000100/2024/299"
@@ -72,7 +72,7 @@
    "inicio": "2025-10-27",
    "fimBase": "2027-10-27",
    "fimReal": "2027-10-27",
-   "diasRestantes": 331,
+   "diasRestantes": 324,
    "aditivos": [],
    "status": "vigente",
    "pncpUrl": "https://pncp.gov.br/app/contratos/42498600000171/2025/5267"
@@ -92,7 +92,7 @@
    "inicio": "2026-03-10",
    "fimBase": "2027-03-09",
    "fimReal": "2027-03-09",
-   "diasRestantes": 99,
+   "diasRestantes": 92,
    "aditivos": [],
    "status": "janela-proxima",
    "pncpUrl": "https://pncp.gov.br/app/contratos/76105576000185/2026/23"
@@ -112,7 +112,7 @@
    "inicio": "2023-12-03",
    "fimBase": "2024-03-03",
    "fimReal": "2024-03-03",
-   "diasRestantes": -1002,
+   "diasRestantes": -1009,
    "aditivos": [],
    "status": "janela-aberta",
    "pncpUrl": "https://pncp.gov.br/app/contratos/76105576000185/2023/20"
@@ -132,7 +132,7 @@
    "inicio": "2025-08-01",
    "fimBase": "2026-08-01",
    "fimReal": "2027-08-01",
-   "diasRestantes": 244,
+   "diasRestantes": 237,
    "aditivos": [
     {
      "tipo": "Termo Aditivo",
@@ -143,7 +143,7 @@
      "prorrogou": true
     }
    ],
-   "status": "vigente",
+   "status": "janela-proxima",
    "pncpUrl": "https://pncp.gov.br/app/contratos/58982364000102/2025/12"
   },
   {
@@ -161,7 +161,7 @@
    "inicio": "2024-07-01",
    "fimBase": "2025-07-01",
    "fimReal": "2025-07-01",
-   "diasRestantes": -517,
+   "diasRestantes": -524,
    "aditivos": [],
    "status": "janela-aberta",
    "pncpUrl": "https://pncp.gov.br/app/contratos/58982364000102/2024/11"
@@ -181,7 +181,7 @@
    "inicio": "2025-05-08",
    "fimBase": "2026-05-08",
    "fimReal": "2026-05-08",
-   "diasRestantes": -206,
+   "diasRestantes": -213,
    "aditivos": [
     {
      "tipo": "Termo de Apostilamento",
@@ -218,7 +218,7 @@
    "inicio": "2025-01-13",
    "fimBase": "2026-01-13",
    "fimReal": "2026-01-13",
-   "diasRestantes": -321,
+   "diasRestantes": -328,
    "aditivos": [
     {
      "tipo": "Termo Aditivo",
@@ -255,7 +255,7 @@
    "inicio": "2024-08-14",
    "fimBase": "2025-03-13",
    "fimReal": "2025-03-13",
-   "diasRestantes": -627,
+   "diasRestantes": -634,
    "aditivos": [],
    "status": "janela-aberta",
    "pncpUrl": "https://pncp.gov.br/app/contratos/29116902000170/2024/25"
