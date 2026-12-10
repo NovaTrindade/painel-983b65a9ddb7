@@ -1,0 +1,34 @@
+{
+ "id": "03111139000109-2026-263",
+ "extraidoEm": "2026-12-10T23:11:07.657Z",
+ "pncpUrl": "https://pncp.gov.br/app/editais/03111139000109/2026/263",
+ "documentos": [
+  {
+   "ordem": 1,
+   "arquivo": "01-Capa-Licitacao.txt",
+   "titulo": "Capa-Licitacao",
+   "tipo": "Edital",
+   "paginas": 1,
+   "caracteres": 1324
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02-1-Documento-unico.txt",
+   "titulo": "1---Documento-unico.pdf",
+   "tipo": "Termo de Referência",
+   "paginas": 20,
+   "caracteres": 75265
+  },
+  {
+   "ordem": 3,
+   "arquivo": "03-2-Edital.txt",
+   "titulo": "2.-Edital.pdf",
+   "tipo": "Edital",
+   "paginas": 58,
+   "caracteres": 113763
+  }
+ ],
+ "totalPaginas": 79,
+ "totalCaracteres": 190352,
+ "comErro": 0
+}
