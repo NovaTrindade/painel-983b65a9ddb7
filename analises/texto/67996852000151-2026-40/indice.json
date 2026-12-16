@@ -1,0 +1,26 @@
+{
+ "id": "67996852000151-2026-40",
+ "extraidoEm": "2026-12-16T17:26:07.004Z",
+ "pncpUrl": "https://pncp.gov.br/app/editais/67996852000151/2026/40",
+ "documentos": [
+  {
+   "ordem": 1,
+   "arquivo": "01-07-Edital-e-Anexos-Final-assinado.txt",
+   "titulo": "07_Edital_e_Anexos_Final_assinado.pdf",
+   "tipo": "Edital",
+   "paginas": 49,
+   "caracteres": 146972
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02-08-Termo-de-Referencia-e-Anexos-assinado.txt",
+   "titulo": "08_Termo_de_Referencia_e_Anexos_assinado.pdf",
+   "tipo": "Termo de Referência",
+   "paginas": 35,
+   "caracteres": 82977
+  }
+ ],
+ "totalPaginas": 84,
+ "totalCaracteres": 229949,
+ "comErro": 0
+}
