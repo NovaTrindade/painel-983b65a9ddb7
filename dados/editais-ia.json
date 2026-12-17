@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-16T02:53:07.998Z",
- "referencia": "2026-12-16",
+ "gerado": "2026-12-17T05:42:43.342Z",
+ "referencia": "2026-12-17",
  "empresa": "IA Tecnologia",
  "criterioVersao": 1,
  "regraValor": {
@@ -10,41 +10,41 @@
   "pisoDemaisUFs": 2000000
  },
  "execucao": {
-  "universoAberto": 2348,
-  "excluidosPorPalavraChave": 1179,
-  "excluidosQueSeriamCandidatos": 103,
+  "universoAberto": 2294,
+  "excluidosPorPalavraChave": 1145,
+  "excluidosQueSeriamCandidatos": 92,
   "custoPorTermo": {
-   "aquisicao": 93,
-   "fornecimento": 9
+   "aquisicao": 83,
+   "fornecimento": 7
   },
   "termosExcluidos": [
    "aquisicao",
    "fornecimento"
   ],
-  "descartadosPorAderencia": 1053,
-  "candidatos": 116,
-  "itensObtidos": 116,
+  "descartadosPorAderencia": 1046,
+  "candidatos": 103,
+  "itensObtidos": 103,
   "itensFalhou": 0,
   "itensNaoTentados": 0,
-  "foraPorValor": 77,
+  "foraPorValor": 66,
   "semValorPublicado": 18,
   "consultas": [
    {
     "consulta": "notebook",
     "linha": "hardware",
-    "total": 437,
-    "novos": 387,
+    "total": 398,
+    "novos": 396,
     "paginasOk": 8,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "laptop",
     "linha": "hardware",
-    "total": 12,
-    "novos": 2,
+    "total": 13,
+    "novos": 1,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -54,8 +54,8 @@
    {
     "consulta": "chromebook",
     "linha": "hardware",
-    "total": 8,
-    "novos": 4,
+    "total": 5,
+    "novos": 3,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -65,9 +65,9 @@
    {
     "consulta": "desktop",
     "linha": "hardware",
-    "total": 216,
-    "novos": 113,
-    "paginasOk": 5,
+    "total": 193,
+    "novos": 88,
+    "paginasOk": 4,
     "paginasFalhas": 0,
     "parcial": false,
     "desistiu": false,
@@ -76,19 +76,19 @@
    {
     "consulta": "computador",
     "linha": "hardware",
-    "total": 812,
-    "novos": 485,
+    "total": 763,
+    "novos": 486,
     "paginasOk": 16,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "microcomputador",
     "linha": "hardware",
-    "total": 221,
-    "novos": 55,
+    "total": 201,
+    "novos": 48,
     "paginasOk": 5,
     "paginasFalhas": 0,
     "parcial": false,
@@ -98,8 +98,8 @@
    {
     "consulta": "estacao trabalho",
     "linha": "hardware",
-    "total": 119,
-    "novos": 67,
+    "total": 112,
+    "novos": 61,
     "paginasOk": 3,
     "paginasFalhas": 0,
     "parcial": false,
@@ -109,9 +109,9 @@
    {
     "consulta": "estacoes trabalho",
     "linha": "hardware",
-    "total": 50,
-    "novos": 11,
-    "paginasOk": 2,
+    "total": 48,
+    "novos": 12,
+    "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
     "desistiu": false,
@@ -120,9 +120,9 @@
    {
     "consulta": "tablet",
     "linha": "hardware",
-    "total": 327,
-    "novos": 185,
-    "paginasOk": 7,
+    "total": 297,
+    "novos": 172,
+    "paginasOk": 6,
     "paginasFalhas": 0,
     "parcial": false,
     "desistiu": false,
@@ -131,8 +131,8 @@
    {
     "consulta": "tablets",
     "linha": "hardware",
-    "total": 86,
-    "novos": 21,
+    "total": 78,
+    "novos": 19,
     "paginasOk": 2,
     "paginasFalhas": 0,
     "parcial": false,
@@ -142,8 +142,8 @@
    {
     "consulta": "pcaas",
     "linha": "hardware",
-    "total": 35,
-    "novos": 32,
+    "total": 36,
+    "novos": 33,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -153,9 +153,9 @@
    {
     "consulta": "locacao computador",
     "linha": "hardware",
-    "total": 153,
-    "novos": 8,
-    "paginasOk": 4,
+    "total": 149,
+    "novos": 0,
+    "paginasOk": 3,
     "paginasFalhas": 0,
     "parcial": false,
     "desistiu": false,
@@ -164,8 +164,8 @@
    {
     "consulta": "locacao notebook",
     "linha": "hardware",
-    "total": 61,
-    "novos": 3,
+    "total": 60,
+    "novos": 1,
     "paginasOk": 2,
     "paginasFalhas": 0,
     "parcial": false,
@@ -175,19 +175,19 @@
    {
     "consulta": "locacao equipamentos",
     "linha": "hardware",
-    "total": 828,
-    "novos": 673,
-    "paginasOk": 17,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "total": 790,
+    "novos": 663,
+    "paginasOk": 16,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "ged",
     "linha": "ged",
-    "total": 20,
-    "novos": 16,
+    "total": 22,
+    "novos": 17,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -197,11 +197,11 @@
    {
     "consulta": "digitalizacao",
     "linha": "ged",
-    "total": 237,
-    "novos": 72,
-    "paginasOk": 5,
-    "paginasFalhas": 0,
-    "parcial": false,
+    "total": 217,
+    "novos": 55,
+    "paginasOk": 4,
+    "paginasFalhas": 1,
+    "parcial": true,
     "desistiu": false,
     "erro": null
    },
@@ -219,8 +219,8 @@
    {
     "consulta": "gestao documental",
     "linha": "ged",
-    "total": 45,
-    "novos": 24,
+    "total": 43,
+    "novos": 25,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -231,10 +231,10 @@
     "consulta": "gestao documentos",
     "linha": "ged",
     "total": 170,
-    "novos": 69,
-    "paginasOk": 3,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "novos": 94,
+    "paginasOk": 4,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
@@ -242,7 +242,7 @@
     "consulta": "indexacao documentos",
     "linha": "ged",
     "total": 18,
-    "novos": 3,
+    "novos": 4,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -252,7 +252,7 @@
    {
     "consulta": "microfilmagem",
     "linha": "ged",
-    "total": 3,
+    "total": 4,
     "novos": 0,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -274,7 +274,7 @@
    {
     "consulta": "tratamento arquivistico",
     "linha": "ged",
-    "total": 4,
+    "total": 6,
     "novos": 1,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -285,7 +285,7 @@
    {
     "consulta": "guarda documentos",
     "linha": "ged",
-    "total": 100,
+    "total": 103,
     "novos": 44,
     "paginasOk": 3,
     "paginasFalhas": 0,
@@ -296,9 +296,9 @@
    {
     "consulta": "ar condicionado [RJ]",
     "linha": "climatizacao",
-    "total": 53,
-    "novos": 44,
-    "paginasOk": 2,
+    "total": 49,
+    "novos": 41,
+    "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
     "desistiu": false,
@@ -307,8 +307,8 @@
    {
     "consulta": "climatizacao [RJ]",
     "linha": "climatizacao",
-    "total": 18,
-    "novos": 2,
+    "total": 16,
+    "novos": 1,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -318,9 +318,9 @@
    {
     "consulta": "refrigeracao [RJ]",
     "linha": "climatizacao",
-    "total": 53,
-    "novos": 25,
-    "paginasOk": 2,
+    "total": 48,
+    "novos": 27,
+    "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
     "desistiu": false,
@@ -329,7 +329,7 @@
    {
     "consulta": "locacao ar [RJ]",
     "linha": "climatizacao",
-    "total": 11,
+    "total": 9,
     "novos": 0,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -340,7 +340,7 @@
    {
     "consulta": "btus [RJ]",
     "linha": "climatizacao",
-    "total": 10,
+    "total": 9,
     "novos": 0,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -350,27 +350,27 @@
    }
   ],
   "consultasFalhas": 0,
-  "consultasParciais": 4,
-  "paginasPerdidas": 4,
+  "consultasParciais": 1,
+  "paginasPerdidas": 1,
   "consultasQueDesistiram": 0,
   "buscaInterrompidaPorTempo": false,
-  "minutosBusca": 18.4
+  "minutosBusca": 13.2
  },
  "resumo": {
-  "total": 39,
+  "total": 37,
   "prioridade": 6,
   "avaliar": 8,
-  "triar": 7,
+  "triar": 5,
   "semValor": 18,
-  "rj": 8,
-  "urgentes7d": 15,
-  "valorTotal": 231920057.11,
-  "valorRJ": 11511920.9,
-  "valorUrgentes": 85582337.93,
+  "rj": 7,
+  "urgentes7d": 14,
+  "valorTotal": 223905823.4,
+  "valorRJ": 11307635.54,
+  "valorUrgentes": 85378052.57,
   "suspeitos": 0,
   "porLinha": {
-   "hardware": 31,
-   "ged": 14,
+   "hardware": 29,
+   "ged": 13,
    "climatizacao": 3
   }
  },
@@ -383,12 +383,11 @@
    "objeto": "Registro de Preços para futura e eventual contratação de empresa especializada na locação de equipamentos de informática e impressoras, compreendendo a disponibilização, instalação, configuração e ativação dos equipamentos sob demanda, o fornecimento de insumos consumíveis, incluindo toner, cilindros e demais materiais necessários ao seu pleno funcionamento, exceto papel, bem como a prestação de assistência técnica e manutenção preventiva e corretiva, com substituição de peças e equipamentos quando necessária, para atender às demandas do CID-RIOS e dos municípios consorciados",
    "modalidade": "Pregão - Eletrônico",
    "linhas": [
-    "hardware",
-    "ged"
+    "hardware"
    ],
    "numero": "008",
    "fimVigencia": "2026-12-17T07:00",
-   "diasRestantes": 1,
+   "diasRestantes": 0,
    "valorEstimado": 63218280,
    "qtdItens": 10,
    "modulos": [
@@ -428,7 +427,7 @@
    ],
    "numero": "093",
    "fimVigencia": "2026-12-22T14:30",
-   "diasRestantes": 7,
+   "diasRestantes": 6,
    "valorEstimado": 545638.08,
    "qtdItens": 4,
    "modulos": [
@@ -459,7 +458,7 @@
    ],
    "numero": "PE-059",
    "fimVigencia": "2026-12-17T09:00",
-   "diasRestantes": 1,
+   "diasRestantes": 0,
    "valorEstimado": 0,
    "qtdItens": 7,
    "modulos": [
@@ -497,7 +496,7 @@
    ],
    "numero": "119",
    "fimVigencia": "2027-01-11T09:00",
-   "diasRestantes": 26,
+   "diasRestantes": 25,
    "valorEstimado": 3472285.6,
    "qtdItens": 10,
    "modulos": [
@@ -533,7 +532,7 @@
    ],
    "numero": "120",
    "fimVigencia": "2027-01-11T09:00",
-   "diasRestantes": 26,
+   "diasRestantes": 25,
    "valorEstimado": 3472285.6,
    "qtdItens": 10,
    "modulos": [
@@ -568,7 +567,7 @@
    ],
    "numero": "66",
    "fimVigencia": "2026-12-28T09:00",
-   "diasRestantes": 12,
+   "diasRestantes": 11,
    "valorEstimado": 3465445.4,
    "qtdItens": 10,
    "modulos": [
@@ -601,7 +600,7 @@
    ],
    "numero": "2",
    "fimVigencia": "2026-12-18T09:59",
-   "diasRestantes": 2,
+   "diasRestantes": 1,
    "valorEstimado": 1006896.91,
    "qtdItens": 10,
    "modulos": [
@@ -631,7 +630,7 @@
    ],
    "numero": "024",
    "fimVigencia": "2026-12-21T09:30",
-   "diasRestantes": 5,
+   "diasRestantes": 4,
    "valorEstimado": 0,
    "qtdItens": 6,
    "modulos": [
@@ -666,7 +665,7 @@
    ],
    "numero": "539",
    "fimVigencia": "2026-12-21T08:59",
-   "diasRestantes": 5,
+   "diasRestantes": 4,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -699,7 +698,7 @@
    ],
    "numero": null,
    "fimVigencia": "2027-01-06T09:00",
-   "diasRestantes": 21,
+   "diasRestantes": 20,
    "valorEstimado": 16453320.6,
    "qtdItens": 8,
    "modulos": [
@@ -730,7 +729,7 @@
    ],
    "numero": "2",
    "fimVigencia": "2027-01-06T09:00",
-   "diasRestantes": 21,
+   "diasRestantes": 20,
    "valorEstimado": 16453320.6,
    "qtdItens": 8,
    "modulos": [
@@ -762,7 +761,7 @@
    ],
    "numero": "109",
    "fimVigencia": "2026-12-29T10:00",
-   "diasRestantes": 13,
+   "diasRestantes": 12,
    "valorEstimado": 7785892.15,
    "qtdItens": 3,
    "modulos": [
@@ -792,7 +791,7 @@
    ],
    "numero": "117",
    "fimVigencia": "2026-12-18T09:30",
-   "diasRestantes": 2,
+   "diasRestantes": 1,
    "valorEstimado": 6070575,
    "qtdItens": 1,
    "modulos": [
@@ -821,7 +820,7 @@
    ],
    "numero": "115",
    "fimVigencia": "2026-12-30T10:00",
-   "diasRestantes": 14,
+   "diasRestantes": 13,
    "valorEstimado": 6862428.48,
    "qtdItens": 10,
    "modulos": [
@@ -852,7 +851,7 @@
    ],
    "numero": "90076",
    "fimVigencia": "2026-12-23T09:15",
-   "diasRestantes": 7,
+   "diasRestantes": 6,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -883,7 +882,7 @@
    ],
    "numero": "00007326",
    "fimVigencia": "2026-12-31T08:00",
-   "diasRestantes": 15,
+   "diasRestantes": 14,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -916,7 +915,7 @@
    ],
    "numero": null,
    "fimVigencia": "2026-12-27T23:59",
-   "diasRestantes": 12,
+   "diasRestantes": 11,
    "valorEstimado": 156540.24,
    "qtdItens": 3,
    "modulos": [
@@ -948,7 +947,7 @@
    ],
    "numero": "131",
    "fimVigencia": "2026-12-28T13:00",
-   "diasRestantes": 13,
+   "diasRestantes": 12,
    "valorEstimado": 71691700.48,
    "qtdItens": 1,
    "modulos": [
@@ -967,37 +966,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/00508903000188/2026/2467"
   },
   {
-   "id": "39485818000187-2026-9",
-   "orgao": "CAMARA MUNICIPAL DE JAPERI",
-   "municipio": "Japeri",
-   "uf": "RJ",
-   "objeto": "Contratação de empresa especializada para a prestação de serviços continuados de solução tecnológica integrada para modernização e gestão dos processos legislativos da Câmara Municipal de Japeri/RJ, compreendendo o fornecimento, em regime de locação, de equipamentos de hardware, o licenciamento de direito de uso de softwares e a prestação dos serviços de instalação, configuração, integração, suporte técnico, manutenção preventiva e corretiva e atualização tecnológica.",
-   "modalidade": "Pregão - Eletrônico",
-   "linhas": [
-    "hardware"
-   ],
-   "numero": "9",
-   "fimVigencia": "2026-12-16T08:01",
-   "diasRestantes": 0,
-   "valorEstimado": 204285.36,
-   "qtdItens": 1,
-   "modulos": [
-    "locacao",
-    "manutencao preventiva",
-    "suporte tecnico",
-    "instalacao",
-    "prestacao de servicos"
-   ],
-   "ader": 33,
-   "score": 68,
-   "suspeito": [],
-   "semPiso": true,
-   "valorConhecido": true,
-   "passaPiso": true,
-   "semValor": false,
-   "pncpUrl": "https://pncp.gov.br/app/editais/39485818000187/2026/9"
-  },
-  {
    "id": "14147474000175-2026-33",
    "orgao": "MUNICIPIO DE COARACI",
    "municipio": "Coaraci",
@@ -1009,7 +977,7 @@
    ],
    "numero": "024",
    "fimVigencia": "2026-12-17T23:59",
-   "diasRestantes": 2,
+   "diasRestantes": 1,
    "valorEstimado": 0,
    "qtdItens": 3,
    "modulos": [
@@ -1042,7 +1010,7 @@
    ],
    "numero": "34",
    "fimVigencia": "2026-12-18T09:00",
-   "diasRestantes": 2,
+   "diasRestantes": 1,
    "valorEstimado": 5186659.83,
    "qtdItens": 1,
    "modulos": [
@@ -1072,7 +1040,7 @@
    ],
    "numero": "164",
    "fimVigencia": "2027-01-12T09:00",
-   "diasRestantes": 27,
+   "diasRestantes": 26,
    "valorEstimado": 381480,
    "qtdItens": 1,
    "modulos": [
@@ -1101,7 +1069,7 @@
    ],
    "numero": "084",
    "fimVigencia": "2026-12-29T09:59",
-   "diasRestantes": 13,
+   "diasRestantes": 12,
    "valorEstimado": 1411153.2,
    "qtdItens": 3,
    "modulos": [
@@ -1131,7 +1099,7 @@
    ],
    "numero": "0911.01DIV",
    "fimVigencia": "2027-09-18T08:05:45",
-   "diasRestantes": 276,
+   "diasRestantes": 275,
    "valorEstimado": 0,
    "qtdItens": 6,
    "modulos": [
@@ -1168,7 +1136,7 @@
    ],
    "numero": "10",
    "fimVigencia": "2026-12-30T08:59",
-   "diasRestantes": 14,
+   "diasRestantes": 13,
    "valorEstimado": 20034.96,
    "qtdItens": 1,
    "modulos": [
@@ -1198,7 +1166,7 @@
    ],
    "numero": "66",
    "fimVigencia": "2026-12-17T09:00",
-   "diasRestantes": 1,
+   "diasRestantes": 0,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -1229,7 +1197,7 @@
    ],
    "numero": "1",
    "fimVigencia": "2026-12-29T10:00",
-   "diasRestantes": 13,
+   "diasRestantes": 12,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -1249,37 +1217,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/00394460000141/2027/11"
   },
   {
-   "id": "45189305000121-2026-195",
-   "orgao": "MUNICIPIO DE CACAPAVA",
-   "municipio": "Caçapava",
-   "uf": "SP",
-   "objeto": "Contratação de empresa especializada para a prestação de serviços de videomonitoramento urbano para disponibilização, em regime de locação, de solução integrada destinada à Secretaria Municipal de Defesa e Mobilidade Urbana, compreendendo equipamentos, softwares, licenças, conectividade, infraestrutura de comunicação, adequação do Centro de Operações Integradas – COI, instalação, configuração, integração, manutenção preventiva e corretiva, suporte técnico, técnico presencial, capacitação e demais serviços necessários ao funcionamento contínuo da solução.",
-   "modalidade": "Pregão - Eletrônico",
-   "linhas": [
-    "hardware"
-   ],
-   "numero": "055",
-   "fimVigencia": "2027-01-14T09:29",
-   "diasRestantes": 29,
-   "valorEstimado": 7809948.35,
-   "qtdItens": 1,
-   "modulos": [
-    "locacao",
-    "manutencao preventiva",
-    "suporte tecnico",
-    "instalacao",
-    "prestacao de servicos"
-   ],
-   "ader": 35,
-   "score": 49,
-   "suspeito": [],
-   "semPiso": false,
-   "valorConhecido": true,
-   "passaPiso": true,
-   "semValor": false,
-   "pncpUrl": "https://pncp.gov.br/app/editais/45189305000121/2026/195"
-  },
-  {
    "id": "46395000000139-2026-108",
    "orgao": "MUNICIPIO DE SAO PAULO",
    "municipio": "São Paulo",
@@ -1291,7 +1228,7 @@
    ],
    "numero": "235",
    "fimVigencia": "2026-12-17T10:30",
-   "diasRestantes": 1,
+   "diasRestantes": 0,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -1322,7 +1259,7 @@
    ],
    "numero": "546",
    "fimVigencia": "2026-12-18T09:00",
-   "diasRestantes": 2,
+   "diasRestantes": 1,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -1350,7 +1287,7 @@
    ],
    "numero": "2",
    "fimVigencia": "2027-01-04T09:00",
-   "diasRestantes": 19,
+   "diasRestantes": 18,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1381,7 +1318,7 @@
    ],
    "numero": "052",
    "fimVigencia": "2026-12-23T09:00",
-   "diasRestantes": 7,
+   "diasRestantes": 6,
    "valorEstimado": 9350002.75,
    "qtdItens": 10,
    "modulos": [
@@ -1415,7 +1352,7 @@
    ],
    "numero": null,
    "fimVigencia": "2027-01-04T08:59",
-   "diasRestantes": 19,
+   "diasRestantes": 18,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1445,7 +1382,7 @@
    ],
    "numero": "000016",
    "fimVigencia": "2027-07-22T12:59",
-   "diasRestantes": 219,
+   "diasRestantes": 218,
    "valorEstimado": 6901883.52,
    "qtdItens": 8,
    "modulos": [
@@ -1476,7 +1413,7 @@
    ],
    "numero": "0106",
    "fimVigencia": "2027-01-07T10:00",
-   "diasRestantes": 22,
+   "diasRestantes": 21,
    "valorEstimado": 0,
    "qtdItens": 3,
    "modulos": [
@@ -1510,7 +1447,7 @@
    ],
    "numero": "20",
    "fimVigencia": "2027-01-06T08:59",
-   "diasRestantes": 21,
+   "diasRestantes": 20,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1543,7 +1480,7 @@
    ],
    "numero": "20",
    "fimVigencia": "2027-01-06T08:59",
-   "diasRestantes": 21,
+   "diasRestantes": 20,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1575,7 +1512,7 @@
    ],
    "numero": "2026-02062",
    "fimVigencia": "2027-01-05T09:00",
-   "diasRestantes": 20,
+   "diasRestantes": 19,
    "valorEstimado": 0,
    "qtdItens": 6,
    "modulos": [
@@ -1605,7 +1542,7 @@
    ],
    "numero": "006",
    "fimVigencia": "2027-04-28T00:00",
-   "diasRestantes": 133,
+   "diasRestantes": 132,
    "valorEstimado": null,
    "qtdItens": 1,
    "modulos": [
