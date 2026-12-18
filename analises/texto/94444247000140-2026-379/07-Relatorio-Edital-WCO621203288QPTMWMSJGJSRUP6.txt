@@ -1,0 +1,1633 @@
+=== DOCUMENTO 7: Relatorio__Edital__WCO621203288QPTMWMSJGJSRUP6.pdf ===
+tipo: Edital | páginas: 49 | origem: https://pncp.gov.br/pncp-api/v1/orgaos/94444247000140/compras/2026/379/arquivos/8
+
+--- [pag. PDF 1] ---
+EDITAL
+PREGÃO ELETRÔNICO Nº 27/2026
+Processo Administrativo nº 488/2026
+1. Regime Legal: Lei 14.133/2021, Lei Complementar nº 123/2006
+2. Modalidade: Pregão
+3. Formato: Eletrônico
+4. Critério de Julgamento: Menor preço por lote único
+5. Modo de disputa: Aberto
+6. Intervalo entre os lances (item 8.3):
+Intervalo mínimo de diferença de valores entre os lances, que incidirá
+tanto em relação aos lances intermediários quanto em relação à proposta
+que cobrir a melhor oferta deverá ser de R$ 500,00 (quinhentos reais).
+7. Plataforma Eletrônica: BLL Compras – https://bll.org.br
+8. Data da Sessão Pública: 19/01/2027 (terça-feira)
+9. Horário da Sessão Pública: 08h (horário de Brasília/DF)
+10. Critério de Participação
+[ ] – Exclusiva ME/EPP
+[ ] – Ampla Concorrência com Cota Reservada ME/EPP
+[■] – Ampla Concorrência
+Edital na modalidade Pregão, no formato Eletrônico
+objetivando a contratação de empresa especializada
+para o licenciamento temporário de Sistema Integrado
+de Gestão Pública Municipal, em nuvem, com
+infraestrutura de data center e hospedagem,
+implantação, migração de dados, parametrização,
+capacitação de usuários, manutenção, suporte técnico
+e serviços técnicos especializados extraordinários sob
+demanda, destinado ao Poder Executivo Municipal,
+incluída a Saúde Municipal, à Câmara Municipal de
+Vereadores e ao Regime Próprio de Previdência Social
+– RPPS de São João do Polêsine/RS, conforme
+especificações constantes no Termo de Referência deste
+Edital.
+
+--- [pag. PDF 2] ---
+- PREÂMBULO -
+O Município de São João do Polêsine por meio de sua Prefeita Sra. Jaqueline Maria Schmitz
+Milanesi, torna público, para conhecimento dos interessados, a realização de licitação na
+modalidade PREGÃO ELETRÔNICO, do tipo menor preço por lote único, através do Sistema
+Eletrônico BLL COMPRAS, no site https://bll.org.br/, sendo o julgamento pelos servidores
+designados por Portaria1, objetivando a contratação de empresa especializada para o
+licenciamento temporário de Sistema Integrado de Gestão Pública Municipal, em nuvem, com
+infraestrutura de data center e hospedagem, implantação, migração de dados,
+parametrização, capacitação de usuários, manutenção, suporte técnico e serviços técnicos
+especializados extraordinários sob demanda, destinado ao Poder Executivo Municipal,
+incluída a Saúde Municipal, à Câmara Municipal de Vereadores e ao Regime Próprio de
+Previdência Social – RPPS de São João do Polêsine/RS, conforme especificações constantes
+neste edital e seus anexos e nos termos da Lei Federal nº 14.133, de 1º de abril de 2021 e lei
+complementar nº 123 de 14 de dezembro de 2006 e suas alterações, bem como as condições a seguir
+estabelecidas.
+O presente processo licitatório destina-se à ampla concorrência, permitindo a participação de
+quaisquer interessados que atendam às condições estabelecidas no edital, observando o tratamento
+favorecido às microempresas e empresas de pequeno porte, nos termos da Lei Complementar nº
+123/2006 e suas alterações.
+A Sessão Pública será realizada por meio do Sistema Eletrônico BLL COMPRAS, na data,
+horário e endereço eletrônico abaixo indicados:
+DATA: 19/01/2027 (terça-feira)
+HORÁRIOS2:
+Cadastramento das Propostas até as 08h00.
+Início da etapa de lances a partir das 09h00.
+ENDEREÇO ELETRÔNICO: https://bll.org.br
+1 Portaria nº 868/2026 de 17 de dezembro de 2026.
+2 Todas as referências de tempo citadas no aviso da licitação neste Edital e durante a sessão pública, observarão obrigatoriamente o horário de
+Brasília/DF e serão registradas no sistema eletrônico e na documentação relativa ao certame.
+
+--- [pag. PDF 3] ---
+1. OBSERVAÇÕES INICIAIS:
+1.1. As propostas devem ser anexadas até as 08h00 do dia 19/01/2027 (terça-feira).
+1.2. Ocorrendo qualquer fato superveniente que impeça a realização do certame na data marcada
+ou decretação de feriado, a sessão será remarcada automaticamente e terá início somente após
+comunicação via sistema aos participantes no sítio bll.org.br.
+1.3. Nos termos do Decreto Municipal nº 2.742/2022, o Município aplica a Instrução Normativa
+RFB nº 1.234/2012 e suas alterações para fins de retenção de Imposto de Renda nos
+pagamentos efetuados a pessoas jurídicas, observadas as hipóteses legais de dispensa ou
+isenção, o regime tributário comprovado pela contratada e o disposto no Termo de Referência.
+1.4. O modo de disputa será o aberto, conforme Art. 56, I da Lei Federal nº 14.133/2021.
+1.5. O orçamento da Administração NÃO terá caráter sigiloso.
+1.6. Todas as referências de tempo citadas no aviso da licitação neste Edital e durante a sessão
+pública, observarão obrigatoriamente o horário de Brasília/DF e serão registradas no sistema
+eletrônico e na documentação relativa ao certame.
+1.7. O município de São João do Polêsine/RS através do Setor de Compras e Licitações indica o e-
+mail: compras@saojoaodopolesine.rs.gov.br como via de correspondência oficial e o
+WhatsApp registrado sob número (55) 3269 1144 como mecanismo auxiliar.
+1.8. PLATAFORMA BLL COMPRAS
+1.8.1. Dúvidas relacionadas à operacionalização da plataforma
+BLL devem ser sanadas por meio do Suporte Técnico ao
+Fornecedor BLL através do fone: (41) 3097-4600, ou do e-
+mail: contato@bll.org.br
+1.8.2. O licitante, quando solicitado a apresentar os documentos
+de habilitação, deverá inseri-los no sistema eletrônico BLL Compras em campos
+disponibilizados neste, independentemente da nomenclatura do campo. É facultado ao licitante,
+ainda, o envio conjunto de todos os documentos em arquivo compactado, preferencialmente no
+formato “.zip”, em apenas um dos campos disponíveis, caso assim prefira.
+
+--- [pag. PDF 4] ---
+2. DO OBJETO
+2.1. É objeto desse processo licitatório a contratação de empresa especializada para o
+licenciamento temporário de Sistema Integrado de Gestão Pública Municipal, em nuvem, com
+infraestrutura de data center e hospedagem, implantação, migração de dados, parametrização,
+capacitação de usuários, manutenção, suporte técnico e serviços técnicos especializados
+extraordinários sob demanda, destinado ao Poder Executivo Municipal, incluída a Saúde
+Municipal, à Câmara Municipal de Vereadores e ao Regime Próprio de Previdência Social –
+RPPS de São João do Polêsine/RS, conforme as especificações do Termo de Referência e dos
+demais anexos deste Edital.
+2.2. A empresa vencedora será responsável, ainda, pela prestação de serviços de assistência
+técnica e pela atualização das versões dos sistemas a serem contratados, de forma a assegurar
+a conformidade com a legislação vigente e o atendimento às demandas dos Poderes Executivo
+e Legislativo do Município, bem como da Gestão Municipal de Saúde, conforme as
+especificações constantes no Termo de Referência.
+2.3. A solução deverá atender ao conceito de sistema único para fins do SIAFIC, mantendo base
+compartilhada, segregação lógica das unidades gestoras e controles de permissões,
+abrangendo Executivo, RPPS e Câmara.
+2.4. O critério de julgamento adotado será o de MENOR PREÇO GLOBAL DO LOTE ÚNICO,
+visando à seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a
+Administração, considerado o menor dispêndio nos termos do art. 33, inciso I, c/c o art. 34
+da Lei Federal nº 14.133/2021, observadas as exigências contidas neste Edital, no Termo de
+Referência (Anexo III) e nos demais anexos.
+2.5. A contratação por lote único não implica exigência de que todos os componentes sejam
+desenvolvidos pelo mesmo fabricante, sendo admitida utilização regular de componentes
+licenciados ou integrados, desde que a contratada permaneça responsável integral pela
+solução.
+2.6. Será admitida a participação de qualquer empresa que satisfaça as condições estabelecidas
+neste Edital de licitação.
+
+--- [pag. PDF 5] ---
+2.7. Da indivisibilidade do objeto
+2.7.1. A reunião dos itens comerciais em lote único, sem adjudicação isolada de módulos,
+fundamenta-se na necessidade de entrega de solução operacionalmente integrada, com
+coordenação centralizada de cronograma, implantação, migração, segurança da
+informação, suporte técnico, níveis mínimos de serviço e continuidade operacional,
+mitigando riscos de incompatibilidade entre interfaces, retrabalho cadastral e conflitos
+de responsabilidade entre múltiplos fornecedores, observada a unicidade do SIAFIC e
+preservada a competitividade pela admissão de consórcios e de componentes
+licenciados de diferentes fabricantes, conforme detalhado no Termo de Referência e no
+Estudo Técnico Preliminar.
+2.8. Estimativa do valor da Contratação:
+2.8.1. Conforme pesquisa de preços consolidada no Estudo Técnico Preliminar (Anexo II) e
+no Termo de Referência, estima-se para a contratação almejada o valor global máximo
+de R$ 367.631,92 (trezentos e sessenta e sete mil, seiscentos e trinta e um reais e
+noventa e dois centavos), distribuído nos 17 (dezessete) itens de composição comercial
+do lote único.
+2.9. Visita Técnica (Facultativa)
+2.9.1. A licitante poderá, caso julgue necessário, realizar visita técnica facultativa aos
+ambientes tecnológicos da Prefeitura Municipal de São João do Polêsine/RS até 1 (um)
+dia útil antes da data de abertura da sessão pública, junto ao Setor de TI, mediante
+agendamento prévio pelo e-mail ti@saojoaodopolesine.rs.gov.br, assegurado o acesso
+isonômico a todos os interessados.
+3. DA PARTICIPAÇÃO DO CERTAME
+3.1. Para participar do certame, o licitante deve providenciar o seu credenciamento, com
+atribuição de chave e senha, diretamente junto ao provedor do sistema, onde deverá informar-
+se a respeito do seu funcionamento, regulamento e instruções para a sua correta utilização.
+3.2. As instruções para o credenciamento podem ser acessadas no seguinte sítio eletrônico:
+https://bll.org.br/
+3.3. É de responsabilidade do licitante, além de credenciar-se previamente no sistema
+eletrônico utilizado no certame e de cumprir as regras do presente edital:
+3.3.1. Responsabilizar-se formalmente pelas transações efetuadas em seu nome, assumir
+
+--- [pag. PDF 6] ---
+como firmes e verdadeiras suas propostas e seus lances, inclusive os atos praticados
+diretamente ou por seu representante, excluída a responsabilidade do provedor do
+sistema ou do órgão ou entidade promotora da licitação por eventuais danos decorrentes
+de uso indevido da senha, ainda que por terceiros;
+3.3.2. Acompanhar as operações no sistema eletrônico durante o processo licitatório e
+responsabilizar-se pelo ônus decorrente da perda de negócios diante da inobservância de
+mensagens emitidas pelo sistema ou de sua desconexão;
+3.3.3. Comunicar imediatamente ao provedor do sistema qualquer acontecimento que possa
+comprometer o sigilo ou a inviabilidade do uso da senha, para imediato bloqueio de
+acesso;
+3.3.4. Utilizar a chave de identificação e a senha de acesso para participar do pregão na forma
+eletrônica; e
+3.3.5. Solicitar o cancelamento da chave de identificação ou da senha de acesso por
+interesse próprio.
+3.4. É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais nos
+Sistemas relacionados no item anterior e mantê-los atualizados junto aos órgãos responsáveis
+pela informação, devendo proceder, imediatamente, à correção ou à alteração dos registros tão
+logo identifique incorreção ou aqueles se tornem desatualizados.
+3.5. A não observância do disposto no subitem anterior, caso comprometa a regularidade cadastral
+ou documental exigida e não seja sanada em sede de diligência nos termos do art. 64 da Lei
+Federal nº 14.133/2021, poderá ensejar a inabilitação do licitante.
+3.6. Não poderão disputar esta licitação ou participar da execução do contrato, direta ou
+indiretamente, os interessados que se enquadrem nas vedações previstas na Seção 6 deste
+Edital e nos arts. 9º, § 1º, e 14 da Lei Federal nº 14.133/2021. Será admitida a participação de
+pessoas jurídicas reunidas em consórcio, nos termos do art. 15 da Lei Federal nº 14.133/2021
+e no Termo de Referência.
+3.6.1. A participação em consórcio observará o art. 15 da Lei Federal nº 14.133/2021 e as
+seguintes condições:
+a) comprovação de compromisso público ou particular de constituição de
+consórcio, subscrito pelos consorciados;
+b) indicação da empresa líder do consórcio, responsável por sua representação
+perante a Administração;
+c) admissão, para a habilitação técnica, do somatório dos quantitativos de cada
+consorciado e, para a habilitação econômico-financeira, do somatório dos
+valores de cada consorciado;
+
+--- [pag. PDF 7] ---
+d) impedimento de a empresa consorciada participar, na mesma licitação, de mais
+de um consórcio ou de forma isolada;
+e) responsabilidade solidária dos integrantes pelos atos praticados em consórcio,
+tanto na fase de licitação quanto na de execução do contrato.
+3.6.2. O licitante vencedor é obrigado a promover, antes da celebração do contrato, a
+constituição e o registro do consórcio, nos termos do compromisso referido na alínea
+“a” do subitem 3.6.1.
+3.7. O impedimento de que trata o item 3.6 será também aplicado ao licitante que atue em
+substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção
+a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente
+comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do licitante.
+3.8. Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico.
+3.9. É de responsabilidade exclusiva do licitante a correta operação da plataforma eletrônica,
+incluindo o uso adequado de seus recursos e funcionalidades, sendo de sua inteira
+responsabilidade quaisquer falhas, omissões, erros de manuseio, dificuldades técnicas ou
+indisponibilidades decorrentes de uso inadequado, bem como a manutenção de
+equipamentos, softwares, conexões de internet e demais meios necessários para sua
+participação no certame.
+4. ENVIO DAS PROPOSTAS E DOS DOCUMENTOS DE HABILITAÇÃO
+4.1. As propostas deverão ser enviadas exclusivamente por meio eletrônico, via sistema BLL
+Compras, até a data e horário estabelecidos no preâmbulo deste edital, em conformidade com
+o art. 17, §2º da Lei nº 14.133/2021.
+4.1.1. As propostas poderão ser retiradas ou substituídas até o momento da abertura da sessão
+pública.
+4.2. Para fins de habilitação, a empresa com a proposta classificada em primeiro lugar deverá,
+quando solicitada, apresentar os documentos de habilitação e a proposta final readequada, por
+meio do sistema eletrônico, no prazo estabelecido pelo pregoeiro ou agente de contratação, o
+qual não poderá ser inferior a 2 (duas) horas a contar da convocação, observado o princípio da
+razoabilidade e os meios de comunicação utilizados, nos termos do art. 64 da Lei nº
+14.133/2021.
+4.2.1. Os documentos referidos no item 4.2. serão solicitados apenas após finalização da
+etapa/fase de lances e negociação, somente da empresa com a proposta melhor
+
+--- [pag. PDF 8] ---
+classificada.
+4.2.2. Caso a empresa melhor classificada seja inabilitada ou desclassificada, a convocação
+seguirá a ordem de classificação
+4.3. Outros eventuais documentos complementares à proposta e à habilitação, que venham a ser
+solicitados pelo sistema e/ou pelo Agente de Contratação ou Comissão de Licitações, deverão
+ser encaminhados, via sistema BLL Compras, na opção “Documentos Complementares”, em
+prazo definido pelo Pregoeiro ou Agente de Contratação e não inferior a 02 (duas) horas
+contado do recebimento da solicitação.
+4.4. Os prazos mencionados nos itens 4.2. e 4.3., poderão ser prorrogados, desde que solicitado,
+motivado e aceito pelo pregoeiro ou agente de contratação.
+Observação: O licitante que, injustificadamente, deixar de apresentar a documentação solicitada
+nos prazos estabelecidos será desclassificado ou inabilitado, conforme a fase procedimental
+correspondente, e estará sujeito às sanções administrativas previstas neste Edital e no art. 155 da Lei
+Federal nº 14.133/2021.
+4.5. Os licitantes poderão deixar de apresentar os documentos de habilitação que constem no
+SICAF, assegurado aos demais licitantes o direito de acesso aos dados constantes dos
+sistemas.
+4.6. Nos valores propostos deverão estar incluídos todos os custos operacionais, encargos
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou
+indiretamente na execução do objeto.
+4.7. O licitante, quando solicitado a apresentar os documentos de habilitação, deverá inseri-los
+no sistema eletrônico nos campos disponibilizados neste, independentemente da
+nomenclatura do campo. É facultado ao licitante, ainda, o envio conjunto de todos os
+documentos em arquivo compactado, preferencialmente no formato “.zip”, em apenas um dos
+campos disponíveis, caso assim prefira.
+5. PROPOSTA
+5.1. O prazo de validade da proposta será de, no mínimo, 90 (noventa) dias, a contar da data de
+abertura da sessão, estabelecida no preâmbulo desse edital.
+
+--- [pag. PDF 9] ---
+5.2. Os licitantes deverão registrar suas propostas iniciais no sistema eletrônico exclusivamente
+pelo valor global do lote único, sem qualquer elemento que identifique a proponente antes do
+encerramento da etapa de lances, observando o item 5.4. A planilha comercial discriminada
+dos itens e a identificação técnica exigida no Termo de Referência serão apresentadas pelo
+licitante melhor classificado na fase de encaminhamento da proposta readequada.
+5.3. Qualquer elemento que possa identificar o licitante importará na desclassificação da
+proposta, razão pela qual os licitantes não poderão encaminhar documentos com timbre ou
+logomarca da empresa, assinatura ou carimbo de sócios ou outra informação que possa levar a
+sua identificação, até que se encerre a etapa de lances.
+5.4. Nos casos em que a marca identificar a licitante, deverá constar a expressão “Marca
+própria” ou em caso de Serviços, orienta-se pelo uso da expressão “Serviço”.
+5.5. Serão desclassificadas as propostas que se apresentarem em desconformidade com este edital,
+bem como com preços unitários e/ou global superestimado ou inexequível.
+5.6. No preço proposto deverão estar incluídas quaisquer vantagens, abatimentos, impostos, taxas
+e contribuições sociais, obrigações trabalhistas, previdenciárias, fiscais e comerciais, que
+eventualmente incidam sobre a operação e correrão por conta da licitante vencedora.
+6. VEDAÇÕES
+6.1. Não poderão disputar esta licitação ou participar da execução do contrato, direta ou
+indiretamente:
+a) aquele que não atenda às condições deste Edital e de seus Anexos;
+b) autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou
+jurídica, quando a licitação versar sobre serviços ou fornecimento de bens a ele
+relacionados;
+c) empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico
+ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente,
+controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com
+direito a voto, responsável técnico ou subcontratado, quando a licitação versar sobre
+serviços ou fornecimento de bens a ela necessários;
+d) pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de
+participar da licitação em decorrência de sanção que lhe foi imposta;
+e) aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira,
+trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente
+público que desempenhe função na licitação ou atue na fiscalização ou na gestão do
+
+--- [pag. PDF 10] ---
+contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou
+por afinidade, até o terceiro grau;
+f) empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15 de
+dezembro de 1976, concorrendo entre si;
+g) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital, tenha
+sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho
+infantil, por submissão de trabalhadores a condições análogas às de escravo ou por
+contratação de adolescentes nos casos vedados pela legislação trabalhista;
+h) agente público do órgão ou entidade licitante, devendo ser observadas as situações que
+possam configurar conflito de interesses no exercício ou após o exercício do cargo ou
+emprego, nos termos da legislação que disciplina a matéria, conforme § 1º do art. 9º da
+Lei Federal nº 14.133/2021;
+i) Organizações da Sociedade Civil de Interesse Público – OSCIP, atuando nessa
+condição.
+6.2. O impedimento de que trata a alínea 'd' do subitem 6.1 será também aplicado ao licitante que
+atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da
+sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que
+devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do
+licitante.
+6.3. Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico.
+6.4. O disposto nas alíneas 'b' e 'c' do subitem 6.1 não impede a licitação ou a contratação de
+serviço que inclua como encargo do contratado a elaboração do projeto básico e do projeto
+executivo, nas contratações integradas, e do projeto executivo, nos demais regimes de
+execução.
+7. ABERTURA DA SESSÃO PÚBLICA
+7.1. No dia e hora indicados no preâmbulo, o Agente de Contratação/Pregoeiro abrirá a sessão
+pública, mediante a utilização de sua chave e senha.
+7.2. O licitante poderá participar da sessão pública na internet, mediante a utilização de sua chave
+de acesso e senha, e deverá acompanhar o andamento do certame e as operações realizadas no
+sistema eletrônico durante toda a sessão pública, ficando responsável pela perda de negócios
+diante da inobservância de mensagens emitidas pelo sistema ou de sua desconexão, conforme
+item 3.3.2 deste Edital.
+7.3. A comunicação entre a Comissão ou Agente de Contratação e os licitantes ocorrerá mediante
+
+--- [pag. PDF 11] ---
+troca de mensagens em campo próprio do sistema eletrônico.
+7.4. Iniciada a sessão, as propostas de preços contendo a descrição do objeto e do valor estarão
+disponíveis na internet.
+8. CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE LANCES
+8.1. O Agente de Contratação/Pregoeiro verificará as propostas apresentadas e desclassificará
+fundamentadamente aquelas que não estejam em conformidade com os requisitos
+estabelecidos no edital, em atendimento ao art. 59, da Lei Federal nº 14.133/2021.
+8.2. Serão desclassificadas as propostas que:
+8.2.1.1. contiverem vícios insanáveis;
+8.2.1.2. não obedecerem às especificações técnicas pormenorizadas no edital;
+8.2.1.3. apresentarem preços inexequíveis ou permanecerem acima do orçamento estimado
+para a contratação;
+8.2.1.4. não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+8.2.1.5. apresentarem desconformidade com quaisquer outras exigências do edital, desde que
+insanável.
+8.3. O intervalo mínimo de diferença de valores entre os lances, que incidirá tanto em relação aos
+lances intermediários quanto em relação à proposta que cobrir a melhor oferta deverá ser de
+R$ 500,00 (quinhentos reais).
+8.4. A verificação da conformidade das propostas poderá ser feita exclusivamente em relação à
+proposta mais bem classificada.
+8.5. Quaisquer inserções na proposta que visem modificar, extinguir ou criar direitos, sem
+previsão no edital, serão tidas como inexistentes, aproveitando-se a proposta no que não for
+conflitante com o instrumento convocatório.
+8.6. As propostas classificadas serão ordenadas pelo sistema e o Pregoeiro/Agente de Contratação
+dará início à fase competitiva, oportunidade em que todos os licitantes classificados poderão
+encaminhar lances exclusivamente por meio do sistema eletrônico.
+8.7. Somente poderão participar da fase competitiva os autores das propostas classificadas.
+8.8. Os licitantes poderão oferecer lances sucessivos e serão informados, em tempo real, do valor
+do menor lance registrado, vedada a identificação do seu autor, observando o tempo fixado
+para duração da etapa competitiva, e as seguintes regras:
+8.8.1. O licitante será imediatamente informado do recebimento do lance e do valor
+
+--- [pag. PDF 12] ---
+consignado no registro.
+8.8.2. O licitante somente poderá ofertar valor inferior ao último lance por ele ofertado e
+registrado pelo sistema.
+8.8.3. Não serão aceitos dois ou mais lances iguais e prevalecerá aquele que for recebido e
+registrado primeiro.
+8.8.4. São admitidos lances intermediários, considerados os lances iguais ou superiores ao
+menor já ofertado.
+8.9. A Administração poderá realizar diligências para aferir a exequibilidade das propostas ou
+exigir dos licitantes que ela seja demonstrada.
+9. MODO DE DISPUTA
+9.1. O procedimento seguirá de acordo com o modo de disputa adotado.
+9.2. Será adotado o modo de disputa Aberto.
+9.3. No modo de disputa “Aberto”, os licitantes apresentarão lances públicos e sucessivos, com
+prorrogações.
+9.3.1. A etapa de lances da sessão pública terá duração de 10 (dez) minutos e, após isso, será
+prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos 2
+(dois) minutos do período de duração da sessão pública.
+9.3.2. A prorrogação automática da etapa de lances, de que trata o subitem anterior, será de 2
+(dois) minutos e ocorrerá sucessivamente sempre que houver lances enviados nesse
+período de prorrogação, inclusive no caso de lances intermediários.
+9.3.3. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão pública
+encerrar-se-á automaticamente, e o sistema ordenará e divulgará os lances conforme a
+ordem final de classificação.
+9.3.4. Definida a melhor proposta, se a diferença em relação à proposta classificada em
+segundo lugar for de pelo menos 5% (cinco por cento), o Pregoeiro, auxiliado pela
+equipe de apoio, poderá admitir o reinício da disputa aberta, para a definição das demais
+colocações.
+9.4. Após o término dos prazos estabelecidos nos subitens anteriores, o sistema ordenará e
+divulgará os lances segundo a ordem crescente de valores.
+9.5. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for recebido
+e registrado em primeiro lugar.
+9.6. Durante o transcurso da sessão pública, os licitantes serão informados, em tempo real, do
+valor do menor lance registrado, vedada a identificação do licitante.
+
+--- [pag. PDF 13] ---
+9.7. No caso de desconexão com o Agente de Contratação/Pregoeiro, no decorrer da etapa
+competitiva da licitação, o sistema eletrônico poderá permanecer acessível aos licitantes para
+a recepção dos lances.
+9.8. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+9.9. Quando a desconexão do sistema eletrônico para o Pregoeiro persistir por tempo superior a 10
+(dez) minutos, a sessão pública será suspensa e reiniciada somente decorridas 24 (vinte e
+quatro) horas após a comunicação do fato aos participantes, no sítio eletrônico
+https://bll.org.br.
+10. CRITÉRIOS DE DESEMPATE
+10.1. Encerrada etapa de envio de lances, será apurada a ocorrência de empate, nos termos dos arts.
+44 e 45 da Lei Complementar nº 123/2006, sendo assegurada, como critério do desempate,
+preferência de contratação para as beneficiárias enquadradas nos critérios da referida lei;
+10.1.1. Entende-se como empate, para fins da Lei Complementar nº 123/2006, aquelas
+situações cujas propostas apresentadas pelas beneficiárias sejam iguais ou superiores
+em até 5% (cinco por cento) à proposta de menor valor, desde que ofertada por
+empresa não beneficiada pela LC 123/2006.
+10.1.2. Ocorrendo o empate, na forma do subitem anterior, proceder-se-á da seguinte forma:
+a) A beneficiária detentora da proposta de menor valor será convocada via sistema
+para apresentar, no prazo de 05 (cinco) minutos, nova proposta, inferior àquela
+considerada, até então, de menor preço, situação em que será declarada vencedora
+do certame.
+b) Se a beneficiária, convocada na forma da alínea anterior, não apresentar nova
+proposta, inferior à de menor preço, será facultada, pela ordem de classificação, às
+demais microempresas, empresas de pequeno porte, que se enquadrarem na
+hipótese do item 10.1. deste edital, a apresentação de nova proposta, no prazo
+previsto na alínea “a” deste item.
+10.1.3. O disposto no item 10.1.2. não se aplica às hipóteses em que a proposta de menor
+valor inicial tiver sido apresentado por beneficiária da LC nº 123/2006.
+10.2. Se não houver licitante que atenda ao item 10.1 e seus subitens, serão utilizados os seguintes
+critérios de desempate, nesta ordem, de acordo com o art. 60 da Lei Federal nº 14.133/2021:
+a) disputa final, hipótese em que os licitantes empatados poderão apresentar nova proposta
+em ato contínuo à classificação;
+b) avaliação do desempenho contratual prévio dos licitantes, para a qual serão utilizados
+
+--- [pag. PDF 14] ---
+registros cadastrais para efeito de atesto de cumprimento de obrigações decorrentes de
+outras contratações;
+c) desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no
+ambiente de trabalho, conforme regulamento;
+d) desenvolvimento pelo licitante de programa de integridade, conforme orientações dos
+órgãos de controle.
+10.3. Em igualdade de condições, se não houver desempate, será assegurada preferência,
+sucessivamente, aos bens e serviços produzidos ou prestados por:
+a) empresas estabelecidas no território do Estado do Rio Grande do Sul;
+b) empresas brasileiras;
+c) empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
+d) empresas que comprovem a prática de mitigação, nos termos da Lei nº 12.187, de 29 de
+dezembro de 2009.
+11. NEGOCIAÇÃO E JULGAMENTO
+11.1. Encerrada a etapa de envio de lances da sessão pública, inclusive com a realização do
+desempate, se for o caso, o Agente de Contratação/Pregoeiro deverá encaminhar, pelo sistema
+eletrônico, contraproposta ao licitante que tenha apresentado o melhor preço, para que seja
+obtida melhor proposta.
+11.2. A resposta à contraproposta e o envio de documentos complementares, necessários ao
+julgamento da aceitabilidade da proposta, inclusive a sua adequação ao último lance ofertado,
+que sejam solicitados pelo Agente de Contratação/Pregoeiro, deverão ser encaminhados no
+prazo fixado no item 4.3 deste Edital
+11.3. Encerrada a etapa de negociação, será examinada a proposta classificada em primeiro lugar
+quanto à adequação ao objeto e à compatibilidade do preço em relação valor de referência da
+Administração.
+11.4. Não serão consideradas, para julgamento das propostas, vantagens não previstas no edital.
+12. DO ENCAMINHAMENTO DA PROPOSTA VENCEDORA
+12.1. Após a negociação, o Agente de Contratação/Pregoeiro solicitará ao licitante mais bem
+classificado, o envio da proposta adequada ao último lance ofertado, em prazo não inferior a
+02 (duas) horas.
+12.1.1. O prazo que se refere o item 12.1 poderá ser prorrogado por igual período pelo Agente
+
+--- [pag. PDF 15] ---
+de Contratação/Pregoeiro quando:
+a) por solicitação do licitante, mediante justificativa formalizada no chat antes do
+término do prazo inicial e devidamente aceita pelo Pregoeiro;
+b) a critério da Comissão ou Agente de Contratação.
+12.2. A PROPOSTA READEQUADA de preços deverá ser elaborada conforme a planilha de
+composição pertencente ao Termo de Referência e conter:
+12.2.1. Discriminação completa dos itens comerciais do lote único, com suas respectivas
+quantidades, unidades de medida, preços unitários e valores totais, observados os limites
+máximos do Termo de Referência.
+12.2.2. Dados da empresa (Razão Social, CNPJ, endereço completo, telefone, e-mail);
+12.2.3. Conter o preço global e unitários para a execução dos serviços, objeto desta licitação.
+12.2.4. Dados bancários: Número do Banco, Razão Social do Banco e Número da Conta Corrente.
+12.2.5. Validade da Proposta: conforme item 5.1.
+12.3. Preços deverão ser expressos em moeda corrente nacional, com duas casas após a vírgula, o
+valor unitário em algarismos e o valor global em algarismos e por extenso;
+12.4. A proposta readequada deverá ser documentada nos autos e será levada em consideração no
+decorrer da execução do Contrato e aplicação de eventual sanção à Contratada, se for o caso.
+12.5. Ocorrendo divergência entre os preços unitários e o valor total, prevalecerão os valores
+unitários.
+12.6. A oferta deverá ser firme e precisa, limitada, rigorosamente, ao objeto deste Edital, sem
+conter alternativas de preço ou de qualquer outra condição que induza o julgamento a mais de
+um resultado, sob pena de desclassificação.
+12.7. Poderão ser admitidos, pelo Agente de Contratação/Pregoeiro, erros de naturezas formais,
+desde que não comprometam o interesse público e da Administração.
+12.8. Os limites de preço global e de preços unitários máximos serão verificados na proposta
+readequada, após a negociação, observado o Termo de Referência, vedada a aceitação de valor
+global ou unitário superior ao estimado pela Administração.
+13. DO JULGAMENTO DA PROPOSTA VENCEDORA
+13.1. Recebida a proposta, o Agente de Contratação/Pregoeiro verificará se o licitante
+provisoriamente classificado em primeiro lugar atende às condições de participação no
+
+--- [pag. PDF 16] ---
+certame, conforme previsto no art. 14 da Lei nº 14.133/2021.
+13.2. Na hipótese de necessidade de suspensão da sessão pública para a realização de diligências,
+com vistas ao saneamento das propostas, a sessão pública somente poderá ser reiniciada
+mediante aviso prévio no sistema com, no mínimo, 24 (vinte e quatro) horas de
+antecedência, e a ocorrência será registrada em ata.
+13.3. O Agente de Contratação/Pregoeiro poderá convocar o licitante para enviar documento
+digital complementar, por meio de funcionalidade disponível no sistema, em prazo não
+inferior a 02 (duas) horas, sob pena de não aceitação da proposta.
+13.4. O prazo estabelecido poderá ser prorrogado pelo Agente de Contratação/Pregoeiro por
+solicitação escrita e justificada do licitante, formulada antes de findo o prazo, e formalmente
+aceito pelo o Agente de Contratação/Pregoeiro.
+13.5. Havendo necessidade, o Agente de Contratação/Pregoeiro suspenderá a sessão, informando
+no “chat” a nova data e horário para a sua continuidade.
+13.6. Caso a proposta ou lance vencedor for desclassificado, o Agente de Contratação/Pregoeiro
+examinará a proposta ou lance subsequente, e, assim sucessivamente, na ordem de
+classificação.
+13.7. O Agente de Contratação/Pregoeiro poderá encaminhar, por meio do sistema eletrônico,
+contraproposta ao licitante que apresentou o lance mais vantajoso, com o fim de negociar a
+obtenção de melhor preço, vedada a negociação em condições diversas das previstas neste
+Edital.
+13.8. Também nas hipóteses em que o Agente de Contratação/Pregoeiro não aceitar a proposta e
+passar à subsequente, poderá negociar com o licitante para que seja obtido preço melhor.
+13.9. A negociação será realizada por meio do sistema, podendo ser acompanhada pelos demais
+licitantes.
+13.10. Não serão consideradas, para julgamento das propostas, vantagens não previstas no edital.
+14. DOS DOCUMENTOS DE HABILITAÇÃO E JULGAMENTO
+14.1. Para habilitação dos licitantes, serão exigidos os documentos necessários e suficientes da
+empresa com proposta classificada em primeiro lugar, a fim de demonstrar a capacidade do
+licitante de realizar o objeto da licitação, nos termos dos arts. 62 a 70 da Lei nº 14.133, de
+2021.
+14.2. Será exigida a apresentação dos documentos de habilitação apenas do licitante com
+proposta classificada em primeiro lugar.
+
+--- [pag. PDF 17] ---
+14.3. Após a apresentação dos documentos de habilitação, fica vedada a substituição ou a
+apresentação de novos documentos, salvo em sede de diligência, para:
+14.3.1. Complementação de informações acerca dos documentos já apresentados pelos
+licitantes e desde que necessária para apurar fatos existentes à época da abertura do
+certame;
+14.3.2. Atualização de documentos cuja validade tenha expirado após a data de recebimento
+das propostas.
+14.3.3. A verificação pelo Agente de Contratação/Pregoeiro em sítios eletrônicos oficiais de
+órgãos e entidades emissores de certidões constitui meio legal de prova, para fins de
+habilitação.
+14.4. O Agente de Contratação/Pregoeiro poderá, na análise dos documentos de habilitação, sanar
+erros ou falhas que não alterem a substância dos documentos e sua validade jurídica,
+mediante decisão fundamentada, registrada em ata e acessível a todos, atribuindo-lhes
+eficácia para fins de habilitação.
+14.5. Na hipótese de o licitante não atender às exigências para habilitação, o Agente de
+Contratação/Pregoeiro examinará a proposta subsequente e assim sucessivamente, na ordem
+de classificação, até a apuração de uma proposta que atenda ao edital de licitação.
+14.6. Serão disponibilizados para acesso público os documentos de habilitação dos licitantes
+convocados para a apresentação da documentação de habilitação.
+14.7. A comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de
+pequeno porte será exigida nos termos do art. 43, § 1º, da Lei Complementar nº 123/2006 c/c
+o art. 4º da Lei Federal nº 14.133/2021.
+14.8. Os documentos de habilitação serão apresentados em formato digital, nos termos dos arts.
+12, incisos IV e V, e 70, inciso I, da Lei Federal nº 14.133/2021, somente sendo exigida a
+apresentação de documentos originais ou cópias autenticadas quando houver dúvida
+fundamentada quanto à integridade do documento digital ou quando a lei expressamente o
+exigir.
+14.9. Os documentos de habilitação deverão estar em nome do licitante, com o número do CNPJ e
+endereço respectivo, observando o seguinte:
+14.9.1. Se o licitante for matriz da empresa, todos os documentos deverão estar em nome da
+matriz;
+14.9.2. Se o licitante for filial, todos os documentos deverão estar em nome da filial, exceto
+as certidões expedidas pela União e documentos técnicos que poderão estar em nome
+da matriz;
+14.10. O julgamento da fase de habilitação somente poderá ocorrer mediante aviso prévio no
+
+--- [pag. PDF 18] ---
+sistema com, no mínimo, 24 (vinte e quatro) horas de antecedência, e a ocorrência será
+registrada em ata.
+14.11. Caso a proposta mais vantajosa seja ofertada por licitante qualificada como microempresa
+ou empresa de pequeno porte, e uma vez constatada a existência de alguma restrição no que
+tange à regularidade fiscal e trabalhista, a mesma será convocada para, no prazo de 5 (cinco)
+dias úteis, após a declaração do vencedor, comprovar a regularização. O prazo poderá ser
+prorrogado por igual período, a critério da administração pública, quando requerida pelo
+licitante, mediante apresentação de justificativa, no decorrer do prazo inicial.
+14.12. A não regularização fiscal e trabalhista no prazo previsto no subitem anterior acarretará a
+inabilitação do licitante, sem prejuízo das sanções previstas neste Edital, sendo facultada a
+convocação dos licitantes remanescentes, na ordem de classificação. Se, na ordem de
+classificação, seguir-se outra microempresa, empresa de pequeno porte ou sociedade
+cooperativa com alguma restrição na documentação fiscal e trabalhista, será concedido o
+mesmo prazo para regularização.
+15. A HABILITAÇÃO do licitante vencedor será verificada mediante apresentação dos
+seguintes documentos:
+15.1. HABILITAÇÃO JURÍDICA
+a) Empresário individual: inscrição no Registro Público de Empresas Mercantis, a cargo da
+Junta Comercial da respectiva sede;
+b) Microempreendedor Individual – MEI: Certificado da Condição de Microempreendedor
+Individual – CCMEI.
+c) Sociedade empresária, sociedade limitada unipessoal – SLU ou sociedade identificada
+como empresa individual de responsabilidade limitada: inscrição do ato constitutivo,
+estatuto ou contrato social em vigor no Registro Público de Empresas Mercantis, a cargo da
+Junta Comercial da respectiva sede, acompanhada de documento comprobatório de seus
+administradores.
+d) Sociedade simples: inscrição do ato constitutivo no Registro Civil de Pessoas Jurídicas do
+local de sua sede, acompanhada de documento comprobatório de seus administradores.
+
+--- [pag. PDF 19] ---
+15.2. REGULARIDADE FISCAL, SOCIAL E TRABALHISTA
+a) CNPJ - Comprovante de inscrição no Cadastro Nacional de Pessoas Jurídicas;
+b) Comprovante de inscrição no cadastro de contribuintes municipal ou estadual, relativo ao
+domicílio ou sede da empresa licitante, pertinente ao seu ramo de atividade e compatível com
+o objeto contratual;
+c) Prova de regularidade quanto aos tributos e encargos sociais administrados pela Secretaria
+da Receita Federal do Brasil - RFB e quanto à Dívida Ativa da União administrada pela
+Procuradoria Geral da Fazenda Nacional – PGFN (Certidão Conjunta Negativa);
+d) Certidão que prove a regularidade para com a Fazenda Estadual;
+e) Certidão que prove a regularidade para com a Fazenda Municipal da jurisdição fiscal do
+estabelecimento do licitante;
+f) Prova de regularidade relativa ao Fundo de Garantia por Tempo de Serviço (FGTS),
+demonstrando situação regular no cumprimento dos encargos sociais instituídos por lei;
+g) Prova de Inexistência de débitos inadimplidos perante a Justiça do trabalho (CNDT),
+mediante a apresentação de Certidão Negativa, nos termos do Título VII-A da Consolidação
+das Leis do Trabalho, aprovada pelo Decreto Lei nº 5.452, de 1º de maio de 1943.
+15.3. HABILITAÇÃO ECONÔMICO-FINANCEIRA
+15.3.1. Balanço Patrimonial dos 02 (dois) últimos exercícios sociais, devidamente autenticado
+na Junta Comercial, ou no Sistema Público de Escrituração Digital – SPED.
+15.3.1.1. É vedada a substituição do balanço por balancete ou balanço provisório.
+15.3.1.2. As empresas criadas no exercício financeiro da licitação deverão atender a todas
+as exigências da habilitação e ficarão autorizadas a substituir os demonstrativos
+contábeis pelo Balanço de Abertura.
+15.3.1.3. Os licitantes que utilizam a escrituração contábil digital - ECD e que aguardam
+a autenticação do balanço patrimonial pela Junta Comercial poderão apresentar,
+em substituição ao registro, o protocolo de envio, no Sistema Público de
+Escrituração Digital - SPED, do balanço à Receita Federal do Brasil.
+15.3.1.4. O documento referido no item 15.3.1 limitar-se-á ao último exercício no caso de
+a pessoa jurídica ter sido constituída há menos de 2 (dois) anos.
+15.3.1.5. Declaração, assinada por profissional habilitado da área contábil, que ateste
+o atendimento pela licitante, dos índices econômicos abaixo referidos, para
+comprovação de sua boa situação financeira e econômica (modelo disponível
+
+--- [pag. PDF 20] ---
+nos anexos):
+INDICADORES FÓRMULA INDICES MÍNIMOS
+Liquidez Corrente (LC) LC = (AC/PC) 1,00
+Liquidez Geral (LG) LG = (AC+RLP) / (PC+PÑC) 1,00
+Solvência Geral (SG) SG = AT / (PC + PÑC) 1,00
+Onde: AC = Ativo Circulante | AT = Ativo Total | PC = Passivo Circulante | PÑC = Passivo Não Circulante | RLP = Realizável a
+Longo Prazo;
+15.3.1.6. Os índices econômicos indicados na Lei Federal nº 14.133/2021, notadamente
+no artigo 69, caput, destinam-se, exclusivamente, à seleção dos licitantes com
+capacidade econômico-financeira suficiente a assegurar a execução integral do
+contrato. O objetivo, portanto, é prevenir a Administração Pública para que
+empresas aventureiras e sem quaisquer responsabilidades ou respaldo
+financeiro, possam vir a participar e vencer o certame e, durante a execução da
+obrigação contratada, não apresentar capacidade para concluir o objeto da
+obrigação.
+15.3.2. Para fins de comprovação da qualificação econômico-financeira, serão considerados como
+Balanço Patrimonial os seguintes documentos, conforme o regime de escrituração adotado
+pela licitante:
+a) Balanço Patrimonial e Demonstrações Contábeis do(s) exercício(s) social(is)
+exigível(is), devidamente registrados na Junta Comercial competente, quando sujeitos a
+registro;
+b) Balanço Patrimonial e Demonstrações Contábeis extraídos do Sistema Público de
+Escrituração Digital – SPED, acompanhados do Recibo de Entrega da Escrituração
+Contábil Digital (ECD) e dos respectivos Termos de Abertura e Encerramento;
+c) Para as empresas dispensadas da ECD ou do registro na Junta Comercial, os
+documentos contábeis exigidos pela legislação específica aplicável, assinados pelo
+representante legal da empresa e por profissional legalmente habilitado no Conselho
+Regional de Contabilidade – CRC, quando exigível;
+d) Balanço de Abertura, para as empresas constituídas no exercício financeiro da
+licitação, na forma da legislação vigente.
+
+--- [pag. PDF 21] ---
+15.3.3. Certidão negativa de feitos sobre falência expedida pelo distribuidor da sede do licitante,
+dentro do prazo de validade consignado no documento ou, na ausência deste, emitida há
+no máximo 90 (noventa) dias anteriores à data da sessão pública, nos termos do art. 69,
+inciso II, da Lei Federal nº 14.133/2021.
+15.3.3.1. Para empresas em recuperação judicial, será admitida a participação mediante
+apresentação de certidão emitida pela instância judicial competente que ateste estar
+a interessada apta econômica e financeiramente a participar de procedimento
+licitatório.
+15.4. Os documentos que dependam de prazo de validade e que não contenham esse prazo
+especificado no próprio corpo, em lei ou neste processo, devem ter sido expedidos em no
+máximo 90 (noventa) dias anteriores a data de realização da sessão.
+15.5. Se o proponente for representado por procurador deverá juntar procuração com poderes para
+decidir a respeito dos atos constantes da presente licitação;
+15.6. A empresa contratada deverá manter durante toda a execução do contrato, em compatibilidade
+com as obrigações por ele assumidas, todas as condições de habilitação e qualificação
+exigidas na licitação.
+15.7. As cooperativas que tenham auferido, no ano calendário anterior, receita bruta até o limite de
+R$ 4.800.000,00 (quatro milhões e oitocentos mil reais), gozarão dos benefícios previstos nos
+art. 42 à 45 da Lei Complementar 123, de 14 de dezembro de 2006, conforme o disposto no
+art. 34, da Lei 11.488, de 15 de junho de 2007.
+15.8. A microempresa e a empresa de pequeno porte, bem como a cooperativa que atender ao
+subitem anterior, que possuir restrição em qualquer dos documentos de regularidade fiscal e
+trabalhista, terá sua habilitação condicionada à apresentação de nova documentação que
+comprove a sua regularidade no prazo de 05 (cinco) dias úteis, contado da data em que for
+declarada vencedora do certame, nos termos do art. 43, § 1º, da Lei Complementar nº
+123/2006 e deste Edital.
+15.8.1. O prazo de que trata o item anterior poderá ser prorrogado uma única vez, por igual
+período, a critério da Administração, desde que seja requerido pelo interessado, de
+forma motivada e durante o transcurso do respectivo prazo.
+15.9. O benefício de que trata o item 15.8 não eximirá a microempresa, a empresa de pequeno
+porte e a cooperativa, da apresentação de todos os documentos, ainda que apresentem
+alguma restrição.
+15.10. A não regularização da documentação, no prazo fixado, implicará decadência do direito à
+contratação, sem prejuízo das penalidades previstas neste edital, sendo facultado à
+Administração convocar os licitantes remanescentes, na ordem de classificação, para a
+
+--- [pag. PDF 22] ---
+assinatura do contrato, ou revogar a licitação.
+16. QUALIFICAÇÃO TÉCNICA
+16.1. Atestado de Capacidade Técnica I
+16.1.1. Comprovação de aptidão para a execução de serviços similares de complexidade
+tecnológica e operacional equivalente ou superior ao objeto desta contratação, nos
+termos do art. 67, inciso II, da Lei Federal nº 14.133/2021, por meio de um ou mais
+atestados de capacidade técnica fornecidos por pessoa jurídica de direito público ou
+privado, relativos a serviços de implantação, migração e operação ou suporte de
+sistemas de gestão pública, contemplando as seguintes parcelas de maior relevância
+técnica e valor significativo, não sendo exigido quantitativo mínimo nem prazo
+mínimo de execução anterior:
+16.1.1.1. Contabilidade pública, planejamento e execução orçamentária/tesouraria
+(SIAFIC);
+16.1.1.2. Gestão de pessoas e folha de pagamento (compatível com eSocial);
+16.1.1.3. Compras, licitações e contratos;
+16.1.1.4. Gestão tributária e arrecadação municipal;
+16.1.1.5. Infraestrutura de hospedagem em ambiente de nuvem (cloud computing).
+16.1.2. Será admitido o somatório de atestados distintos para a comprovação das parcelas previstas
+no item 16.1.1, bem como a experiência com denominações comerciais distintas, não se
+exigindo cliente de determinada região, marca específica ou a execução anterior de todos os
+módulos em um único contrato, nos termos do Termo de Referência
+16.2. Atestado de Capacidade Técnica II
+16.2.1. Atestado(s) de capacidade técnica, expedido(s) por pessoa jurídica de direito público
+ou privado (podendo integrar os mesmos atestados do item 16.1.1), que comprove(m)
+a execução de serviços de treinamento e capacitação de usuários na implantação de
+sistemas de gestão pública.
+
+--- [pag. PDF 23] ---
+17. DA AVALIAÇÃO DE CONFORMIDADE DOS MÓDULOS E DO PADRÃO
+TECNOLÓGICO
+17.1. DA FINALIDADE E DA NATUREZA DA AVALIAÇÃO
+17.1.1. Com a finalidade de verificar, de forma objetiva e vinculada aos requisitos previamente
+estabelecidos no Termo de Referência e seus anexos, a aderência da solução ofertada às
+especificações técnicas, funcionais, operacionais, tecnológicas e de segurança exigidas, a
+Administração realizará Avaliação de Conformidade da Solução apresentada pelo licitante
+provisoriamente classificado em primeiro lugar.
+17.1.2. A Avaliação de Conformidade possui natureza exclusivamente técnica e comprobatória,
+destinada à verificação da compatibilidade da solução ofertada com o objeto licitado, não
+constituindo nova fase de formulação de proposta, negociação técnica, desenvolvimento
+personalizado, complementação da solução ofertada ou oportunidade para substituição das
+características originalmente apresentadas.
+17.1.3. A avaliação será realizada exclusivamente com base nos requisitos previstos no instrumento
+convocatório, sendo vedada a exigência de funcionalidades, características, integrações ou
+condições não previstas previamente no Edital, seus anexos ou no Termo de Referência.
+17.2. DA CONVOCAÇÃO E DO MOMENTO DA AVALIAÇÃO
+17.2.1. Assim que encerrada a fase de lances, será realizada a análise da proposta comercial e dos
+documentos de habilitação relativos à proposta provisoriamente classificada em primeiro
+lugar.
+17.2.2. Estando o licitante classificado em primeiro lugar devidamente habilitado, este será
+convocado para a realização da Avaliação de Conformidade.
+17.2.3. Caso o licitante provisoriamente classificado em primeiro lugar seja considerado inabilitado,
+não será realizada a Avaliação de Conformidade, devendo a Administração proceder à
+análise da proposta e documentação do licitante subsequente, respeitada a ordem de
+classificação.
+17.2.4. Constatado o atendimento das condições de habilitação, o licitante será convocado por meio
+da Plataforma Eletrônica BLL Compras, com antecedência mínima de 5 (cinco) dias úteis,
+para realização da Avaliação de Conformidade (Prova de Conceito), observados os
+procedimentos, critérios, prazos e condições estabelecidos neste Edital e no Termo de
+Referência (Anexo III.Ed.).
+
+--- [pag. PDF 24] ---
+17.2.5. A convocação indicará, quando aplicável, a data, horário, local, forma de realização,
+requisitos a serem demonstrados e demais informações necessárias à adequada execução da
+avaliação.
+17.2.6. Desclassificada a proposta ou inabilitado o licitante, a Administração convocará o licitante
+subsequente, respeitada a ordem de classificação e aplicadas as mesmas condições, inclusive
+quanto à Avaliação de Conformidade.
+17.3. DA APRESENTAÇÃO DA SOLUÇÃO – PROVA DE CONCEITO
+17.3.1. A prova de conceito será realizada presencialmente, em espaço físico disponibilizado pela
+Administração e dentro do horário de expediente. A Administração fornecerá os recursos
+institucionais disponíveis e não se responsabiliza por indisponibilidades, limitações ou
+falhas dos recursos fornecidos pela licitante.
+17.3.2. A demonstração terá duração máxima de até 10 (dez) dias úteis, com jornada máxima de 6
+(seis) horas demonstrativas por dia, podendo ser prorrogada mediante decisão fundamentada
+da Administração, em condições isonômicas e sem alteração de critérios, quando necessária
+à conclusão da avaliação em razão da complexidade técnica da solução, volume de
+funcionalidades ou interrupções não imputáveis ao licitante.
+17.3.2.1. A empresa convocada será responsável pela disponibilização do ambiente de
+hardware e software necessários para a apresentação
+17.3.3. A avaliação será conduzida por equipe técnica designada pela Administração,
+preferencialmente composta por representantes das áreas usuárias, do setor
+administrativo/financeiro, do setor de tecnologia da informação e da fiscalização futura do
+contrato.
+17.3.4. A equipe registrará em ata todos os itens avaliados, o resultado binário de atendimento
+("atende" ou "não atende"), eventuais observações e as evidências apresentadas, conforme
+disposto no Termo de Referência, anexo III deste Edital.
+17.3.5. Na Avaliação de Conformidade serão utilizados exclusivamente dados fictícios e ambientes
+de homologação/demonstração disponibilizados pela licitante, sem acesso a bases
+municipais de produção. As integrações públicas dependentes de credencial institucional
+poderão ser comprovadas mediante conector operante em ambiente de teste, transação
+simulada documentada e validação do leiaute, sendo vedada a exigência de credenciais
+municipais de produção nesta etapa.
+
+--- [pag. PDF 25] ---
+17.4. DO CREDENCIAMENTO E DA PARTICIPAÇÃO DE REPRESENTANTES
+17.4.1. A Avaliação de Conformidade poderá ser acompanhada por representantes da licitante
+avaliada e das demais licitantes, desde que previamente credenciados por meio do Termo de
+Credenciamento (Anexo VI).
+17.4.2. O Termo de Credenciamento deverá ser anexado na Plataforma Eletrônica Licitatória —
+BLL Compras, na aba "Documentos Complementares", ou encaminhado ao e-mail
+institucional compras@saojoaodopolesine.rs.gov.br, com antecedência mínima de 2 (duas)
+horas do início da respectiva avaliação.
+17.4.3. Será admitido o credenciamento de até 3 (três) representantes da licitante avaliada e de 1
+(um) representante de cada uma das demais licitantes.
+17.4.4. Para preservar a isonomia e proteger a propriedade intelectual, as informações técnicas
+protegidas, os segredos comerciais e os demais direitos legalmente tutelados da licitante
+avaliada, os representantes das demais licitantes limitar-se-ão a acompanhar a Avaliação de
+Conformidade, sendo-lhes vedado:
+a) interferir na apresentação;
+b) formular questionamentos durante a avaliação;
+c) utilizar equipamentos de captura ou gravação ou realizar qualquer registro audiovisual,
+fotográfico ou sonoro.
+17.4.5. Aos representantes das demais licitantes será permitido apenas o registro de apontamentos,
+cuja cópia deverá ser entregue à Administração, mediante solicitação que deverá ser anexada
+na Plataforma Eletrônica Licitatória — BLL Compras, na aba "Documentos
+Complementares", ou encaminhado ao e-mail institucional
+compras@saojoaodopolesine.rs.gov.br
+17.5. DO AMBIENTE E FORMA DE REALIZAÇÃO
+17.5.1. A demonstração será realizada em ambiente disponibilizado pela Administração, de forma
+presencial, considerando critérios de eficiência, segurança da informação e melhor condução
+dos trabalhos.
+17.5.2. Caberá ao Município disponibilizar:
+
+--- [pag. PDF 26] ---
+a) local adequado;
+b) acesso à internet;
+c) equipe avaliadora designada.
+17.5.3. Permanecerão sob responsabilidade exclusiva da licitante:
+a) funcionamento da solução;
+b) disponibilidade dos módulos;
+c) apresentação dos recursos tecnológicos;
+d) correção das informações demonstradas.
+17.6. DOS REQUISITOS DE AVALIAÇÃO E DOS CRITÉRIOS DE APROVAÇÃO
+17.6.1. Os requisitos observarão a classificação em críticos (C) e não críticos (NC) constante
+da matriz de verificação do Anexo III do Termo de Referência, vedada a modificação
+de criticidade ou a retirada de requisito após a abertura das propostas. Os requisitos
+críticos deverão ser atendidos integralmente.
+.
+17.7. DOS LIMITES DA AVALIAÇÃO E DA DESCLASSIFICAÇÃO
+17.7.1. A Avaliação de Conformidade não poderá ser utilizada para exigir:
+a) desenvolvimento personalizado prévio;
+b) entrega definitiva da solução;
+c) cessão de código-fonte;
+d) migração integral de dados reais;
+e) execução antecipada de obrigações contratuais.
+17.7.2. A finalidade exclusiva da avaliação é comprovar a aderência da solução ofertada ao
+objeto licitado.
+17.7.3. O não atendimento dos requisitos mínimos estabelecidos neste Edital implicará a
+desclassificação da proposta, mediante decisão administrativa motivada, assegurado o
+direito de manifestação nos termos previstos no instrumento convocatório.
+17.7.4. Desclassificada a proposta, a Administração convocará o licitante subsequente,
+observada a ordem de classificação, repetindo-se o procedimento até obtenção de
+solução aprovada.
+17.8. DOS REQUISITOS
+17.8.1. Os requisitos serão classificados, previamente à sessão de demonstração, em críticos e
+
+--- [pag. PDF 27] ---
+não críticos. Serão considerados críticos, no mínimo, os requisitos relativos à
+segurança da informação, controle de acesso, trilhas de auditoria, LGPD, integração
+contábil/orçamentária, SIAFIC, remessas e prestações de contas obrigatórias, folha/e-
+Social, arrecadação/tributos, portal da transparência, reversibilidade de dados e
+disponibilidade da solução. Os requisitos críticos deverão ser atendidos integralmente.
+17.8.2. Os requisitos tecnológicos e de segurança deverão ser atendidos em 100% (cem por
+cento), salvo quando a própria Administração, de forma motivada, reconhecer
+equivalência técnica que assegure o mesmo resultado funcional, de segurança e
+desempenho, conforme:
+17.8.2.1. Arquitetura: ser multiusuário, com cadastro único, multitelas e
+multientidades; operar em nuvem, com acesso remoto seguro, admitidas
+arquiteturas web, híbridas ou cliente-servidor com acesso remoto equivalente,
+nos termos do subitem 6.1 do Termo de Referência, em infraestrutura sob
+responsabilidade integral da CONTRATADA, própria ou terceirizada, desde
+que atendidos os requisitos de segurança, disponibilidade, desempenho,
+sigilo, reversibilidade e continuidade do serviço;
+17.8.2.2. Alta disponibilidade e segurança: garantir disponibilidade mínima mensal de
+99% (noventa e nove por cento) por módulo em produção, conforme os
+Níveis Mínimos de Serviço estabelecidos na Seção 11 do Termo de
+Referência (Anexo III), mediante arquitetura compatível com continuidade de
+serviço, redundância, cópias de segurança, recuperação de desastres (RTO de
+até 8 horas corridas e RPO de até 24 horas) e acesso por protocolo seguro
+HTTPS/TLS ou equivalente;
+17.8.2.3. Confiabilidade: ser construído com controle de transações (ACID),
+garantindo integridade em caso de falhas de energia, hardware ou software;
+17.8.2.4. Acesso e Usabilidade: ser operável nos sistemas operacionais Windows,
+Linux, MacOS, Android e iOS, com acesso remoto e mobilidade, por
+navegador web, aplicativo dedicado ou solução tecnológica equivalente;
+quando de arquitetura web, ser operável nos navegadores Firefox, Chrome,
+Microsoft Edge e Safari, em suas versões estáveis mais recentes;
+17.8.2.5. Gestão e Auditoria: manter log de auditoria de todas as inclusões, alterações e
+exclusões realizadas nas tabelas; permitir gerenciamento centralizado de
+
+--- [pag. PDF 28] ---
+usuários, grupos, perfis e permissões;
+17.8.2.6. Integração e Flexibilidade: possibilitar interoperabilidade por meio de
+Webservices e/ou APIs; aplicar a legislação vigente nas esferas federal,
+estadual e municipal;
+17.8.3. Quanto aos requisitos específicos de cada funcionalidade de módulo, a avaliação
+observará os seguintes parâmetros:
+17.8.3.1. Atendimento integral de 100% (cem por cento) dos requisitos críticos e dos
+requisitos tecnológicos/de segurança;
+17.8.3.2. Atendimento mínimo de 90% (noventa por cento) dos requisitos funcionais
+não críticos (NC) por grupo funcional da matriz de verificação do Anexo III
+do Termo de Referência, arredondados para cima, vedada a compensação de
+desempenho entre grupos distintos, com apresentação de plano de
+saneamento para o remanescente funcional não crítico (limitado a 10% por
+grupo), sem custo adicional para a CONTRATANTE.
+17.8.4. O não atendimento desses parâmetros mínimos implicará desclassificação da
+proponente, mediante decisão motivada e assegurado o direito de recurso nos termos
+do art. 165 da Lei Federal nº 14.133/2021. As pendências funcionais não críticas (NC)
+admitidas na Prova de Conceito deverão ser entregues ou implementadas em prazo
+compatível com o cronograma da Seção 8 do Termo de Referência (até 90 dias
+corridos para o núcleo obrigatório e até 120 dias corridos para os demais módulos) e,
+obrigatoriamente, antes do recebimento definitivo do respectivo módulo, vedada a
+fixação de prazo que comprometa a operação, a segurança, a integração, a
+transparência, as prestações de contas ou a continuidade dos serviços públicos.
+
+--- [pag. PDF 29] ---
+18. DECLARAÇÕES
+18.1. O licitante deverá anexar na plataforma as declarações, sendo que a falsidade da declaração
+sujeitará o licitante às sanções legais:
+a) Declaração que tomou conhecimento de todas as informações e das condições locais para o
+cumprimento das obrigações objeto da licitação, conforme Art. 67, Inciso VI, da Lei Federal
+nº 14.133/2021.
+b) Declaração que cumpre os requisitos para a habilitação e a conformidade de sua proposta
+com as exigências do edital, respondendo o declarante pela veracidade das suas informações,
+na forma da lei, conforme prevê o Art. 63, Inciso I, da Lei Federal nº 14.133/2021.
+c) Declaração que cumpre as exigências de reserva de cargos para pessoa com deficiência e
+para reabilitado da Previdência Social, previstas em lei e em outras normas específicas,
+conforme rege o Art. 63, Inciso IV da Lei Federal nº 14.133/2021.
+d) Declaração de que cumpre os requisitos legais para a qualificação como Microempresa ou
+Empresa de Pequeno Porte, se for o caso, estando apta a usufruir do tratamento favorecido
+estabelecido nos arts. 42 a 49 da Lei Complementar nº 123/2006, conforme art. 4º, § 1º,
+inciso I, da Lei Federal nº 14.133/2021.
+e) Declaração de observância do limite de R$ 4.800.000,00 na licitação, limitada às
+Microempresas e às Empresas de Pequeno Porte que, no ano-calendário de realização da
+licitação, ainda não tenham celebrado Ata de Registro de Preços e/ou Contratos com a
+Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida
+para fins de enquadramento como empresa de pequeno porte, conforme rege o art. 4º, §2º, da
+Lei Federal nº 14.133/2021.
+f) Declaração que suas propostas econômicas compreendem a integralidade dos custos para
+atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis
+trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de
+ajustamento de conduta vigentes na data de entrega das propostas, conforme art. 63, §1º, da
+Lei Federal nº 14.133/2021.
+g) Declaração que atende ao disposto no artigo 7º, inciso XXXIII, da Constituição da
+República, conforme art. 68, Inciso VI, da Lei Federal nº 14.133/2021.
+h) Declaração de que não possui em seu quadro funcional e societário, servidor ou dirigente de
+órgão ou entidade contratante ou responsável pela licitação;
+i) Declaração de Idoneidade para licitar ou contratar, conforme Art. 156, IV da Lei
+14.133/2021 e §5º do Art. 156 da Lei 14.133/2021.
+
+--- [pag. PDF 30] ---
+OBSERVAÇÃO: As declarações acima deverão, preferencialmente, serem apresentadas de forma
+conjunta em documento único, conforme modelo constante nos anexos deste Edital.
+19. DA INTERPOSIÇÃO DE RECURSOS
+19.1. Caberá recurso, no prazo de 03 (três) dias úteis, contado da data de intimação ou de lavratura
+da ata, em face de:
+a) ato que defira ou indefira pedido de pré-qualificação de interessado ou de inscrição em
+registro cadastral, sua alteração ou cancelamento;
+b) julgamento das propostas;
+c) ato de habilitação ou inabilitação de licitante;
+d) anulação ou revogação da licitação.
+19.2. O prazo para apresentação de contrarrazões será o mesmo do recurso e terá início na data de
+intimação ou de divulgação da interposição do recurso.
+19.3. Quanto ao recurso apresentado em virtude do disposto nas alíneas “b” e “c” do item 19.1 do
+presente Edital, serão observadas as seguintes disposições:
+a) a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão, e o
+prazo para apresentação das razões recursais será iniciado na data de intimação ou de
+lavratura da ata de habilitação ou inabilitação;
+b) a apreciação dar-se-á em fase única.
+19.4. O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida,
+que, se não reconsiderar o ato ou a decisão no prazo de 03 (três) dias úteis, encaminhará o
+recurso com a sua motivação à autoridade superior, a qual deverá proferir sua decisão no
+prazo máximo de 10 (dez) dias úteis, contado do recebimento dos autos.
+19.5. O acolhimento do recurso implicará invalidação apenas de ato insuscetível de aproveitamento.
+19.6. O recurso interposto dará efeito suspensivo ao ato ou à decisão recorrida, até que sobrevenha
+decisão final da autoridade competente, conforme art. 168, da Lei Federal nº 14.133/2021.
+20. ENCERRAMENTO DA LICITAÇÃO
+20.1. Encerradas as fases de julgamento e habilitação, e exauridos os recursos administrativos, o
+processo licitatório será encaminhado à autoridade superior, que poderá:
+a) determinar o retorno dos autos para saneamento de irregularidades;
+b) revogar a licitação por motivo de conveniência e oportunidade;
+
+--- [pag. PDF 31] ---
+c) proceder à anulação da licitação, de ofício ou mediante provocação de terceiros, sempre
+que presente ilegalidade insanável;
+d) adjudicar o objeto e homologar a licitação.
+21. DAS CONDIÇÕES DE CONTRATAÇÃO E DO CONTRATO
+21.1. Para fins de formalização e assinatura do contrato, o licitante detentor da proposta
+classificada em primeiro lugar deverá apresentar, quando solicitado pela Administração, no
+prazo de até 5 (cinco) dias úteis, as declarações abaixo elencadas, mediante envio ao e-mail
+compras@saojoaodopolesine.rs.gov.br:
+21.1.1. Declaração de Data Center - Declaração formal de que, caso vencedor da licitação,
+disponibilizará data center com capacidade de processamento (links, servidores, nobreaks,
+fontes alternativas de energia, softwares de virtualização, segurança e climatização) para
+alocação dos sistemas objeto desta licitação. A estrutura de data center poderá ser própria
+ou contratada (terceirizada).
+21.1.2. Declaração de Equipe Técnica e Help-Desk - Declaração de que a empresa
+disponibilizará, durante toda a vigência do contrato, equipe técnica capacitada de
+pronto atendimento (Help-Desk) e sistema de acompanhamento e registro de
+demandas. A comprovação se dará pela indicação de link, usuário e senha de acesso
+à ferramenta, que deverá possuir no mínimo as seguintes funcionalidades:
+Mecanismo de controle para acompanhamento via internet do andamento de
+solicitações, desde a abertura até o encerramento; Inclusão, pelo usuário, de
+qualquer tipo de solicitação de serviço (dúvidas, sugestões, problemas etc.);
+Registro e acompanhamento de todos os passos do atendimento, com histórico
+disponível ao usuário; Possibilidade de incluir documentos em anexo nas
+demandas; Controle de responsáveis por cliente, com senhas de acesso
+configuráveis.
+21.1.3. Declaração de Compromisso de Capacitação e Treinamento – Declaração formal
+de que a empresa disponibilizará instrutores qualificados, materiais didáticos em
+português e estrutura necessária para ministrar os treinamentos iniciais e
+capacitações dos usuários e administradores nas modalidades presencial e a
+distância, em estrita observância à Seção 9 e ao Anexo VI do Termo de Referência
+(Anexo III).
+21.1.4. Declaração de Responsabilidade Integral pela Solução - A empresa deverá
+declarar que assumirá responsabilidade integral pela entrega, integração,
+
+--- [pag. PDF 32] ---
+implantação, manutenção, suporte, segurança e desempenho de toda a solução
+ofertada, inclusive quando utilizar componentes de terceiros ou serviços acessórios
+cuja subcontratação tenha sido previamente autorizada pela CONTRATANTE.
+21.1.5. Declaração de Compromisso de Migração e Conversão do Banco de Dados –
+Declaração formal de que a empresa atenderá integralmente às regras da Seção 8
+(subitens 8.1 a 8.7) e da Seção 21 do Termo de Referência (Anexo III), assegurando
+a migração, reconciliação e integridade das bases de dados existentes dentro dos
+prazos estabelecidos no cronograma de implantação.
+21.1.6. Declaração de Conhecimento referente a Integrações - A empresa deverá declarar
+que tomou conhecimento das soluções atualmente utilizadas pelo Poder Executivo,
+pela Câmara Municipal de Vereadores e pelo RPPS e que implantará a solução
+contratada em SIAFIC único, com base de dados compartilhada e segregação das
+unidades gestoras, realizando a migração dos dados e as integrações automáticas
+previstas no Termo de Referência, de modo que não haverá nenhum processo
+manual de contabilização ou digitação de informações por parte dos órgãos,
+preservando a tempestividade das informações, a consolidação dos dados e as
+prestações de contas.
+21.1.7. Termo de Garantia de Atendimento – Declaração formal de compromisso de
+atendimento integral a todos os requisitos funcionais, técnicos e operacionais
+especificados neste Edital e no Termo de Referência (Anexo III), inclusive eventual
+plano de saneamento de requisitos não críticos remanescentes da Prova de Conceito
+antes do recebimento definitivo, bem como garantia de suporte técnico, manutenção
+legal e corretiva e acompanhamento permanente até o término do contrato.
+21.2. Atendidas as exigências previstas no item 21.1 deste Edital, com a apresentação regular das
+declarações e demais documentos necessários à formalização da contratação, o licitante
+vencedor será convocado para assinatura do contrato, no prazo de até 05 (cinco) dias úteis,
+contado da respectiva convocação, sob pena de decair o direito à contratação, sem prejuízo da
+aplicação das sanções previstas neste Edital.
+21.3. O prazo de convocação poderá ser prorrogado 01 (uma) vez, por igual período, mediante
+solicitação da parte, durante seu transcurso, devidamente justificada, e desde que o motivo
+apresentado seja aceito pela Administração.
+21.4. Será facultado à Administração, quando o convocado não assinar o contrato no prazo e nas
+condições estabelecidas neste Edital, convocar os licitantes remanescentes, na ordem de
+classificação, para assinatura do contrato nas condições propostas pelo licitante vencedor, sem
+
+--- [pag. PDF 33] ---
+prejuízo da aplicação das sanções cabíveis.
+21.5. Decorrido o prazo de validade da proposta indicado no item 5.1 deste Edital, sem convocação
+para a contratação, ficarão os licitantes liberados dos compromissos assumidos.
+21.6. Na hipótese de nenhum dos licitantes aceitar a contratação, a Administração, observados o
+valor estimado e sua eventual atualização nos termos do edital, poderá:
+a) convocar os licitantes remanescentes para negociação, na ordem de classificação, com
+vistas à obtenção de preço melhor, mesmo que acima do preço do adjudicatário;
+b) adjudicar e celebrar o contrato nas condições ofertadas pelos licitantes remanescentes,
+atendida a ordem classificatória, quando frustrada a negociação de melhor condição.
+21.7. A recusa injustificada do adjudicatário em assinar o contrato no prazo estabelecido pela
+Administração caracterizará o descumprimento total da obrigação assumida e o sujeitará às
+penalidades legalmente estabelecidas neste Edital e na Lei Federal nº 14.133/2021.
+21.8. A não entrega ou não implementação integral (100%) de todos os requisitos funcionais,
+técnicos e operacionais previstos no Termo de Referência (Anexo III), inclusive daqueles
+objeto de plano de saneamento decorrente da Prova de Conceito, dentro dos prazos máximos
+de implantação (90 dias corridos para o núcleo obrigatório e 120 dias corridos para os demais
+módulos) e antes do recebimento definitivo, caracterizará descumprimento contratual e
+sujeitará a contratada à recusa de recebimento, às glosas cabíveis e às sanções administrativas
+previstas na Seção 28 deste Edital e na Seção 20 do Termo de Referência.
+21.9. A gestão do Contrato ficará a cargo da Secretaria Municipal de Administração, sob
+fiscalização e acompanhamento do(a) Servidor(a) Municipal LUIZ CARLOS CERA,
+matrícula 642-2.
+21.10. O prazo de vigência do contrato será de 12 (doze) meses, contados da assinatura do
+instrumento contratual, podendo ser prorrogado sucessivamente, mediante termo aditivo, por
+iguais ou diferentes períodos, até o limite máximo de 120 (cento e vinte) meses, nos
+termos dos artigos 106 e 107 da Lei Federal nº 14.133/2021, desde que haja interesse da
+Administração, previsão orçamentária, demonstração da vantajosidade da manutenção
+contratual e atesto da autoridade competente de que as condições e os preços permanecem
+vantajosos para a Administração.
+21.10.1. Os serviços iniciais de implantação, migração, parametrização e treinamento, uma
+vez executados e pagos, não serão renovados ou remunerados novamente nas
+prorrogações, salvo necessidade superveniente devidamente justificada e
+formalmente contratada.
+21.11. Ao término ou extinção do contrato, observar-se-á integralmente o plano de reversibilidade e
+encerramento estabelecidos no Termo de Referência, iniciando-se a transição ordinária com
+
+--- [pag. PDF 34] ---
+antecedência mínima de 60 (sessenta) dias do termo final (ou imediatamente após
+notificação de extinção antecipada), com entrega integral das bases de dados, arquivos
+originais, metadados, chaves, relacionamentos e dicionário de dados em formatos abertos e
+documentados na data do encerramento contratual, sem ônus adicional e sem retenção ou
+bloqueio de dados (lock-in tecnológico), dispondo a contratada de até 30 (trinta) dias
+corridos para saneamento de eventuais inconsistências apuradas na validação.
+22. DA EXECUÇÃO DO OBJETO, OBRIGAÇÕES DAS PARTES E RECEBIMENTO
+22.1. A empresa vencedora realizará a entrega, incluindo instalação, implantação, migração e
+treinamento, após o recebimento da ordem de início dos Serviços enviada por e-mail pela
+contratante, observando os prazos e fases previstos no Termo de Referência, especialmente
+implantação do núcleo obrigatório até 90 dias e demais módulos até 120 dias.
+22.2. A estrutura de data center poderá ser própria ou terceirizada, admitida a subcontratação
+mediante autorização prévia da CONTRATANTE e verificação de capacidade, nos termos do
+Termo de Referência (Anexo III.Ed.) e do art. 122 da Lei Federal nº 14.133/2021;
+22.3. Os softwares contratados serão disponibilizados sob regime de licenciamento temporário em
+nuvem (SaaS), hospedados em infraestrutura de data center sob responsabilidade integral da
+CONTRATADA (própria ou subcontratada nos termos do subitem 7.4 do Termo de
+Referência), vedada à CONTRATANTE a cessão, sublocação ou reprodução não autorizada
+dos programas.
+22.4. O Datacenter utilizado na execução dos serviços poderá ser objeto de Visita Técnica pelos
+profissionais da área de TI da CONTRATANTE para fins de conhecimento e validação da
+estrutura, tendo por base o atendimento aos requisitos técnicos relacionados no Termo de
+Referência.
+22.5. A execução do objeto, os prazos de implantação (até 90 dias corridos para o núcleo
+obrigatório e até 120 dias corridos para os demais módulos, contados da ordem de início), a
+migração de dados, a operação assistida (30 dias corridos), o treinamento inicial, os requisitos
+de arquitetura e segurança da informação (LGPD), os Níveis Mínimos de Serviço (NMS), os
+serviços extraordinários sob demanda (Item 15 do Quadro Comercial e Seção 12 do Termo de
+Referência) e os critérios de recebimento provisório e definitivo observarão integralmente o
+disposto no Termo de Referência (Anexo III) e na Minuta do Contrato (Anexo I).
+22.6. As obrigações da Contratada e do Contratante são aquelas estabelecidas no Termo de
+Referência (Anexo III) e na Minuta do Contrato (Anexo I), vedada qualquer cobrança
+adicional por atualizações legais, adequações a leiautes oficiais, suporte ordinário às rotinas
+
+--- [pag. PDF 35] ---
+de encerramento e abertura de exercício contábil ou correção de falhas imputáveis à solução.
+23. DAS RESPONSABILIDADES
+23.1. São obrigações da CONTRATADA:
+23.1.1. Entregar/Executar o objeto licitado conforme especificações deste edital, Estudo Técnico
+Preliminar e Termo de Referência, devendo contemplar os serviços de licenciamento
+temporário do sistema e correspondentes módulos de programas; Implantação; Treinamento
+de usuários; Suporte técnico; Manutenção legal e corretiva dos sistemas; Provimento de data
+center onde estará alocado o sistema, banco de dados e respectivos backup; e serviços
+técnicos especializados extraordinários sob demanda (Item 15 da composição comercial),
+nos estritos limites da Seção 12 do Termo de Referência e mediante Ordem de Serviço
+prévia, abrangendo atividades excepcionais de configuração, integração, desenvolvimento
+pontual ou atendimento técnico não incluídas nas obrigações ordinárias da solução, vedada a
+inclusão de novos módulos, a criação de novos produtos ou a ampliação material do objeto
+sem o instrumento de alteração contratual cabível.
+23.1.2. Prestar suporte técnico conforme as especificações e condições estabelecidas no Termo de
+Referência.
+23.1.3. Manter os sistemas básicos (Sistema Operacional, Servidor de Aplicação, Servidor de Banco
+de Dados, etc.) em 0 (zero pendências), especialmente quando falhas de segurança forem
+reportadas pelos fabricantes (quando licenciados) ou comunidade (quando software livre);
+23.1.4. Garantir segurança, disponibilidade, estabilidade e confiabilidade do ambiente
+computacional oferecido.
+23.1.5. Quando for o caso, realizar a migração dos dados necessários a implantação e
+funcionamento do software de acordo com as condições estabelecidas no Termo de
+Referência.
+23.1.6. Manter, durante toda a execução do contrato, em compatibilidade com as obrigações
+assumidas, todas as condições de habilitação e qualificação exigidas na licitação;
+23.1.7. Providenciar a imediata correção das deficiências e/ou irregularidades apontadas pelo
+CONTRATANTE;
+23.1.8. Arcar com eventuais prejuízos causados ao CONTRATANTE e/ou a terceiros, provocados
+por ineficiência ou irregularidade cometida na execução do contrato;
+23.1.9. O licitante vencedor será responsável por todas as obrigações sociais de proteção aos seus
+profissionais, bem como todas as despesas necessárias para a execução dos serviços
+
+--- [pag. PDF 36] ---
+contratados, incluindo despesas com deslocamentos, estadia, alimentação, salários, encargos
+sociais, previdenciários, comerciais, trabalhistas, equipamentos de proteção individual e
+quaisquer outros que se fizerem necessários ao cumprimento das obrigações decorrentes da
+execução dos serviços, isentando integralmente o Município.
+23.1.10. Os funcionários do licitante vencedor serão diretamente subordinados ao supervisor de
+serviços do licitante vencedor.
+23.1.11. Responsabilizar-se pelos danos causados diretamente à contratante ou a terceiros,
+decorrentes de sua culpa ou dolo na execução do contrato, não excluindo ou reduzindo essa
+responsabilidade à fiscalização ou o acompanhamento pelo órgão interessado.
+23.1.12. Assumir integral responsabilidade pelas despesas decorrentes da execução dos serviços
+relacionados aos seus funcionários, incluindo, mas não se limitando, ao pagamento de
+salários, seguros contra acidentes, tributos, indenizações e quaisquer outros encargos que já
+existam ou venham a ser instituídos por força de lei, em decorrência da execução do objeto
+desta licitação.
+23.1.13. Notificar a CONTRATANTE através de documento formal, acerca dos recursos de
+capacidade totais disponíveis do data center, assim que finalizar a fase de implantação.
+23.1.14. Disponibilizar, durante toda a vigência do contrato, a atualização de versão de todos os
+sistemas, sempre que necessário para atendimento da legislação federal vigente e das
+normas e procedimentos do Tribunal de Contas do Estado e demais mudanças na
+legislação, sem quaisquer ônus adicionais para o CONTRATANTE.
+23.1.15. Prestar suporte técnico especializado integral nos procedimentos anuais de encerramento e
+abertura de exercício contábil, orçamentário, patrimonial, tributário e de folha em todos os
+exercícios da vigência contratual, sem ônus adicional e sem dedução das horas do item 15;
+23.1.16. Tratar como confidenciais informações e dados contidos nos sistemas da Administração,
+guardando total sigilo perante terceiros;
+23.1.17. Disponibilizar exportação das bases de dados durante a vigência e realizar a entrega
+integral das bases, arquivos originais, metadados, chaves, relacionamentos, dicionário de
+dados e credenciais institucionais na data de encerramento ou extinção contratual,
+observada a antecedência mínima de 60 (sessenta) dias para a transição ordinária, sem ônus
+adicional e sem retenção ou bloqueio (lock-in tecnológico).
+23.1.18. Comunicar imediatamente, por escrito, a impossibilidade de execução de qualquer
+obrigação contratual, para adoção das providências cabíveis
+23.1.19. Ministrar treinamento para usuários dos módulos do sistema e também à equipe de
+informática da CONTRATANTE, de acordo com os requisitos e condições estabelecidos
+no Termo de Referência;
+
+--- [pag. PDF 37] ---
+23.1.20. Observar e cumprir integralmente a Lei Federal n.º 13.709/2018 (Lei Geral de Proteção de
+Dados Pessoais — LGPD) e suas regulamentações, em especial no que se refere ao
+tratamento de dados pessoais de servidores, contribuintes e cidadãos processados no
+âmbito dos sistemas contratados.
+23.1.21. Observar integralmente a Lei nº 12.846/2013 (Lei Anticorrupção), bem como as
+disposições da Lei nº 14.133/2021.
+23.1.22. Garantir criptografia dos dados em trânsito (protocolo HTTPS/TLS) e em repouso (dados
+armazenados nos servidores do data center);
+23.1.23. Manter trilha de auditoria detalhada de todas as inclusões, alterações e exclusões realizadas
+nas bases de dados, com registro de data, hora e usuário responsável, retida por no mínimo
+2 (dois) anos;
+23.1.24. Implementar política formal de gestão de incidentes de segurança, comunicando
+imediatamente ao Município qualquer incidente com possível comprometimento de dados
+pessoais ou institucionais, observado o limite contratual máximo de 24 (vinte e quatro)
+horas após a ciência para a comunicação formal inicial no prazo máximo de 24 (vinte e
+quatro) horas contadas da ciência, preservando evidências e fornecendo atualizações sobre
+causa, impactos, titulares afetados e medidas de contenção, nos termos do Termo de
+Referência.
+23.1.25. Não realizar qualquer operação de tratamento de dados pessoais para finalidade diversa da
+execução do objeto contratual, vedada a cessão, venda ou compartilhamento com terceiros
+sem autorização expressa da CONTRATANTE;
+23.1.26. Exercer a manutenção corretiva do Sistema para adaptação às alterações legais (legislação
+federal e estadual) inerentes às suas funcionalidades, durante toda a vigência do contrato,
+devendo executar as atualizações que se fizerem necessárias para o seu perfeito
+funcionamento e enquadramento as mudanças nas legislações;
+23.1.27. Assumir total responsabilidade por qualquer dano pessoal ou material que seus
+empregados venham a causar diretamente ao patrimônio do Município ou a terceiros,
+decorrente de dolo ou culpa, sob quaisquer de suas formas quando do cumprimento da
+obrigação.
+23.1.28. Deixar o sistema em pleno funcionamento e o corpo de funcionários capacitado para
+operação até o limite das prestações de contas realizadas pelo Município, incluindo os
+prazos definidos por novas exigências legais que possam surgir.
+23.1.29. Viabilizar atendimento ao Município no que se refere a problemas, melhorias, adaptações,
+serviços técnicos e treinamento no sistema, conforme a urgência e prioridades indicadas;
+23.1.30. Realizar treinamentos dos usuários para uso do sistema;
+
+--- [pag. PDF 38] ---
+23.1.31. Converter, migrar e adequar os dados do sistema atual para o novo sistema, mantendo
+todas as informações históricas;
+23.1.32. Migrar os dados acessíveis e em formato compreensível a partir de qualquer base de dados,
+inclusive aquelas cujas versões foram descontinuadas pelos seus fabricantes;
+23.1.33. Fornecer operação assistida durante o período de implantação para auxiliar os usuários na
+operação do sistema;
+23.1.34. Integrar a solução com os sistemas previstos no Termo de Referência, observado o registro
+de interfaces do diagnóstico da implantação (Anexo VI do Termo de Referência);
+23.1.35. Disponibilizar os dados necessários para a transparência exigida pela legislação, de forma
+integrada com os demais módulos, possibilitando a demonstração em tempo real;
+23.1.36. Fornecer e orientar o acesso ao sistema integrado conforme o objeto desta contratação;
+23.1.37. Acompanhar o Município nas prestações de contas aos órgãos fiscalizadores;
+23.1.38. Manter o sistema atualizado conforme as exigências da legislação vigente;
+23.1.39. Possibilitar a consolidação dos dados contábeis das entidades municipais;
+23.1.40. Parametrizar e configurar o sistema para atender às necessidades da CONTRATANTE;
+23.1.41. Executar, mediante ordem de serviço prévia e no âmbito do item 15, as atividades
+excepcionais de configuração, integração, desenvolvimento ou atendimento técnico não
+incluídas nas obrigações ordinárias da solução, vedada a inclusão de novos módulos ou a
+ampliação material do objeto sem o instrumento de alteração contratual cabível;
+23.1.42. Prestar orientação de uso da ferramenta nas áreas associadas aos módulos contratados.
+23.1.43. Observar, durante toda a vigência contratual, a vedação à contratação de cônjuge,
+companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, de
+dirigente do órgão ou entidade contratante ou de agente público que desempenhe função na
+licitação ou atue na fiscalização ou na gestão do contrato (art. 48, parágrafo único, da Lei
+Federal nº 14.133/2021).
+23.1.44. Abster-se de qualquer forma de retenção, bloqueio ou condicionamento de acesso às bases
+de dados municipais (lock-in tecnológico) como instrumento de negociação ou condição
+para prorrogação contratual.
+23.2. São obrigações da CONTRATANTE:
+23.2.1. Efetuar os pagamentos nas condições e preços pactuados no termo contratual;
+23.2.2. Prestar as informações e esclarecimentos necessários ao desenvolvimento dos serviços
+contratados;
+23.2.3. Fiscalizar e acompanhar a execução do contrato, documentar e notificar, por meio de
+
+--- [pag. PDF 39] ---
+comunicação impressa ou eletrônica, à Contratada, ocorrência de eventuais imperfeições,
+falhas ou irregularidades no curso de execução dos serviços, fixando prazo para a sua
+correção ou regularização;
+23.2.4. Assegurar o acesso dos empregados da Contratada, quando devidamente identificados e
+uniformizados, aos locais em que devam executar os serviços;
+23.2.5. Documentar os pedidos formais de intervenção, aprovar parâmetros de negócio e realizar o
+aceite das entregas e homologações sob sua responsabilidade institucional, sem prejuízo da
+responsabilidade integral da CONTRATADA por erros de parametrização técnica, cálculo
+ou processamento da solução e por vícios posteriormente constatados.
+23.2.6. Responder pelos atos administrativos reservados à competência dos agentes públicos
+municipais e pela veracidade das informações primárias lançadas por seus usuários, cabendo
+à CONTRATADA alertar sobre inconsistências identificáveis na operação e corrigir sem
+ônus quaisquer erros de cálculo, processamento ou leiaute decorrentes do funcionamento do
+sistema.
+23.2.7. Designar um técnico devidamente capacitado para acompanhar a implantação do sistema e
+desempenhar as atividades de fiscalização e coordenação técnica e administrativa do projeto;
+23.2.8. Emitir Termo de Recebimento Definitivo;
+23.2.9. Dispor de conectividade à internet, rede local e estações de trabalho com navegadores web
+atualizados compatíveis com o acesso aos sistemas em nuvem, conforme levantado no
+inventário do diagnóstico.
+23.2.10. Exercer o domínio institucional sobre suas bases de dados e realizar downloads periódicos
+de conferência quando julgar conveniente, permanecendo sob responsabilidade integral da
+CONTRATADA a execução de backups diários automatizados, cópias segregadas,
+redundância, alta disponibilidade, continuidade de serviço e recuperação de desastres nos
+termos do Termo Referência.
+23.2.11. Não permitir que pessoas estranhas ao quadro funcional da CONTRATADA tenham acesso
+aos softwares e sistema de informações de sua propriedade, bem como, somente permitir
+acesso aos softwares, de técnicos com identificação e credencial da CONTRATADA e
+munidos da respectiva ordem de serviço ou documento que o substitua, emitido pela
+CONTRATADA;
+23.2.12. É obrigação da CONTRATANTE não permitir, em relação aos softwares, a sua
+modificação, divulgação, reprodução ou uso não autorizado pelos agentes, empregados ou
+prepostos da CONTRATANTE, respondendo por quaisquer fatos dessa natureza, sendo
+expressamente vedado ao CONTRATANTE, sem expressa autorização escrita da
+CONTRATADA, copiar ou reproduzir o softwares ou qualquer parte do material que os
+
+--- [pag. PDF 40] ---
+integra, transferi-los, fornecê-los ou torná-los disponíveis a terceiros, no todo ou em parte,
+seja a que título for e sob qualquer modalidade, gratuita ou onerosa, provisória ou
+permanente.
+24. DA EXECUÇÃO DO OBJETO
+24.1. O objeto deverá ser executado de acordo com as condições constantes no Estudo Técnico
+Preliminar e Termo de Referência que integram o presente Edital.
+25. DA MEDIÇÃO E DAS CONDIÇÕES DE PAGAMENTO
+25.1. A medição e o pagamento das etapas iniciais de implantação, das parcelas mensais
+continuadas e dos serviços técnicos especializados extraordinários sob demanda, bem como a
+aplicação de eventuais glosas decorrentes do descumprimento dos Níveis Mínimos de Serviço
+(NMS), calculadas sobre o preço mensal do módulo efetivamente afetado até o teto agregado
+de 20% (vinte por cento), observarão integralmente o disposto no Termo de Referência e na
+Minuta do Contrato (Anexo I deste Edital). A cobrança mensal de cada módulo somente terá
+início após a sua disponibilização e aceite operacional, proporcionalmente aos dias efetivos,
+vedado o faturamento de funcionalidade incompleta como módulo integral.
+25.2. Os pagamentos serão efetuados no prazo de até 30 (trinta) dias corridos após o recebimento
+da nota fiscal regular e o respectivo ateste pela fiscalização contratual, observada a ordem
+cronológica estabelecida no art. 141 da Lei Federal nº 14.133/2021.
+25.3. Para o efetivo pagamento, a CONTRATADA deverá manter e comprovar sua regularidade
+fiscal, social e trabalhista perante a Fazenda Federal/Seguridade Social (Certidão Conjunta
+RFB/PGFN), o FGTS (CRF) e a Justiça do Trabalho (CNDT), nos termos do art. 92, inciso
+XVI, da Lei Federal nº 14.133/2021 e Termo de Referência, não se aplicando exigência de
+guias individualizadas de empregados por tratar-se de contratação sem dedicação exclusiva de
+mão de obra (art. 121, § 1º, da Lei Federal nº 14.133/2021).
+25.4. A Nota Fiscal deverá ser emitida em moeda corrente do país, com duas casas decimais após a
+vírgula;
+25.5. O CNPJ do proponente vencedor constante da nota fiscal deverá ser o mesmo da
+documentação apresentada no procedimento licitatório;
+25.6. A liquidação e o pagamento dependerão do ateste da execução em conformidade com as
+especificações exigidas. Havendo divergência, o prazo será suspenso apenas quanto à parcela
+
+--- [pag. PDF 41] ---
+controvertida, processando-se regularmente os valores incontroversos, nos termos do art. 143
+da Lei Federal nº 14.133/2021;
+25.7. Havendo retenção de tributos, os valores correspondentes deverão estar discriminados na
+Nota Fiscal;
+25.8. Nos termos do Decreto Municipal nº 2.742/2022 e da Instrução Normativa RFB nº
+1.234/2012 e suas alterações, o Município efetuará a retenção na fonte do Imposto de Renda
+sobre os pagamentos realizados, ficando dispensadas da referida retenção as pessoas jurídicas
+optantes pelo Simples Nacional e os Microempreendedores Individuais (MEI), mediante
+comprovação do respectivo regime tributário.
+25.9. As multas e indenizações apuradas em processo administrativo poderão ser descontadas dos
+pagamentos devidos à CONTRATADA, vedada a retenção indiscriminada do pagamento por
+serviço regularmente executado e aceito.
+25.10. O pagamento mensal estará sujeito a glosas proporcionais ao descumprimento dos Níveis
+Mínimos de Serviço (NMS), apuradas conforme a tabela de indicadores e métricas do subitem
+11.4 do Termo de Referência. As glosas incidirão exclusivamente sobre o preço mensal do
+módulo efetivamente afetado, observado o teto agregado de 20% (vinte por cento) da base
+mensal afetada e o procedimento prévio de contraditório (apresentação de memória de cálculo
+pela fiscalização e prazo de 5 dias úteis para manifestação da contratada), nos termos do
+Termo de Referência.
+25.11. Após a realização dos serviços, a empresa contratada deverá fornecer Nota Fiscal Eletrônica
+dos serviços;
+25.12. A Nota Fiscal deverá ser eletrônica, salvo quando, comprovadamente o município ainda não
+disponibilize a nota fiscal de serviço eletrônica.
+25.12.1. A Nota Fiscal deverá ser emitida com as seguintes identificações:
+a) Número do procedimento licitatório realizado “Processo Administrativo 488/2026 –
+Pregão Eletrônico nº 27/2026”.
+b) Número do contrato firmado com o município “Contrato de prestação de serviço nº
+….../2027 - contratação de empresa especializada para fornecimento de solução integrada de
+Sistemas de Gestão Pública em nuvem, contemplando implantação, migração de dados,
+
+--- [pag. PDF 42] ---
+parametrização, treinamento, manutenção, suporte técnico e infraestrutura, destinada ao
+Poder Executivo Municipal, Regime Próprio de Previdência Social – RPPS e Câmara
+Municipal de Vereadores de São João do Polêsine/RS”.
+25.13. A retenção de contribuição previdenciária na fonte será efetuada somente quando cabível,
+observadas a natureza efetiva da prestação (contratação sem dedicação exclusiva de mão de
+obra), as hipóteses legais de incidência ou dispensa, o regime tributário comprovado pela
+CONTRATADA e a legislação previdenciária vigente, em harmonia com o item 18.6 do
+Termo de Referência.
+25.14. A retenção na fonte do Imposto Sobre Serviços de Qualquer Natureza (ISSQN) será
+efetuada quando cabível, observadas a natureza do serviço, as regras de local de incidência
+da Lei Complementar nº 116/2003, a legislação tributária municipal aplicável e, para
+empresas optantes pelo Simples Nacional, as regras da Lei Complementar nº 123/2006 e a
+comprovação documental da alíquota aplicável, em harmonia com o item 18.6 do Termo de
+Referência.
+25.15. Os serviços técnicos especializados extraordinários serão faturados exclusivamente após a
+efetiva execução mediante ordem de serviço prévia, relatório de execução, comprovação do
+resultado e ateste da fiscalização contratual, vedado o pagamento por horas não realizadas.
+25.16. O pagamento da última parcela contratual observará o ateste definitivo dos serviços
+executados e a verificação da regularidade fiscal, social e trabalhista da CONTRATADA
+mediante Certidão Conjunta Negativa (ou Positiva com Efeitos de Negativa) de Débitos
+Relativos a Tributos Federais e à Dívida Ativa da União (RFB/PGFN), Certificado de
+Regularidade do FGTS e CNDT, observado o disposto no Termo de Referência e no art. 143
+da Lei Federal nº 14.133/2021.
+25.17. A periodicidade e os critérios de reajuste anual e de revisão extraordinária dos preços
+contratuais observarão integralmente o disposto na Seção 27 deste Edital e no Termo de
+Referência.
+25.18. Nos atrasos de pagamento exclusivamente imputáveis à Administração, o valor devido será
+atualizado monetariamente, pro rata die, pelo IPCA/IBGE, entre o vencimento e o efetivo
+pagamento, nos termos do art. 92, inciso V, da Lei Federal nº 14.133/2021 e do subitem 18.8
+do Termo de Referência.
+OBSERVAÇÃO: De acordo com o decreto municipal n° 2.742/2022 o município aplicará a instrução normativa da
+Receita Federal do Brasil n° 1.234/2012 para fins de retenção de imposto de renda em seus pagamentos. Desta forma
+para todos documentos fiscais emitidos deverão ser observadas as disposições da citada Instrução Normativa quanto
+
+--- [pag. PDF 43] ---
+ao Imposto de Renda.
+ATENÇÃO: pessoas jurídicas optantes pelo SIMPLES Nacional/MEI não estarão sujeitas a retenção de imposto de
+renda.
+26. DOTAÇÕES ORÇAMENTÁRIAS E DA MATRIZ DE RISCO
+26.1. As despesas decorrentes da contratação oriunda desta licitação correrão à conta da seguinte
+dotação orçamentária:
+Unidade beneficiária / Composição da despesa Dotação
+(referência) Ação Elemento
+Obras e Transportes — Rateio dos itens 05, 06, 14 337 2008 3.3.90.40
+Fazenda — Contabilidade e Tesouraria — Item 01 — Contabilidade,
+planejamento e tesouraria (módulo específico) 288 2007 3.3.90.40
+Fazenda — Contabilidade e Tesouraria — Rateio dos itens 05, 06, 14, 15 288 2007 3.3.90.40
+Controle Interno — Item 02 — Controle interno (módulo específico) 87 2138 3.3.90.40
+Controle Interno — Rateio dos itens 05, 06, 14 87 2138 3.3.90.40
+Fazenda — Gestão Tributária — Item 03 — Gestão tributária (módulo
+específico) 299 2139 3.3.90.40
+Fazenda — Gestão Tributária — Rateio dos itens 05, 06, 14, 15 299 2139 3.3.90.40
+Administração — Item 04 — Folha de pagamento e ponto (módulo
+específico) 260 2006 3.3.90.40
+Administração — Item 07 — Compras, licitações e contratos (módulo
+específico) 260 2006 3.3.90.40
+Administração — Item 08 — Almoxarifado e patrimônio (módulo
+específico) 260 2006 3.3.90.40
+Administração — Item 09 — Frotas (módulo específico) 260 2006 3.3.90.40
+Administração — Item 17 — Procuradoria (módulo específico) 260 2006 3.3.90.40
+Administração — Rateio dos itens 05, 06, 14, 15, 16 260 2006 3.3.90.40
+Educação — Item 10 — Gestão escolar (módulo específico) 449 2020 3.3.90.40
+Educação — Rateio dos itens 05, 06, 14 449 2020 3.3.90.40
+Saúde — Item 11 — Gestão da saúde (módulo específico) 691 2043 3.3.90.40
+Saúde — Rateio dos itens 05, 06, 14 691 2043 3.3.90.40
+Assistência Social — Item 12 — Assistência social (módulo específico) 840 2059 3.3.90.40
+Assistência Social — Rateio dos itens 05, 06, 14 840 2059 3.3.90.40
+Agricultura, Indústria, Comércio e Meio Ambiente — Item 13 — Gestão
+ambiental (módulo específico) 944 2010 3.3.90.40
+Agricultura, Indústria, Comércio e Meio Ambiente — Rateio dos itens 05,
+06, 14 944 2010 3.3.90.40
+RPPS — Rateio dos itens 01, 02, 04, 05, 06, 07, 14, 15, 16 8 2137 3.3.90.40
+Câmara Municipal — Rateio dos itens 01, 02, 04, 05, 06, 07, 08, 14, 15, 16 48 2001 3.3.90.40
+
+--- [pag. PDF 44] ---
+26.2. MATRIZ DE RISCO
+26.2.1. A alocação objetiva dos riscos contratuais entre o Contratante e a Contratada consta
+integralmente definida no Termo de Referência e integrará a Minuta do Contrato (Anexo I
+deste Edital), nos termos dos arts. 22 e 92, inciso IX, da Lei Federal nº 14.133/2021.
+27. REAJUSTE DE PREÇOS E REEQUILÍBRIO ECONÔMICO FINANCEIRO
+27.1. Os preços contratados serão reajustados após o interregno mínimo de 1 (um) ano, contado da
+data-base do orçamento estimado da contratação (novembro/26), com base na variação do
+Índice Nacional de Preços ao Consumidor Amplo (IPCA/IBGE) acumulada nos 12 (doze)
+meses anteriores, nos termos dos arts. 25, § 7º, e 92, § 3º, da Lei Federal nº 14.133/2021 e do
+subitem 18.7 do Termo de Referência, atingindo exclusivamente as parcelas executadas a
+partir da aquisição do direito (vedada a incidência sobre etapas iniciais já executadas e pagas)
+e formalizado por meio de apostilamento (art. 136, inciso I, da Lei Federal nº 14.133/2021).
+27.2. A alteração dos preços para a manutenção do equilíbrio econômico financeiro inicial do
+contrato será concedido, na forma da Lei Federal 14.133/2021 e posteriores alterações,
+devendo ser requerido pela contratada, desde que suficientemente comprovado, de forma
+documental, o desequilíbrio contratual.
+27.3. O pedido de revisão extraordinária para restabelecimento do equilíbrio econômico-financeiro
+inicial do contrato (art. 124, inciso II, alínea 'd', da Lei Federal nº 14.133/2021) não se sujeita
+ao interregno mínimo anual do reajuste, podendo ser formalizado após a ocorrência de fato
+imprevisível ou previsível de consequências incalculáveis superveniente à apresentação da
+proposta, mediante comprovação documental do evento, nexo causal, impacto financeiro e
+observância da matriz de riscos, sem duplicar recomposição já obtida pelo reajuste.
+28. SANÇÕES ADMINISTRATIVAS
+28.1. O licitante ou o contratado será responsabilizado administrativamente, mediante concessão do
+direito ao contraditório e à ampla defesa, pelas seguintes infrações:
+a) dar causa à inexecução parcial do contrato;
+b) dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao
+funcionamento dos serviços públicos ou ao interesse coletivo;
+c) dar causa à inexecução total do contrato;
+
+--- [pag. PDF 45] ---
+d) deixar de entregar a documentação exigida para o certame;
+e) não manter a proposta, salvo em decorrência de fato superveniente devidamente
+justificado;
+f) não celebrar o contrato ou não entregar a documentação exigida para a contratação,
+quando convocado dentro do prazo de validade de sua proposta;
+g) ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo
+justificado;
+h) apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação ou a execução do contrato;
+i) fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+j) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+k) praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+l) praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+28.2. Serão aplicadas ao responsável pelas infrações administrativas previstas no item 28.1 deste
+edital as seguintes sanções, de acordo com o Art. 156, § 1º, da Lei Federal nº 14.133/2021:
+a) advertência;
+b) multa, observados os limites legais de 0,5% (cinco décimos por cento) a 30% (trinta por
+cento) do valor do contrato (art. 156, § 3º, da Lei Federal nº 14.133/2021) e a seguinte
+dosimetria estabelecida no item 20.2 do Termo de Referência:
+b.1) moratória de 0,5% (cinco décimos por cento) por dia de atraso injustificado sobre o
+valor da parcela inadimplida, limitada a 10% (dez por cento) dessa parcela;
+b.2) compensatória de 5% (cinco por cento) sobre o valor atualizado do contrato, no caso
+de inexecução parcial grave;
+b.3) compensatória de 10% (dez por cento) sobre o valor atualizado do contrato, no caso
+de inexecução total;
+b.4) compensatória de 10% (dez por cento) a 20% (vinte por cento) sobre o valor
+atualizado do contrato, conforme gravidade e repercussão, nas hipóteses de fraude,
+falsidade ou comportamento inidôneo;
+b.5) observar-se-á, na apuração, a vedação à cumulação sobreposta de glosas de Níveis
+Mínimos de Serviço, multa moratória e multa compensatória pelo mesmo fato, base e
+período, nos termos do Termo de Referência.
+c) impedimento de licitar e contratar, no âmbito da Administração Pública direta e indireta
+do Município de São João do Polêsine/RS, pelo prazo máximo de até 3 (três) anos (art.
+156, § 4º, da Lei Federal nº 14.133/2021);
+d) declaração de inidoneidade para licitar ou contratar, no âmbito da Administração
+
+--- [pag. PDF 46] ---
+Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos
+e máximo de 6 (seis) anos (art. 156, § 5º, da Lei Federal nº 14.133/2021).
+28.3. As sanções aplicadas serão obrigatoriamente registradas no Cadastro Nacional de Empresas
+Inidôneas e Suspensas (CEIS), no Cadastro Nacional de Empresas Punidas (CNEP) e
+informadas ao Tribunal de Contas do Estado do Rio Grande do Sul (TCE-RS), acarretando,
+no caso de impedimento de licitar e contratar, o descredenciamento pelo período fixado na
+decisão sancionatória.
+28.4. A aplicação de multa de mora não impedirá que a Administração a converta em
+compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de
+outras sanções, conforme previsto no item 28.2 do presente Edital.
+28.5. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de pagamento
+eventualmente devido pela Administração ao contratado, além da perda desse valor, a
+diferença será cobrada judicialmente.
+28.6. A aplicação das sanções previstas no item 28.2. deste Edital não exclui, em hipótese alguma, a
+obrigação de reparação integral do dano causado à Administração Pública.
+28.7. Na aplicação da sanção prevista no item 28.2, alínea “b”, do presente edital, será facultada a
+defesa do interessado no prazo de 15 (quinze) dias úteis, contado da data de sua intimação.
+28.8. Para aplicação das sanções previstas nas alíneas “c” e “d” do item 28.2 do presente Edital o
+licitante ou o contratado será intimado para, no prazo de 15 (quinze) dias úteis, contado da
+data de intimação, apresentar defesa escrita e especificar as provas que pretenda produzir.
+28.9. Na hipótese de deferimento de pedido de produção de novas provas ou de juntada de provas
+julgadas indispensáveis pela comissão, o licitante ou o contratado poderá apresentar alegações
+finais no prazo de 15 (quinze) dias úteis, contado da data da intimação.
+28.10. Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas,
+impertinentes, desnecessárias, protelatórias ou intempestivas.
+28.11. A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso do
+direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei ou
+para provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções aplicadas à
+pessoa jurídica serão estendidos aos seus administradores e sócios com poderes de
+administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo com relação de
+coligação ou controle, de fato ou de direito, com o sancionado, observados, em todos os
+casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica prévia.
+28.12. É admitida a reabilitação do licitante ou contratado perante a própria autoridade que aplicou
+a penalidade, exigidos, cumulativamente:
+a) reparação integral do dano causado à Administração Pública;
+
+--- [pag. PDF 47] ---
+b) pagamento da multa;
+c) transcurso do prazo mínimo de 01 (um) ano da aplicação da penalidade, no caso de
+impedimento de licitar e contratar, ou de 03 (três) anos da aplicação da penalidade, no
+caso de declaração de inidoneidade;
+d) cumprimento das condições de reabilitação definidas no ato punitivo;
+e) análise jurídica prévia, com posicionamento conclusivo quanto ao cumprimento dos
+requisitos definidos neste subitem e no art. 163 da Lei Federal nº 14.133/2021.
+28.13. A sanção pelas infrações previstas nas alíneas “h” e “l” do item 28.1 do presente edital
+exigirá, como condição de reabilitação do licitante ou contratado, a implantação ou
+aperfeiçoamento de programa de integridade pelo responsável.
+28.14. A aplicação das sanções previstas neste edital, em hipótese alguma, atenua a obrigação de
+reparação integral do dano causado à Administração Pública.
+28.15. Em qualquer caso de aplicação de sanção, será assegurado o direito ao contraditório e à
+ampla defesa do licitante ou contratado
+28.16. Na aplicação das penalidades previstas neste Edital deverão ser observados todos os
+dispositivos constantes na Lei Municipal nº 1.019/2022 e na Lei Federal nº 14.133/2021.
+29. PEDIDOS DE ESCLARECIMENTOS E IMPUGNAÇÕES
+29.1. Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na aplicação da
+Lei Federal nº 14.133, de 2021, devendo protocolar o pedido até 3 (três) dias úteis antes da
+data da abertura do certame.
+29.2. A resposta à impugnação ou ao pedido de esclarecimento será divulgada na plataforma
+utilizada para realização do presente processo licitatório, através do sítio eletrônico
+https://bll.org.br/, no prazo de até 03 (três) dias úteis, limitado ao último dia útil anterior à
+data da abertura do certame.
+29.3. A impugnação e o pedido de esclarecimento deverão ser realizados de forma eletrônica, para
+ciência dos demais interessados.
+29.4. As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos no certame.
+29.5. A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser motivada
+pelo Agente de Contratação/Pregoeiro, nos autos do processo de licitação.
+29.6. Acolhida a impugnação, será definida e publicada nova data para a realização do certame.
+
+--- [pag. PDF 48] ---
+30. DAS DISPOSIÇÕES GERAIS
+30.1. Após a apresentação da proposta, não caberá desistência, salvo por motivo justo decorrente de
+fato superveniente e aceito pelo Agente de Contratação/Pregoeiro.
+30.2. A Administração tem a prerrogativa de fiscalizar o cumprimento satisfatório do objeto do
+presente edital, por meio de agente designado para tal função, conforme o disposto na Lei
+Federal nº 14.133/2021.
+30.3. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização
+do certame na data marcada, a sessão será automaticamente transferida para o primeiro dia
+útil subsequente, no mesmo horário anteriormente estabelecido, desde que não haja
+comunicação em contrário, pelo Agente de Contratação/Pregoeiro.
+30.4. A homologação do resultado desta licitação não implicará direito à contratação.
+30.5. As normas disciplinadoras da licitação serão sempre interpretadas em favor da ampliação da
+disputa entre os interessados, desde que não comprometam o interesse da Administração, o
+princípio da isonomia, a finalidade e a segurança da contratação.
+30.6. Os licitantes assumem todos os custos de preparação e apresentação de suas propostas e a
+Administração não será, em nenhum caso, responsável por esses custos, independentemente
+da condução ou do resultado do processo licitatório.
+30.7. Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o dia do início
+e incluir-se-á o do vencimento, e só se iniciam e vencem os prazos em dias e horários de
+expediente na Administração.
+30.8. O desatendimento de exigências formais não essenciais não importará o afastamento do
+licitante, desde que seja possível o aproveitamento do ato, observados os princípios da
+isonomia e do interesse público.
+30.9. Em caso de divergência entre as disposições constantes deste Edital e seus anexos e aquelas
+disponibilizadas na plataforma eletrônica, prevalecerão as disposições estabelecidas neste
+Edital e em seus respectivos anexos.
+30.10. Os casos omissos serão resolvidos pelo Agente de Contratação/Pregoeiro que decidirá com
+base na Lei Federal nº. 14.133/2021, Lei Complementar nº. 123/06, além da Legislação
+Civil em vigor.
+30.11. Fica eleito o Foro da Comarca de Faxinal do Soturno/RS para dirimir quaisquer litígios
+oriundos desta licitação e do contrato dela decorrente, com expressa renúncia a qualquer
+outro, por mais privilegiado que seja.
+30.12. O Edital e seus anexos estão disponíveis, na íntegra, nos sites:
+https://saojoaodopolesine.atende.net/autoatendimento/servicos/consulta-de-licitacoes,
+
+--- [pag. PDF 49] ---
+https://bll.org.br e no Portal Nacional de Contratações Públicas (PNCP).
+31. Integra(m) este Edital de Pregão Eletrônico:
+Anexo I.Ed. - Minuta do Contrato
+Anexo II.Ed. - Estudo Técnico Preliminar
+Anexo III.Ed. - Termo de Referência
+Anexo IV.Ed. - Modelo de declaração de atendimento aos índices econômicos
+Anexo V.Ed. - Modelo de declaração unificada/conjunta
+Anexo VI.Ed. - Modelo de Termo de Credenciamento para Avaliação de Conformidade
+São João do Polêsine, RS, 17 de dezembro de 2026.
+Jaqueline Maria Schmitz Milanesi
+Prefeita Municipal

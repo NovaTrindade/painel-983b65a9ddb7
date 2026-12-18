@@ -1,0 +1,333 @@
+=== DOCUMENTO 2: ANEXO_II.Ed.__ESTUDO_TECNICO_PRELIMINAR.pdf ===
+tipo: Estudo Técnico Preliminar | páginas: 10 | origem: https://pncp.gov.br/pncp-api/v1/orgaos/94444247000140/compras/2026/379/arquivos/3
+
+--- [pag. PDF 1] ---
+ANEXO II.Ed - ESTUDO TÉCNICO PRELIMINAR
+MUNICÍPIO DE SÃO JOÃO DO POLÊSINE — RS
+Secretaria Municipal de Administração
+Contratação de Sistema Integrado de Gestão Pública Municipal
+Unidade coordenadora: Secretaria Municipal de Administração. Beneficiários: Poder Executivo, Câmara
+Municipal de Vereadores e Regime Próprio de Previdência Social.
+O presente estudo analisa a necessidade de contratação de Sistema Integrado de Gestão Pública Municipal,
+estruturado em lote único com 17 itens de composição comercial, considerando os requisitos técnicos, as
+alternativas de atendimento, o dimensionamento, os riscos e a viabilidade da solução.
+1 Necessidade da contratação
+O Município necessita assegurar o processamento contínuo, íntegro e rastreável das informações que
+sustentam a execução orçamentária, a arrecadação, a folha de pagamento, as contratações públicas, a
+gestão patrimonial e os serviços prestados à população. Essas atividades envolvem diferentes unidades,
+mas compartilham registros e produzem efeitos sobre a contabilidade, o planejamento, a transparência e a
+prestação de contas.
+O problema a enfrentar é a necessidade de manter essas rotinas em ambiente interoperável, com
+atualização normativa, preservação dos históricos e proteção dos dados. A ausência de solução adequada
+ou uma transição sem planejamento pode comprometer pagamentos, obrigações fiscais, registros
+assistenciais e a continuidade do atendimento. Pretende-se reduzir lançamentos repetidos e divergências
+entre bases, sem presumir a existência de falhas específicas nos sistemas atualmente utilizados.
+No núcleo orçamentário, financeiro e contábil, a solução deverá preservar a unicidade do SIAFIC, com
+compartilhamento de base e segregação das competências de cada unidade. Os módulos comuns de
+contabilidade, folha de pagamento, controle interno, compras e contratos, processos digitais e transparência
+atenderão ao Executivo, à Câmara e ao RPPS, com registros individualizados. Patrimônio e almoxarifado e
+controle de ponto eletrônico atenderão ao Executivo e à Câmara, sem exigência de utilização pelo RPPS.
+Não se prevê módulo previdenciário autônomo.
+A demanda compreende também educação, saúde, assistência social, meio ambiente e serviços digitais.
+Nessas áreas, o benefício esperado é permitir acompanhamento das atividades, continuidade dos registros,
+gestão de recursos e acesso adequado às informações pelos agentes autorizados e pelos cidadãos. A
+educação abrange gestão escolar, pedagógica e administrativa, alimentação e nutrição e transporte escolar.
+A Procuradoria compreende a elaboração, o registro e a organização de pareceres, manifestações,
+documentos administrativos, textos jurídicos e legislação municipal.
+
+--- [pag. PDF 2] ---
+2 Alinhamento com o planejamento da Administração
+A contratação está alinhada ao planejamento da Administração Municipal, visando assegurar a
+continuidade dos serviços públicos, o controle da gestão fiscal, a transformação digital e a transparência
+municipal.
+A demanda encontra-se prevista no Plano de Contratações Anual (PCA) de 2026, sob a finalidade “Sistema
+de Gestão Pública”, vinculada à Secretaria Municipal de Administração, responsável pela coordenação da
+contratação centralizada.
+A solução atenderá às necessidades das diversas unidades beneficiárias, sendo as despesas executadas por
+meio das respectivas dotações orçamentárias, conforme previsto no Termo de Referência e observada a
+disponibilidade orçamentária de cada unidade.
+3 Requisitos essenciais da solução
+A solução deverá contemplar acesso multiusuário e multientidade, controles por perfil, segregação de
+funções, integridade referencial, trilhas de auditoria, exportação de dados e integração documentada. Os
+requisitos serão descritos por resultados e capacidades funcionais, admitindo tecnologias equivalentes e
+componentes de fabricantes distintos regularmente licenciados.
+O ambiente em nuvem deverá oferecer capacidade compatível com usuários, volumes e picos de
+processamento. O uso de arquitetura web, híbrida ou de acesso remoto equivalente poderá ser admitido
+quando assegurar desempenho, segurança, acessibilidade e continuidade. Os portais públicos deverão
+operar em navegadores atuais e oferecer navegação acessível, sem dependência de tecnologia
+descontinuada.
+A implantação deverá compreender diagnóstico, configuração, migração, testes, treinamento inicial e
+operação assistida. A migração abrangerá os dados e históricos necessários à continuidade de cada área,
+com cópias de segurança, conciliação dos totais, registro de inconsistências e aceite dos responsáveis. A
+desativação do ambiente anterior dependerá de validação e de plano de retorno.
+A manutenção e o suporte deverão abranger correções, atualizações legais, adequação aos leiautes oficiais
+compreendidos no objeto e funcionamento das integrações. O atendimento deverá ser registrado e aferido
+por criticidade. Falhas que impeçam serviços essenciais contarão com acionamento de plantão ininterrupto,
+conforme o Termo de Referência.
+A proteção de dados exigirá credenciais individuais, acesso mínimo necessário, autenticação reforçada em
+operações privilegiadas, criptografia, cópias segregadas, restauração testada e resposta a incidentes. O
+tratamento de informações clínicas, tributárias, previdenciárias e socioassistenciais deverá observar sua
+finalidade institucional e o sigilo aplicável. Os órgãos competentes atuarão como controladores e a
+contratada como operadora, com acordo de tratamento de dados, conforme o Termo de Referência.
+
+--- [pag. PDF 3] ---
+Adotam-se como parâmetros de serviço disponibilidade mensal mínima de 99% por módulo em produção,
+backup diário, perda máxima recuperável de 24 horas e recuperação de desastre em até 8 horas,
+incorporados aos níveis mínimos de serviço do Termo de Referência.
+O Município deverá conservar o domínio institucional de seus dados e a possibilidade de extração em
+formato utilizável, com documentação dos relacionamentos e apoio à transição. A dependência tecnológica
+será mitigada por interfaces documentadas, cópias acessíveis e obrigação de entrega das bases, sem
+condicionar a portabilidade à aquisição de novo produto.
+Adicionalmente, a integração deverá apoiar a automação de fluxos administrativos, o protocolo e a gestão
+documental eletrônica, a geração de relatórios e indicadores gerenciais e a transparência ativa. A solução
+deverá permitir evolução e integração futura por interfaces documentadas, sem exigir identidade de
+fabricante para todos os componentes. A acessibilidade dos portais, a capacitação dos usuários e a
+continuidade do suporte constituem requisitos transversais, detalhados no Termo de Referência. Incluem-se
+Portal do Servidor e aplicativo móvel do servidor, Ouvidoria e e-SIC, Diário Oficial eletrônico, cobrança
+registrada e PIX, REDESIM e CDA eletrônica, observada a divisão de responsabilidades entre tributação e
+tesouraria. Na saúde, contemplam-se agendamentos, cadastros nacionais, faturamento, ambulatório,
+prontuários médico, de enfermagem e odontológico, farmácia, e-SUS APS, imunizações, regulação, acesso
+móvel de pacientes e ACS e vigilância em saúde.
+4 Estimativa das quantidades e dimensionamento
+A pesquisa de preços consolida 17 itens de composição comercial, reunidos em lote único, sem
+adjudicação isolada. Os itens 1 a 14 e 17 correspondem a 12 meses de operação cada; o item 15 prevê 200
+horas de serviços técnicos extraordinários sob demanda e o item 16 prevê 300 horas de implantação,
+migração, parametrização e capacitação. As horas do item 15 constituem teto estimado, sem consumo
+mínimo obrigatório. O item 10 compreende também alimentação escolar, nutrição e transporte escolar.
+Lote Item Descrição Quantidade
+1
+1 Contabilidade pública, planejamento, execução orçamentária e
+tesouraria 12 meses
+2 Controle interno, auditoria e acompanhamento da gestão 12 meses
+3 Gestão tributária, arrecadação e receitas municipais 12 meses
+4 Gestão de pessoas, folha de pagamento e ponto 12 meses
+5 Processos digitais, protocolo, atendimento eletrônico e Ouvidoria 12 meses
+6 Transparência pública, publicações e indicadores 12 meses
+7 Compras, licitações e contratos 12 meses
+8 Gestão de almoxarifado, materiais e patrimônio 12 meses
+9 Gestão de frotas, veículos e combustíveis 12 meses
+10 Gestão integrada da educação municipal 12 meses
+11 Gestão integrada da saúde pública municipal 12 meses
+
+--- [pag. PDF 4] ---
+12 Gestão da assistência social e atendimento socioassistencial 12 meses
+13 Gestão ambiental, licenciamento e fiscalização 12 meses
+14 Infraestrutura de data center e hospedagem em nuvem 12 meses
+15 Serviços técnicos especializados extraordinários sob demanda 200 horas
+16 Implantação, migração de dados, parametrização e capacitação de
+usuários 300 horas
+17 Procuradoria 12 meses
+O dimensionamento de usuários, unidades, acessos simultâneos, volumes de dados e históricos, integrações
+e capacitação será levantado no diagnóstico da implantação e registrado no inventário do ambiente, nos
+termos do Termo de Referência. O item 16 contempla 300 horas estimadas para implantação, inclusive
+diagnóstico, migração, parametrização e capacitação, com medição e pagamento conforme a execução e o
+aceite das etapas previstas no Termo de Referência; a capacitação é computada em horas efetivamente
+ministradas. Os serviços de mensageria inerentes às funcionalidades integram o preço mensal dos itens
+correspondentes.
+5 Alternativas de atendimento e levantamento de mercado
+A análise considera as alternativas abaixo, confrontando continuidade, esforço de implantação, capacidade
+de gestão, segurança e custo ao longo do ciclo de vida. Trata-se da avaliação das modalidades de solução; a
+comprovação da oferta e dos preços consta da pesquisa de preços juntada ao processo.
+A recomendação de licenciamento temporário em nuvem decorre da necessidade de atualização contínua,
+atendimento às várias unidades e contratação conjunta das capacidades de sustentação. Não se pressupõe
+falta de equipe ou infraestrutura municipal; a opção decorre da necessidade de atualização normativa
+contínua e de sustentação integrada das unidades beneficiárias. Soluções públicas ou de código aberto
+foram consideradas na análise das alternativas, computando-se implantação, suporte e atualização, mesmo
+sem cobrança de licença.
+A pesquisa de preços registra de três a cinco preços por item, com adoção da mediana, e sua memória de
+fontes integra o processo. A participação de fornecedores capazes de atender ao conjunto é ampliada pela
+admissão de consórcio e de composição regular de produtos de diferentes fabricantes, com interfaces
+documentadas, nos termos do Termo de Referência.
+A comparação entre alternativas considera custos em bases equivalentes: para a solução integrada,
+operação, implantação e serviços adicionais; para as opções parceladas, os mesmos elementos, acrescidos
+das integrações entre fornecedores e do esforço adicional de coordenação e fiscalização de múltiplos
+contratos. Custos internos não integram o preço contratual.
+
+--- [pag. PDF 5] ---
+Alternativa Análise
+Manutenção da solução existente Depende da regularidade contratual, aderência ao
+escopo e demonstração de vantagem
+Desenvolvimento próprio Exige estrutura permanente de desenvolvimento,
+segurança e atualização
+Licença permanente e infraestrutura própria Demanda investimentos e capacidade interna de
+sustentação
+Sistemas setoriais separados Pode ampliar especialização e competição, mas
+demanda interfaces e gestão de vários contratos
+Licenciamento integrado em nuvem Facilita coordenação e suporte, exigindo
+salvaguardas de portabilidade e concorrência
+Quanto às alternativas de mercado, a modalidade de software como serviço (SaaS) especializado pode
+reunir atualização normativa, suporte, infraestrutura e escalabilidade, mas implica pagamentos recorrentes,
+dependência do prestador e cuidados adicionais com portabilidade e continuidade. Essas limitações são
+tratadas no Termo de Referência por níveis mínimos de serviço, cronograma de implantação e cláusulas de
+reversibilidade.
+O desenvolvimento próprio ou sob encomenda permite maior personalização, mas requer capacidade de
+especificação, equipe técnica, testes, segurança, manutenção e atualização legal permanentes, com riscos
+de custo e prazo. Soluções livres ou de código aberto podem reduzir despesas com licenças e ampliar
+autonomia, mas não dispensam despesas com adaptação, implantação, integração, hospedagem, suporte e
+atualização.
+A contratação de sistemas setoriais e de infraestrutura separadamente foi considerada, sobretudo nas áreas
+de saúde, educação, assistência social e meio ambiente. Essa alternativa exigiria interfaces entre
+fornecedores distintos, gestão de vários contratos, migrações paralelas e repartição de responsabilidades
+por falhas de integração, com risco de retrabalho, divergência de cadastros e conflitos de responsabilidade,
+razão pela qual se adota a solução integrada em lote único, nos termos da seção 8.
+6 Estimativa do valor da contratação
+A estimativa da contratação fundamenta-se na pesquisa de preços documentada no processo
+administrativo, com utilização da mediana dos preços selecionados por item, conforme os registros da
+cotação. O valor global estimado é de R$ 367.631,92 para o lote único composto por 17 itens, de acordo
+com a composição abaixo.
+Lote Item Quant. Preço unitário (R$) Total (R$)
+1
+1 12 meses 4.226,55 50.718,60
+2 12 meses 605,00 7.260,00
+3 12 meses 1.757,50 21.090,00
+4 12 meses 1.500,00 18.000,00
+5 12 meses 1.759,00 21.108,00
+6 12 meses 550,00 6.600,00
+
+--- [pag. PDF 6] ---
+7 12 meses 1.350,00 16.200,00
+8 12 meses 587,23 7.046,76
+9 12 meses 745,12 8.941,44
+10 12 meses 2.113,27 25.359,24
+11 12 meses 2.752,68 33.032,16
+12 12 meses 514,46 6.173,52
+13 12 meses 783,49 9.401,88
+14 12 meses 3.696,45 44.357,40
+15 200 horas 146,54 29.308,00
+16 300 horas 180,00 54.000,00
+17 12 meses 752,91 9.034,92
+VALOR GLOBAL DA PESQUISA: R$ 367.631,92.
+A pesquisa registra de três a cinco preços por item e informa adoção da mediana. A memória completa de
+fontes, comparabilidade e seleção das referências permanece juntada ao processo, observando o art. 23 da
+Lei nº 14.133/2021 e a regulamentação aplicável.
+O item 15 contempla 200 horas de serviços técnicos extraordinários sob demanda, ao valor unitário de R$
+146,54, totalizando R$ 29.308,00. O item 16 contempla 300 horas de implantação, migração,
+parametrização e capacitação, ao valor unitário de R$ 180,00, totalizando R$ 54.000,00. O valor global
+estimado do lote único é de R$ 367.631,92.
+7 Descrição da solução como um todo
+A solução compreende licenciamento temporário dos sistemas integrados de gestão municipal,
+infraestrutura de data center e hospedagem em nuvem, implantação, migração, parametrização,
+capacitação, manutenção, suporte e serviços extraordinários sob demanda, nos limites previstos no TR. O
+escopo funcional está agrupado nos 17 itens da pesquisa, com responsabilidades de integração e
+continuidade, preservação do SIAFIC único e segregação dos registros do Legislativo e RPPS.
+A implantação ocorrerá por etapas coordenadas: até 90 dias para o núcleo contábil, financeiro, tributário,
+pessoal, compras e transparência, incluindo Câmara e RPPS nas rotinas correspondentes, e até 120 dias
+para os demais módulos, contados do mesmo marco de início, com operação assistida de trinta dias após
+cada ativação, conforme o Termo de Referência.
+A capacitação inicial deverá anteceder o uso de cada módulo e abranger operação, conferência, segurança,
+exportação e suporte. A manutenção deverá preservar funcionalidades, atender alterações legais e corrigir
+falhas durante a execução. Os serviços adicionais dependerão de demanda autorizada, esforço delimitado e
+comprovação de resultado.
+As funcionalidades usuais e os padrões de desempenho caracterizam serviço comum de tecnologia da
+informação, sem dedicação exclusiva de mão de obra. Adota-se pregão eletrônico, com critérios objetivos
+de aceitação e julgamento por menor preço global do lote, conforme o agrupamento tratado na seção
+
+--- [pag. PDF 7] ---
+seguinte. A prova de conceito será realizada conforme os critérios e procedimentos estabelecidos no Termo
+de Referência e seus anexos, observando o art. 17, § 3º, da Lei nº 14.133/2021.
+8 Parcelamento e organização da contratação
+A contratação será realizada em lote único, com julgamento pelo menor preço global, diante da
+necessidade de coordenação da implantação, das integrações, do suporte, da segurança e da continuidade
+operacional. Os 17 itens têm finalidade de composição e fiscalização de preços, não de adjudicação
+autônoma.
+A unicidade do SIAFIC, por si só, não exige contratação conjunta de todos os sistemas setoriais. O
+agrupamento de educação, saúde, assistência social, meio ambiente e hospedagem fundamenta-se nas
+interdependências desses sistemas com a contabilidade, a folha, as compras, o patrimônio e a
+transparência, que alimentam o SIAFIC; nos custos de integração e de gestão de múltiplos contratos; e na
+necessidade de coordenação de cronograma, gestão uniforme de chamados e recuperação coordenada de
+incidentes, nos termos dos arts. 18, § 1º, VIII, e 47 da Lei nº 14.133/2021.
+A competitividade é preservada pela admissão de consórcio e de composição regular de produtos de
+terceiros, com interfaces documentadas, sem exigência de identidade de fabricante, nos termos do Termo
+de Referência.
+9 Resultados pretendidos
+As metas detalhadas e os instrumentos de medição constam do Termo de Referência, nas seções de níveis
+mínimos de serviço e de recebimento. Não se atribui percentual de economia ou redução de pessoal sem
+linha de base e medição que sustentem essa conclusão.
+Resultado Verificação
+Continuidade operacional Cronograma, testes e aceite
+Integração Conciliações e rastreabilidade
+Segurança Backups, testes de restauração e registros
+Transparência Atualização e consulta de dados
+Portabilidade Exportação utilizável ao encerramento
+10 Providências administrativas prévias
+Previamente à celebração do contrato, a Administração confirmará a disponibilidade orçamentária de cada
+unidade beneficiária, e a Câmara e o RPPS formalizarão sua participação e seus responsáveis, preservadas
+suas competências e regras de custeio. O inventário do ambiente será elaborado no diagnóstico da
+implantação, nos termos do Termo de Referência.
+
+--- [pag. PDF 8] ---
+Antes da contratação, deverão ser identificados o contrato em execução, seu término, as obrigações de
+exportação e a janela de transição. A Administração deverá assegurar acesso às bases, condições de
+conectividade, equipamentos compatíveis e disponibilidade de servidores para validação e treinamento.
+Eventual sobreposição temporária de soluções deverá ser justificada e orçada.
+Deverão ser designados gestor, fiscais e substitutos, com interlocutores técnicos de cada área. Sua
+capacitação deverá abranger medição por resultados, integração, segurança, proteção de dados, conferência
+de horas e critérios de aceite. A indicação nominal e a distribuição de atribuições serão formalizadas no
+processo.
+O Termo de Referência correspondente estabelece o catálogo funcional, o cronograma, os critérios de
+aceitação, os níveis de serviço, as regras de pagamento e o plano de saída. A análise de riscos da
+contratação consta do Anexo V do Termo de Referência, que desenvolve os riscos preliminares deste
+estudo.
+11 Contratações correlatas e interdependentes
+A execução depende de conectividade nas unidades, rede local, estações de trabalho e dispositivos
+compatíveis. Também poderá depender de certificados, serviços bancários, plataformas oficiais, interfaces
+de saúde e educação e outros serviços externos. Os serviços de mensageria e a assinatura eletrônica
+inerentes às funcionalidades integram o objeto; conectividade, rede local, estações de trabalho, certificados
+digitais dos agentes públicos e tarifas bancárias são providos pelo Município.
+O contrato vigente de sistemas, quando existente, é interdependente da transição, especialmente para
+extração de dados e manutenção temporária de acesso. Deverão ser evitadas sobreposições de licenças,
+hospedagem ou suporte já atendidas por outras contratações. Eventual necessidade de ajuste correlato
+identificada no diagnóstico da implantação será tratada em procedimento próprio.
+12 Impactos ambientais e medidas mitigadoras
+Os impactos potenciais decorrem do consumo energético da infraestrutura, do armazenamento de dados, do
+uso de equipamentos e dos deslocamentos de suporte e treinamento. A digitalização pode reduzir
+impressão e transporte de documentos, desde que acompanhada de gestão documental e acessibilidade.
+Recomenda-se dimensionar recursos computacionais à demanda, evitar duplicação desnecessária de
+armazenamento, priorizar atendimento remoto quando adequado e incentivar práticas de eficiência
+energética da hospedagem, admitindo comprovação equivalente. A retenção dos dados deverá obedecer
+aos prazos legais e à política arquivística, sem eliminação indevida em nome da redução de consumo.
+Não se prevê aquisição de equipamentos como núcleo deste objeto. Havendo substituição de bens
+municipais em contratação correlata, seu desfazimento e destinação deverão observar os procedimentos
+
+--- [pag. PDF 9] ---
+patrimoniais e a logística reversa aplicável. As exigências ambientais serão proporcionais e não deverão
+impor certificação exclusiva sem justificativa.
+Além das medidas ambientais acima, a contratação deverá favorecer a acessibilidade dos serviços digitais,
+a inclusão dos usuários e a capacitação para utilização segura dos sistemas. Sob a dimensão econômica,
+espera-se racionalizar atividades repetitivas, reduzindo retrabalho e favorecendo o aproveitamento dos
+recursos públicos.
+13 Riscos preliminares e medidas de tratamento
+A avaliação de probabilidade, impacto e responsáveis consta da matriz de riscos do Anexo V do Termo de
+Referência, que desenvolve este registro preliminar, nos termos do art. 18, X, da Lei nº 14.133/2021.
+Risco Tratamento
+Migração incompleta Inventário, cópias, conciliação e aceite
+Indisponibilidade Níveis de serviço, contingência e operação assistida
+Restrição competitiva Justificativa do lote único e pesquisa de mercado
+Cobrança duplicada Delimitação dos serviços ordinários e
+extraordinários
+Exposição de dados Controles de acesso, LGPD e auditoria
+14 Posicionamento conclusivo
+A necessidade administrativa está caracterizada e a contratação de solução integrada de gestão pública
+apresenta adequação técnica para atender às atividades municipais. Recomenda-se o licenciamento
+temporário em nuvem, com implantação, migração, capacitação, manutenção, suporte e reversibilidade,
+observados os requisitos e o dimensionamento deste estudo.
+A organização em lote único constitui a alternativa adotada, em razão das interdependências e da
+coordenação operacional pretendida, com preservação da competição pela admissão de consórcio e de
+composição regular de produtos de diferentes fabricantes.
+A viabilidade econômica apoia-se na pesquisa de preços juntada ao processo, que registra de três a cinco
+preços por item com adoção da mediana, e na composição de 17 itens e no valor estimado apresentados
+neste estudo.
+O estudo é submetido à autoridade competente para aprovação e prosseguimento da fase preparatória.
+Eventual alteração relevante de escopo, prazo ou agrupamento deverá repercutir neste planejamento e nos
+documentos subsequentes.
+À vista da necessidade e das alternativas examinadas, conclui-se pela viabilidade e pela adequação da
+contratação da solução integrada, em lote único de 17 itens comerciais, para o atendimento da necessidade
+
+--- [pag. PDF 10] ---
+administrativa. O preço estimado de referência é R$ 367.631,92, conforme pesquisa de preços e
+composição coincidentes com o Termo de Referência.
+15 Responsáveis e aprovação
+São João do Polêsine/RS, 16 de dezembro de 2026.
+Responsável pela elaboração:
+Ana Valéria Silva Gonçalves
+Secretária Municipal de Administração

@@ -1,0 +1,66 @@
+{
+ "id": "94444247000140-2026-379",
+ "extraidoEm": "2026-12-18T13:04:07.133Z",
+ "pncpUrl": "https://pncp.gov.br/app/editais/94444247000140/2026/379",
+ "documentos": [
+  {
+   "ordem": 1,
+   "arquivo": "01-ANEXO-I-Ed-MINUTA-DO-CONTRATO.txt",
+   "titulo": "ANEXO_I.Ed.__MINUTA_DO_CONTRATO.pdf",
+   "tipo": "Minuta do Contrato",
+   "paginas": 37,
+   "caracteres": 88835
+  },
+  {
+   "ordem": 2,
+   "arquivo": "02-ANEXO-II-Ed-ESTUDO-TECNICO-PRELIMINAR.txt",
+   "titulo": "ANEXO_II.Ed.__ESTUDO_TECNICO_PRELIMINAR.pdf",
+   "tipo": "Estudo Técnico Preliminar",
+   "paginas": 10,
+   "caracteres": 23971
+  },
+  {
+   "ordem": 3,
+   "arquivo": "03-ANEXO-III-Ed-TERMO-DE-REFERENCIA.txt",
+   "titulo": "ANEXO_III.Ed.__TERMO_DE_REFERENCIA.pdf",
+   "tipo": "Termo de Referência",
+   "paginas": 156,
+   "caracteres": 394021
+  },
+  {
+   "ordem": 4,
+   "arquivo": "04-ANEXO-IV-Ed-Modelo-de-Declaracao-de-Bons-Indices-Economicos.txt",
+   "titulo": "ANEXO_IV.Ed.__Modelo_de_Declaracao_de_Bons_Indices_Economicos.pdf",
+   "tipo": "Outros Documentos",
+   "paginas": 1,
+   "caracteres": 1272
+  },
+  {
+   "ordem": 5,
+   "arquivo": "05-ANEXO-V-Ed-Modelo-de-Declaracao-Conjunta.txt",
+   "titulo": "ANEXO_V.Ed.___Modelo_de_Declaracao_Conjunta.pdf",
+   "tipo": "Outros Documentos",
+   "paginas": 2,
+   "caracteres": 2991
+  },
+  {
+   "ordem": 6,
+   "arquivo": "06-ANEXO-VI-Ed-MODELO-DE-TERMO-DE-CREDENCIAMENTO-POC.txt",
+   "titulo": "ANEXO_VI.Ed.__MODELO_DE_TERMO_DE_CREDENCIAMENTO_POC.pdf",
+   "tipo": "Outros Documentos",
+   "paginas": 4,
+   "caracteres": 4772
+  },
+  {
+   "ordem": 7,
+   "arquivo": "07-Relatorio-Edital-WCO621203288QPTMWMSJGJSRUP6.txt",
+   "titulo": "Relatorio__Edital__WCO621203288QPTMWMSJGJSRUP6.pdf",
+   "tipo": "Edital",
+   "paginas": 49,
+   "caracteres": 111512
+  }
+ ],
+ "totalPaginas": 259,
+ "totalCaracteres": 627374,
+ "comErro": 0
+}
