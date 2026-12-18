@@ -1,29 +1,29 @@
 {
- "gerado": "2026-12-17T05:28:25.261Z",
- "referencia": "2026-12-17",
+ "gerado": "2026-12-18T05:28:11.082Z",
+ "referencia": "2026-12-18",
  "criterioVersao": 3,
  "execucao": {
-  "universoAberto": 2951,
-  "descartados": 2904,
-  "candidatos": 47,
-  "itensObtidos": 47,
+  "universoAberto": 2844,
+  "descartados": 2799,
+  "candidatos": 45,
+  "itensObtidos": 45,
   "itensFalhou": 0,
   "itensNaoTentados": 0,
   "consultas": [
    {
     "consulta": "gestao publica",
-    "total": 643,
-    "novos": 631,
-    "paginasOk": 13,
-    "paginasFalhas": 0,
-    "parcial": false,
+    "total": 633,
+    "novos": 562,
+    "paginasOk": 12,
+    "paginasFalhas": 1,
+    "parcial": true,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "gestao municipal",
-    "total": 797,
-    "novos": 320,
+    "total": 779,
+    "novos": 323,
     "paginasOk": 12,
     "paginasFalhas": 2,
     "parcial": true,
@@ -32,8 +32,8 @@
    },
    {
     "consulta": "sistema integrado",
-    "total": 1625,
-    "novos": 526,
+    "total": 1530,
+    "novos": 527,
     "paginasOk": 14,
     "paginasFalhas": 0,
     "parcial": false,
@@ -42,9 +42,9 @@
    },
    {
     "consulta": "licenciamento uso",
-    "total": 239,
-    "novos": 114,
-    "paginasOk": 5,
+    "total": 225,
+    "novos": 112,
+    "paginasOk": 4,
     "paginasFalhas": 1,
     "parcial": true,
     "desistiu": false,
@@ -52,19 +52,19 @@
    },
    {
     "consulta": "software gestao",
-    "total": 246,
-    "novos": 44,
+    "total": 226,
+    "novos": 35,
     "paginasOk": 5,
-    "paginasFalhas": 0,
-    "parcial": false,
+    "paginasFalhas": 1,
+    "parcial": true,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "locacao software",
-    "total": 219,
-    "novos": 111,
-    "paginasOk": 5,
+    "total": 196,
+    "novos": 96,
+    "paginasOk": 4,
     "paginasFalhas": 0,
     "parcial": false,
     "desistiu": false,
@@ -72,18 +72,18 @@
    },
    {
     "consulta": "cessao uso",
-    "total": 146,
-    "novos": 51,
-    "paginasOk": 2,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "total": 132,
+    "novos": 63,
+    "paginasOk": 3,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "arrecadacao",
     "total": 343,
-    "novos": 291,
+    "novos": 289,
     "paginasOk": 7,
     "paginasFalhas": 0,
     "parcial": false,
@@ -92,9 +92,9 @@
    },
    {
     "consulta": "tributaria",
-    "total": 353,
-    "novos": 87,
-    "paginasOk": 8,
+    "total": 346,
+    "novos": 84,
+    "paginasOk": 7,
     "paginasFalhas": 0,
     "parcial": false,
     "desistiu": false,
@@ -102,8 +102,8 @@
    },
    {
     "consulta": "folha pagamento",
-    "total": 299,
-    "novos": 216,
+    "total": 292,
+    "novos": 214,
     "paginasOk": 6,
     "paginasFalhas": 0,
     "parcial": false,
@@ -112,8 +112,8 @@
    },
    {
     "consulta": "gestao educacional",
-    "total": 64,
-    "novos": 12,
+    "total": 66,
+    "novos": 15,
     "paginasOk": 2,
     "paginasFalhas": 0,
     "parcial": false,
@@ -122,18 +122,18 @@
    },
    {
     "consulta": "gestao documentos",
-    "total": 170,
-    "novos": 40,
-    "paginasOk": 4,
-    "paginasFalhas": 0,
-    "parcial": false,
+    "total": 166,
+    "novos": 22,
+    "paginasOk": 3,
+    "paginasFalhas": 2,
+    "parcial": true,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "processo eletronico",
-    "total": 765,
-    "novos": 499,
+    "total": 727,
+    "novos": 494,
     "paginasOk": 14,
     "paginasFalhas": 0,
     "parcial": false,
@@ -142,8 +142,8 @@
    },
    {
     "consulta": "conversao dados",
-    "total": 85,
-    "novos": 9,
+    "total": 79,
+    "novos": 8,
     "paginasOk": 2,
     "paginasFalhas": 0,
     "parcial": false,
@@ -152,20 +152,20 @@
    }
   ],
   "consultasFalhas": 0,
-  "consultasParciais": 3,
-  "paginasPerdidas": 4,
+  "consultasParciais": 5,
+  "paginasPerdidas": 7,
   "consultasQueDesistiram": 0,
   "buscaInterrompidaPorTempo": false,
-  "minutosBusca": 18.5
+  "minutosBusca": 18.2
  },
  "resumo": {
-  "total": 47,
-  "prioridade": 7,
+  "total": 45,
+  "prioridade": 8,
   "avaliar": 4,
-  "triar": 36,
-  "urgentes7d": 16,
-  "valorTotal": 32477886.09,
-  "valorUrgentes": 6051789.48,
+  "triar": 33,
+  "urgentes7d": 13,
+  "valorTotal": 24501294.85,
+  "valorUrgentes": 5107428.28,
   "suspeitos": 2
  },
  "editais": [
@@ -178,7 +178,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "205",
    "fimVigencia": "2026-12-21T08:00",
-   "diasRestantes": 4,
+   "diasRestantes": 3,
    "valorEstimado": 1116550.8,
    "qtdItens": 10,
    "modulos": [
@@ -197,7 +197,7 @@
     "nuvem"
    ],
    "ader": 100,
-   "score": 93,
+   "score": 97,
    "suspeito": [],
    "pncpUrl": "https://pncp.gov.br/app/editais/82916826000160/2026/255"
   },
@@ -210,7 +210,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "000024",
    "fimVigencia": "2026-12-22T08:59",
-   "diasRestantes": 5,
+   "diasRestantes": 4,
    "valorEstimado": 47397.42,
    "qtdItens": 10,
    "modulos": [
@@ -239,7 +239,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "46",
    "fimVigencia": "2026-12-18T08:59",
-   "diasRestantes": 1,
+   "diasRestantes": 0,
    "valorEstimado": 809136.44,
    "qtdItens": 2,
    "modulos": [
@@ -252,7 +252,7 @@
     "suporte tecnico"
    ],
    "ader": 68,
-   "score": 81,
+   "score": 82,
    "suspeito": [],
    "pncpUrl": "https://pncp.gov.br/app/editais/53415717000160/2026/96"
   },
@@ -265,7 +265,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "00027",
    "fimVigencia": "2026-12-30T08:30",
-   "diasRestantes": 13,
+   "diasRestantes": 12,
    "valorEstimado": 90104.64,
    "qtdItens": 8,
    "modulos": [
@@ -277,7 +277,7 @@
     "transparencia"
    ],
    "ader": 92,
-   "score": 79,
+   "score": 80,
    "suspeito": [],
    "pncpUrl": "https://pncp.gov.br/app/editais/01612941000149/2026/47"
   },
@@ -290,7 +290,7 @@
    "modalidade": "Pregão - Presencial",
    "numero": "000001",
    "fimVigencia": "2026-12-28T09:00",
-   "diasRestantes": 11,
+   "diasRestantes": 10,
    "valorEstimado": 85747.29,
    "qtdItens": 10,
    "modulos": [
@@ -312,6 +312,33 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/31796592000123/2026/16"
   },
   {
+   "id": "50544220000154-2026-104",
+   "orgao": "CAMARA MUNICIPAL DE BAURU",
+   "municipio": "Bauru",
+   "uf": "SP",
+   "objeto": "Contratação de serviços de tecnologia da informação destinados ao Portal Institucional e ao Sistema Legislativo da Câmara Municipal de Bauru, compreendendo implantação, migração / conversão de dados, personalizações / customizações, treinamentos de usuários, hospedagem em nuvem, suporte técnico contínuo e manutenções corretiva e evolutiva. ",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "22",
+   "fimVigencia": "2026-12-21T08:30",
+   "diasRestantes": 3,
+   "valorEstimado": 1530600,
+   "qtdItens": 3,
+   "modulos": [
+    "conversao de dados",
+    "implantacao",
+    "migracao",
+    "saas",
+    "software",
+    "treinamento",
+    "suporte tecnico",
+    "nuvem"
+   ],
+   "ader": 60,
+   "score": 79,
+   "suspeito": [],
+   "pncpUrl": "https://pncp.gov.br/app/editais/50544220000154/2026/104"
+  },
+  {
    "id": "31505027000160-2026-108",
    "orgao": "MUNICIPIO DE QUISSAMA",
    "municipio": "Quissamã",
@@ -320,7 +347,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "041",
    "fimVigencia": "2027-01-06T08:59",
-   "diasRestantes": 20,
+   "diasRestantes": 19,
    "valorEstimado": 2879037.08,
    "qtdItens": 1,
    "modulos": [
@@ -348,7 +375,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": null,
    "fimVigencia": "2026-12-28T08:59",
-   "diasRestantes": 11,
+   "diasRestantes": 10,
    "valorEstimado": 117215.48,
    "qtdItens": 3,
    "modulos": [
@@ -376,7 +403,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "229",
    "fimVigencia": "2026-12-28T08:59",
-   "diasRestantes": 11,
+   "diasRestantes": 10,
    "valorEstimado": 117215.48,
    "qtdItens": 3,
    "modulos": [
@@ -396,31 +423,86 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/03111139000109/2026/263"
   },
   {
-   "id": "50544220000154-2026-104",
-   "orgao": "CAMARA MUNICIPAL DE BAURU",
-   "municipio": "Bauru",
-   "uf": "SP",
-   "objeto": "Contratação de serviços de tecnologia da informação destinados ao Portal Institucional e ao Sistema Legislativo da Câmara Municipal de Bauru, compreendendo implantação, migração / conversão de dados, personalizações / customizações, treinamentos de usuários, hospedagem em nuvem, suporte técnico contínuo e manutenções corretiva e evolutiva. ",
+   "id": "94444247000140-2026-379",
+   "orgao": "MUNICIPIO DE SAO JOAO DO POLESINE",
+   "municipio": "São João do Polêsine",
+   "uf": "RS",
+   "objeto": "Contratação de empresa especializada para o licenciamento temporário de Sistema Integrado de Gestão Pública Municipal, em nuvem, com infraestrutura de data center e hospedagem, implantação, migração de dados, parametrização, capacitação de usuários, manutenção, suporte técnico e serviços técnicos especializados extraordinários sob demanda, destinado ao Poder Executivo Municipal, incluída a Saúde Municipal, à Câmara Municipal de Vereadores e ao Regime Próprio de Previdência Social - RPPS.",
    "modalidade": "Pregão - Eletrônico",
-   "numero": "22",
-   "fimVigencia": "2026-12-21T08:30",
-   "diasRestantes": 4,
-   "valorEstimado": 1530600,
-   "qtdItens": 3,
+   "numero": null,
+   "fimVigencia": "2027-01-19T07:59:59",
+   "diasRestantes": 32,
+   "valorEstimado": 182324.04,
+   "qtdItens": 10,
    "modulos": [
-    "conversao de dados",
+    "arrecadac",
+    "tributar",
+    "sistema integrado",
+    "gestao publica",
+    "contabil",
+    "folha de pagamento",
     "implantacao",
     "migracao",
-    "saas",
-    "software",
+    "protocolo",
+    "patrimonio",
+    "almoxarifado",
+    "transparencia",
+    "suporte tecnico",
+    "nuvem"
+   ],
+   "ader": 100,
+   "score": 74,
+   "suspeito": [],
+   "pncpUrl": "https://pncp.gov.br/app/editais/94444247000140/2026/379"
+  },
+  {
+   "id": "00879976000186-2026-34",
+   "orgao": "CONSÓRCIO INTERMUNICIPAL DE SAÚDE IGUAÇU - CISI PR",
+   "municipio": "Medianeira",
+   "uf": "PR",
+   "objeto": "Fornecimento de solução tecnológica integrada para gestão pública, incluindo sistemas nativos de plataforma web, operacionalizados em ambiente de nuvem (Internet), com acesso remoto via navegador web, garantindo a centralização e eficiência das operações administrativas, contemplando no mínimo: instalação, configuração, parametrização, customização, implantação, conversão, migração de dados, treinamento, capacitação e serviços de manutenção mensal para alterações corretivas, legais e evolutivas, bem como, atendimento e suporte técnico remoto",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "7",
+   "fimVigencia": "2026-12-21T08:00",
+   "diasRestantes": 3,
+   "valorEstimado": 147699.92,
+   "qtdItens": 5,
+   "modulos": [
+    "gestao publica",
+    "implantacao",
+    "migracao",
     "treinamento",
     "suporte tecnico",
     "nuvem"
    ],
-   "ader": 60,
-   "score": 75,
+   "ader": 45,
+   "score": 68,
    "suspeito": [],
-   "pncpUrl": "https://pncp.gov.br/app/editais/50544220000154/2026/104"
+   "pncpUrl": "https://pncp.gov.br/app/editais/00879976000186/2026/34"
+  },
+  {
+   "id": "19526155000194-2026-21",
+   "orgao": "CONSORCIO PUBLICO INTERMUNICIPAL DE DESENVOLVIMENTO SUSTENTAVEL DO TRIANGULO MINEIRO E ALTO PARANAIBA",
+   "municipio": "Uberlândia",
+   "uf": "MG",
+   "objeto": "[LICITANET] - Prestação de serviços de locação de (software) de gestão pública, incluindo implantação (conversão ou migração de dados), capacitação de usuários, alterações legais, correções, atualizações e suporte técnico in loco e remoto aos sistemas informatizados e integrados entre si, para utilização e melhoria do Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Triângulo Mineiro e Alto Paranaíba - CIDES.",
+   "modalidade": "Dispensa",
+   "numero": "55",
+   "fimVigencia": "2026-12-21T08:30",
+   "diasRestantes": 3,
+   "valorEstimado": 112916.72,
+   "qtdItens": 1,
+   "modulos": [
+    "gestao publica",
+    "implantacao",
+    "migracao",
+    "software",
+    "suporte tecnico"
+   ],
+   "ader": 41,
+   "score": 66,
+   "suspeito": [],
+   "pncpUrl": "https://pncp.gov.br/app/editais/19526155000194/2026/21"
   },
   {
    "id": "16298929000189-2026-39",
@@ -431,7 +513,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "024",
    "fimVigencia": "2027-01-04T10:00",
-   "diasRestantes": 18,
+   "diasRestantes": 17,
    "valorEstimado": 162380,
    "qtdItens": 10,
    "modulos": [
@@ -458,7 +540,7 @@
    "modalidade": "Pregão - Presencial",
    "numero": null,
    "fimVigencia": "2026-12-18T08:00",
-   "diasRestantes": 1,
+   "diasRestantes": 0,
    "valorEstimado": 72000,
    "qtdItens": 1,
    "modulos": [
@@ -472,27 +554,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/00237362000109/2026/32"
   },
   {
-   "id": "01612319000130-2026-27",
-   "orgao": "MUNICIPIO DE MILAGRES DO MARANHAO",
-   "municipio": "Milagres do Maranhão",
-   "uf": "MA",
-   "objeto": "SELEÇÃO DE INSTITUIÇÃO FINANCEIRA DE CLASSIFICAÇÃO S1 E S2 PARA OCUPAR E EXPLORAR, A TÍTULO PRECÁRIO, ATRAVÉS DE CONCESSÃO ONEROSA DE USO, PELO PERÍODO DE 05 (CINCO) ANOS, A EXCLUSIVIDADE DA GESTÃO DA FOLHA DE PAGAMENTO DOS SERVIDORES, A CONCESSÃO DE EMPRÉSTIMOS CONSIGNADOS SEM EXCLUSIVIDADE POR TODO PERÍODO DO CONTRATO CONFORME INDICADO NO TERMO DE REFERÊNCIA E A CENTRALIZAÇÃO DA ARRECADAÇÃO DAS RECEITAS MUNICIPAIS",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "021",
-   "fimVigencia": "2026-12-17T08:00",
-   "diasRestantes": 0,
-   "valorEstimado": 90000,
-   "qtdItens": 1,
-   "modulos": [
-    "arrecadac",
-    "folha de pagamento"
-   ],
-   "ader": 40,
-   "score": 65,
-   "suspeito": [],
-   "pncpUrl": "https://pncp.gov.br/app/editais/01612319000130/2026/27"
-  },
-  {
    "id": "18468033000126-2026-343",
    "orgao": "MUNICIPIO DE PATROCINIO",
    "municipio": "Patrocínio",
@@ -501,7 +562,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "165",
    "fimVigencia": "2027-01-18T09:00",
-   "diasRestantes": 32,
+   "diasRestantes": 31,
    "valorEstimado": 4565398.12,
    "qtdItens": 10,
    "modulos": [
@@ -520,31 +581,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/18468033000126/2026/343"
   },
   {
-   "id": "00879976000186-2026-34",
-   "orgao": "CONSÓRCIO INTERMUNICIPAL DE SAÚDE IGUAÇU - CISI PR",
-   "municipio": "Medianeira",
-   "uf": "PR",
-   "objeto": "Fornecimento de solução tecnológica integrada para gestão pública, incluindo sistemas nativos de plataforma web, operacionalizados em ambiente de nuvem (Internet), com acesso remoto via navegador web, garantindo a centralização e eficiência das operações administrativas, contemplando no mínimo: instalação, configuração, parametrização, customização, implantação, conversão, migração de dados, treinamento, capacitação e serviços de manutenção mensal para alterações corretivas, legais e evolutivas, bem como, atendimento e suporte técnico remoto",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "7",
-   "fimVigencia": "2026-12-21T08:00",
-   "diasRestantes": 4,
-   "valorEstimado": 147699.92,
-   "qtdItens": 5,
-   "modulos": [
-    "gestao publica",
-    "implantacao",
-    "migracao",
-    "treinamento",
-    "suporte tecnico",
-    "nuvem"
-   ],
-   "ader": 45,
-   "score": 64,
-   "suspeito": [],
-   "pncpUrl": "https://pncp.gov.br/app/editais/00879976000186/2026/34"
-  },
-  {
    "id": "46523031000128-2026-208",
    "orgao": "MUNICIPIO DE ITAPEVI",
    "municipio": "Itapevi",
@@ -553,7 +589,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "80",
    "fimVigencia": "2027-01-06T09:00",
-   "diasRestantes": 20,
+   "diasRestantes": 19,
    "valorEstimado": 6688633.3,
    "qtdItens": 1,
    "modulos": [
@@ -565,7 +601,7 @@
     "suporte tecnico"
    ],
    "ader": 50,
-   "score": 63,
+   "score": 64,
    "suspeito": [],
    "pncpUrl": "https://pncp.gov.br/app/editais/46523031000128/2026/208"
   },
@@ -578,7 +614,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "0036",
    "fimVigencia": "2026-12-22T09:59",
-   "diasRestantes": 5,
+   "diasRestantes": 4,
    "valorEstimado": 122577.47,
    "qtdItens": 1,
    "modulos": [
@@ -589,84 +625,35 @@
     "suporte tecnico"
    ],
    "ader": 44,
-   "score": 63,
+   "score": 64,
    "suspeito": [],
    "pncpUrl": "https://pncp.gov.br/app/editais/13927827000197/2026/149"
   },
   {
-   "id": "19526155000194-2026-21",
-   "orgao": "CONSORCIO PUBLICO INTERMUNICIPAL DE DESENVOLVIMENTO SUSTENTAVEL DO TRIANGULO MINEIRO E ALTO PARANAIBA",
-   "municipio": "Uberlândia",
-   "uf": "MG",
-   "objeto": "[LICITANET] - Prestação de serviços de locação de (software) de gestão pública, incluindo implantação (conversão ou migração de dados), capacitação de usuários, alterações legais, correções, atualizações e suporte técnico in loco e remoto aos sistemas informatizados e integrados entre si, para utilização e melhoria do Consórcio Público Intermunicipal de Desenvolvimento Sustentável do Triângulo Mineiro e Alto Paranaíba - CIDES.",
-   "modalidade": "Dispensa",
-   "numero": "55",
-   "fimVigencia": "2026-12-21T08:30",
-   "diasRestantes": 4,
-   "valorEstimado": 112916.72,
+   "id": "89814693000160-2026-336",
+   "orgao": "MUNICIPIO DE SAO LEOPOLDO",
+   "municipio": "São Leopoldo",
+   "uf": "RS",
+   "objeto": "[Portal de Compras Públicas] - Contratação de solução de Cloud PBX (PABX em Nuvem), disponibilizada na modalidade Software como Serviço (SaaS), compreendendo o fornecimento da plataforma de comunicações, do Serviço Telefônico Fixo Comutado (STFC) nas modalidades Local, Longa Distância Nacional (LDN) e Longa Distância Internacional (LDI/DDI), da numeração telefônica, da portabilidade, das assinaturas de números tridígitos, do serviço de Origem Verificada (STIR/SHAKEN), da locação de telefones IP corporativos e adaptadores telefônicos analógicos (ATA), da aquisição de headsets USB corporativos, bem como dos serviços de implantação, migração da solução existente, treinamento, suporte técnico, manutenção, banco de horas para serviços técnicos especializados e demais serviços necessários à plena operação da solução, conforme condições, quantidades e exigências estabelecidas no Termo de Referência.",
+   "modalidade": "Pregão - Eletrônico",
+   "numero": "41",
+   "fimVigencia": "2027-01-04T09:00",
+   "diasRestantes": 17,
+   "valorEstimado": 2527784,
    "qtdItens": 1,
    "modulos": [
-    "gestao publica",
     "implantacao",
     "migracao",
-    "software",
-    "suporte tecnico"
-   ],
-   "ader": 41,
-   "score": 62,
-   "suspeito": [],
-   "pncpUrl": "https://pncp.gov.br/app/editais/19526155000194/2026/21"
-  },
-  {
-   "id": "45189305000121-2026-196",
-   "orgao": "MUNICIPIO DE CACAPAVA",
-   "municipio": "Caçapava",
-   "uf": "SP",
-   "objeto": "Contratação de Empresa Especializada no Serviço de Provimento de Solução Integrada de Tecnologia em Saúde Pública, por meio de Prestação de Serviço (SAAS – Software AS A Service), incluindo Licenciamento de Direito de Uso de Software de Prontuário Médico e Módulos Complementares, Implantação, Suporte Técnico, Treinamentos e Fornecimento de Infraestrutura de TI e Equipamentos para a Secretaria Municipal de Saúde.",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "060",
-   "fimVigencia": "2027-01-14T09:29",
-   "diasRestantes": 28,
-   "valorEstimado": 7617754.08,
-   "qtdItens": 1,
-   "modulos": [
-    "prontuario",
-    "implantacao",
     "saas",
     "software",
-    "treinamento",
-    "suporte tecnico"
-   ],
-   "ader": 44,
-   "score": 61,
-   "suspeito": [],
-   "pncpUrl": "https://pncp.gov.br/app/editais/45189305000121/2026/196"
-  },
-  {
-   "id": "75772400000114-2026-116",
-   "orgao": "MUNICIPIO DE FLORIDA",
-   "municipio": "Flórida",
-   "uf": "PR",
-   "objeto": "Contratação de empresa especializada para fornecimento, implantação, migração de dados, treinamento, suporte técnico, manutenção e atualização de solução tecnológica integrada de gestão pública municipal (ERP), em ambiente web e/ou nuvem, destinada ao atendimento das necessidades da Administração Pública do Município de Flórida-PR, de acordo com o Termo de Referência (ANEXO I).",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": "43",
-   "fimVigencia": "2026-12-17T13:45",
-   "diasRestantes": 1,
-   "valorEstimado": 314522.7,
-   "qtdItens": 10,
-   "modulos": [
-    "gestao publica",
-    "erp",
-    "implantacao",
-    "migracao",
     "treinamento",
     "suporte tecnico",
     "nuvem"
    ],
-   "ader": 25,
+   "ader": 45,
    "score": 60,
    "suspeito": [],
-   "pncpUrl": "https://pncp.gov.br/app/editais/75772400000114/2026/116"
+   "pncpUrl": "https://pncp.gov.br/app/editais/89814693000160/2026/336"
   },
   {
    "id": "23767031000178-2026-43",
@@ -677,7 +664,7 @@
    "modalidade": "Pregão - Presencial",
    "numero": "18",
    "fimVigencia": "2027-01-05T09:10",
-   "diasRestantes": 19,
+   "diasRestantes": 18,
    "valorEstimado": 621088.28,
    "qtdItens": 1,
    "modulos": [
@@ -694,16 +681,16 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/23767031000178/2026/43"
   },
   {
-   "id": "89814693000160-2026-336",
-   "orgao": "MUNICIPIO DE SAO LEOPOLDO",
-   "municipio": "São Leopoldo",
-   "uf": "RS",
-   "objeto": "[Portal de Compras Públicas] - Contratação de solução de Cloud PBX (PABX em Nuvem), disponibilizada na modalidade Software como Serviço (SaaS), compreendendo o fornecimento da plataforma de comunicações, do Serviço Telefônico Fixo Comutado (STFC) nas modalidades Local, Longa Distância Nacional (LDN) e Longa Distância Internacional (LDI/DDI), da numeração telefônica, da portabilidade, das assinaturas de números tridígitos, do serviço de Origem Verificada (STIR/SHAKEN), da locação de telefones IP corporativos e adaptadores telefônicos analógicos (ATA), da aquisição de headsets USB corporativos, bem como dos serviços de implantação, migração da solução existente, treinamento, suporte técnico, manutenção, banco de horas para serviços técnicos especializados e demais serviços necessários à plena operação da solução, conforme condições, quantidades e exigências estabelecidas no Termo de Referência.",
+   "id": "46362661000168-2026-2772",
+   "orgao": "MUNICIPIO DE LEME",
+   "municipio": "Leme",
+   "uf": "SP",
+   "objeto": "CONTRATAÇÃO INTEGRADA DE SOLUÇÃO CORPORATIVA DE CONTROLE DE FREQUÊNCIA E GESTÃO DE JORNADA EM NUVEM (SAAS – SOFTWARE AS A SERVICE), COMPOSTA PELO FORNECIMENTO DE COLETORES BIOMÉTRICOS DE RECONHECIMENTO FACIAL E LICENCIAMENTO DE SOFTWARE DE TRATAMENTO DE PONTO COM REGISTRADOR ELETRÔNICO DE PONTO VIA PROGRAMA– REP-P INTEGRADO, INCLUINDO IMPLANTAÇÃO, MIGRAÇÃO INTEGRAL DE DADOS LEGADOS, TREINAMENTO, SUPORTE TÉCNICO, GARANTIA ON-SITE E MANUTENÇÃO PREVENTIVA E CORRETIVA DOS EQUIPAMENTOS.",
    "modalidade": "Pregão - Eletrônico",
-   "numero": "41",
-   "fimVigencia": "2027-01-04T09:00",
-   "diasRestantes": 18,
-   "valorEstimado": 2527784,
+   "numero": "087",
+   "fimVigencia": "2027-01-15T08:00",
+   "diasRestantes": 28,
+   "valorEstimado": 403200,
    "qtdItens": 1,
    "modulos": [
     "implantacao",
@@ -715,9 +702,9 @@
     "nuvem"
    ],
    "ader": 45,
-   "score": 59,
+   "score": 56,
    "suspeito": [],
-   "pncpUrl": "https://pncp.gov.br/app/editais/89814693000160/2026/336"
+   "pncpUrl": "https://pncp.gov.br/app/editais/46362661000168/2026/2772"
   },
   {
    "id": "46482832000192-2026-771",
@@ -728,7 +715,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": null,
    "fimVigencia": "2027-01-07T08:00",
-   "diasRestantes": 21,
+   "diasRestantes": 20,
    "valorEstimado": 185403.24,
    "qtdItens": 1,
    "modulos": [
@@ -752,7 +739,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "2",
    "fimVigencia": "2026-12-18T10:00",
-   "diasRestantes": 1,
+   "diasRestantes": 0,
    "valorEstimado": 501587.98,
    "qtdItens": 1,
    "modulos": [
@@ -769,31 +756,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/51324705000103/2026/114"
   },
   {
-   "id": "89201180000183-2026-93",
-   "orgao": "CACHOEIRA DO SUL CAMARA DE VEREADORES",
-   "municipio": "Cachoeira do Sul",
-   "uf": "RS",
-   "objeto": "Contratacao de empresa especializada para fornecimento  implantacao  manutencao e suporte tecnico de sistema integrado de gestao legislativa em plataforma WEB  SaaS   incluindo migracao de dados  atualizacoes  adequacoes legais e treinamento de usuarios.",
-   "modalidade": "Pregão - Eletrônico",
-   "numero": null,
-   "fimVigencia": "2026-12-17T08:30",
-   "diasRestantes": 0,
-   "valorEstimado": 539838.5,
-   "qtdItens": 2,
-   "modulos": [
-    "sistema integrado",
-    "implantacao",
-    "migracao",
-    "saas",
-    "treinamento",
-    "suporte tecnico"
-   ],
-   "ader": 0,
-   "score": 50,
-   "suspeito": [],
-   "pncpUrl": "https://pncp.gov.br/app/editais/89201180000183/2026/93"
-  },
-  {
    "id": "13866843000117-2026-13",
    "orgao": "MUNICIPIO DE ITATIM",
    "municipio": "Itatim",
@@ -802,7 +764,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "024-2026PE",
    "fimVigencia": "2026-12-21T23:59",
-   "diasRestantes": 5,
+   "diasRestantes": 4,
    "valorEstimado": 0,
    "qtdItens": 2,
    "modulos": [
@@ -827,7 +789,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "4",
    "fimVigencia": "2026-12-22T09:00",
-   "diasRestantes": 5,
+   "diasRestantes": 4,
    "valorEstimado": 524384.06,
    "qtdItens": 2,
    "modulos": [
@@ -853,7 +815,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "036",
    "fimVigencia": "2026-12-22T10:00",
-   "diasRestantes": 5,
+   "diasRestantes": 4,
    "valorEstimado": 122577.47,
    "qtdItens": 3,
    "modulos": [
@@ -864,7 +826,7 @@
     "suporte tecnico"
    ],
    "ader": 0,
-   "score": 43,
+   "score": 44,
    "suspeito": [],
    "pncpUrl": "https://pncp.gov.br/app/editais/13927827000197/2026/152"
   },
@@ -877,7 +839,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": null,
    "fimVigencia": "2026-12-29T08:00",
-   "diasRestantes": 12,
+   "diasRestantes": 11,
    "valorEstimado": 32820.27,
    "qtdItens": 2,
    "modulos": [
@@ -903,7 +865,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "059",
    "fimVigencia": "2027-01-07T08:00:01",
-   "diasRestantes": 21,
+   "diasRestantes": 20,
    "valorEstimado": 311563,
    "qtdItens": 4,
    "modulos": [
@@ -927,7 +889,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "34",
    "fimVigencia": "2027-01-08T08:00",
-   "diasRestantes": 22,
+   "diasRestantes": 21,
    "valorEstimado": 247764.82,
    "qtdItens": 2,
    "modulos": [
@@ -952,7 +914,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "2",
    "fimVigencia": "2027-01-07T09:00",
-   "diasRestantes": 21,
+   "diasRestantes": 20,
    "valorEstimado": 176186.29,
    "qtdItens": 2,
    "modulos": [
@@ -972,28 +934,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/13825492000104/2027/1"
   },
   {
-   "id": "83102657000197-2024-115",
-   "orgao": "MUNICIPIO DE LAURENTINO",
-   "municipio": "Laurentino",
-   "uf": "SC",
-   "objeto": "Credenciamento de empresa(s) ou instituições financeiras para implantação e gestão de solução(ões) tecnológica(s) de integração de sistemas tributários/arrecadação do município, possibilitando o pagamento de guias de arrecadação municipal por meio do uso de cartões de crédito, de forma à vista ou parcelada, visando oferecer aos contribuintes mais uma alternativa de pagamento.",
-   "modalidade": "Credenciamento",
-   "numero": null,
-   "fimVigencia": "2030-12-30T00:00",
-   "diasRestantes": 1474,
-   "valorEstimado": null,
-   "qtdItens": 1,
-   "modulos": [
-    "arrecadac",
-    "tributar",
-    "implantacao"
-   ],
-   "ader": 58,
-   "score": 34,
-   "suspeito": [],
-   "pncpUrl": "https://pncp.gov.br/app/editais/83102657000197/2024/115"
-  },
-  {
    "id": "83074294000123-2026-126",
    "orgao": "MUNICIPIO DE RIO DAS ANTAS",
    "municipio": "Rio das Antas",
@@ -1002,7 +942,7 @@
    "modalidade": "Credenciamento",
    "numero": null,
    "fimVigencia": "2027-05-18T17:00",
-   "diasRestantes": 153,
+   "diasRestantes": 152,
    "valorEstimado": null,
    "qtdItens": 1,
    "modulos": [
@@ -1016,6 +956,28 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/83074294000123/2026/126"
   },
   {
+   "id": "83102657000197-2024-115",
+   "orgao": "MUNICIPIO DE LAURENTINO",
+   "municipio": "Laurentino",
+   "uf": "SC",
+   "objeto": "Credenciamento de empresa(s) ou instituições financeiras para implantação e gestão de solução(ões) tecnológica(s) de integração de sistemas tributários/arrecadação do município, possibilitando o pagamento de guias de arrecadação municipal por meio do uso de cartões de crédito, de forma à vista ou parcelada, visando oferecer aos contribuintes mais uma alternativa de pagamento.",
+   "modalidade": "Credenciamento",
+   "numero": null,
+   "fimVigencia": "2030-12-30T00:00",
+   "diasRestantes": 1473,
+   "valorEstimado": null,
+   "qtdItens": 1,
+   "modulos": [
+    "arrecadac",
+    "tributar",
+    "implantacao"
+   ],
+   "ader": 58,
+   "score": 34,
+   "suspeito": [],
+   "pncpUrl": "https://pncp.gov.br/app/editais/83102657000197/2024/115"
+  },
+  {
    "id": "48664296000171-2026-60",
    "orgao": "MUNICIPIO DE PRADOPOLIS",
    "municipio": "Pradópolis",
@@ -1024,7 +986,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "22",
    "fimVigencia": "2027-01-07T10:29",
-   "diasRestantes": 21,
+   "diasRestantes": 20,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -1046,7 +1008,7 @@
    "modalidade": "Credenciamento",
    "numero": null,
    "fimVigencia": "2027-12-07T08:00",
-   "diasRestantes": 355,
+   "diasRestantes": 354,
    "valorEstimado": null,
    "qtdItens": 1,
    "modulos": [
@@ -1068,7 +1030,7 @@
    "modalidade": "Credenciamento",
    "numero": "34",
    "fimVigencia": "2027-12-07T08:00",
-   "diasRestantes": 355,
+   "diasRestantes": 354,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -1090,7 +1052,7 @@
    "modalidade": "Credenciamento",
    "numero": null,
    "fimVigencia": "2050-12-30T23:59",
-   "diasRestantes": 8780,
+   "diasRestantes": 8779,
    "valorEstimado": null,
    "qtdItens": 1,
    "modulos": [
@@ -1114,7 +1076,7 @@
    "modalidade": "Credenciamento",
    "numero": null,
    "fimVigencia": "2027-05-03T17:00",
-   "diasRestantes": 138,
+   "diasRestantes": 137,
    "valorEstimado": null,
    "qtdItens": 1,
    "modulos": [
@@ -1136,7 +1098,7 @@
    "modalidade": "Credenciamento",
    "numero": null,
    "fimVigencia": "2030-04-01T11:20",
-   "diasRestantes": 1201,
+   "diasRestantes": 1200,
    "valorEstimado": null,
    "qtdItens": 1,
    "modulos": [
@@ -1158,7 +1120,7 @@
    "modalidade": "Credenciamento",
    "numero": null,
    "fimVigencia": "2030-12-18T00:00",
-   "diasRestantes": 1462,
+   "diasRestantes": 1461,
    "valorEstimado": null,
    "qtdItens": 1,
    "modulos": [
@@ -1179,7 +1141,7 @@
    "modalidade": "Credenciamento",
    "numero": "11",
    "fimVigencia": "2027-06-16T09:00",
-   "diasRestantes": 181,
+   "diasRestantes": 180,
    "valorEstimado": 1.24,
    "qtdItens": 1,
    "modulos": [
@@ -1200,7 +1162,7 @@
    "modalidade": "Concorrência - Eletrônica",
    "numero": "018",
    "fimVigencia": "2027-01-20T13:45",
-   "diasRestantes": 35,
+   "diasRestantes": 34,
    "valorEstimado": 0.39,
    "qtdItens": 1,
    "modulos": [
@@ -1224,7 +1186,7 @@
    "modalidade": "Credenciamento",
    "numero": "008",
    "fimVigencia": "2027-09-08T23:59",
-   "diasRestantes": 266,
+   "diasRestantes": 265,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -1245,7 +1207,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "45",
    "fimVigencia": "2026-12-22T10:30",
-   "diasRestantes": 5,
+   "diasRestantes": 4,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1271,7 +1233,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "14",
    "fimVigencia": "2026-12-28T09:00",
-   "diasRestantes": 11,
+   "diasRestantes": 10,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1301,7 +1263,7 @@
    "modalidade": "Pregão - Eletrônico",
    "numero": "JDPE028",
    "fimVigencia": "2027-01-14T09:00",
-   "diasRestantes": 28,
+   "diasRestantes": 27,
    "valorEstimado": 0,
    "qtdItens": 2,
    "modulos": [
@@ -1326,7 +1288,7 @@
    "modalidade": "Credenciamento",
    "numero": "1",
    "fimVigencia": "2027-02-04T15:55",
-   "diasRestantes": 50,
+   "diasRestantes": 49,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
