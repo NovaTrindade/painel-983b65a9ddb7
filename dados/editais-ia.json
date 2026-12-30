@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-29T06:12:26.301Z",
- "referencia": "2026-12-29",
+ "gerado": "2026-12-30T05:44:06.975Z",
+ "referencia": "2026-12-30",
  "empresa": "IA Tecnologia",
  "criterioVersao": 1,
  "regraValor": {
@@ -10,33 +10,33 @@
   "pisoDemaisUFs": 2000000
  },
  "execucao": {
-  "universoAberto": 1606,
+  "universoAberto": 1660,
   "excluidosPorPalavraChave": 755,
-  "excluidosQueSeriamCandidatos": 46,
+  "excluidosQueSeriamCandidatos": 38,
   "custoPorTermo": {
-   "aquisicao": 44,
-   "fornecimento": 2
+   "aquisicao": 35,
+   "fornecimento": 3
   },
   "termosExcluidos": [
    "aquisicao",
    "fornecimento"
   ],
-  "descartadosPorAderencia": 776,
-  "candidatos": 75,
-  "itensObtidos": 75,
+  "descartadosPorAderencia": 826,
+  "candidatos": 79,
+  "itensObtidos": 79,
   "itensFalhou": 0,
   "itensNaoTentados": 0,
-  "foraPorValor": 49,
-  "semValorPublicado": 10,
+  "foraPorValor": 52,
+  "semValorPublicado": 11,
   "consultas": [
    {
     "consulta": "notebook",
     "linha": "hardware",
-    "total": 262,
-    "novos": 262,
-    "paginasOk": 6,
-    "paginasFalhas": 0,
-    "parcial": false,
+    "total": 245,
+    "novos": 200,
+    "paginasOk": 5,
+    "paginasFalhas": 2,
+    "parcial": true,
     "desistiu": false,
     "erro": null
    },
@@ -44,7 +44,7 @@
     "consulta": "laptop",
     "linha": "hardware",
     "total": 5,
-    "novos": 1,
+    "novos": 2,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -55,7 +55,7 @@
     "consulta": "chromebook",
     "linha": "hardware",
     "total": 7,
-    "novos": 3,
+    "novos": 4,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -65,8 +65,8 @@
    {
     "consulta": "desktop",
     "linha": "hardware",
-    "total": 111,
-    "novos": 43,
+    "total": 106,
+    "novos": 51,
     "paginasOk": 3,
     "paginasFalhas": 0,
     "parcial": false,
@@ -76,19 +76,19 @@
    {
     "consulta": "computador",
     "linha": "hardware",
-    "total": 522,
-    "novos": 320,
+    "total": 491,
+    "novos": 341,
     "paginasOk": 10,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "microcomputador",
     "linha": "hardware",
-    "total": 114,
-    "novos": 40,
+    "total": 111,
+    "novos": 37,
     "paginasOk": 3,
     "paginasFalhas": 0,
     "parcial": false,
@@ -98,8 +98,8 @@
    {
     "consulta": "estacao trabalho",
     "linha": "hardware",
-    "total": 85,
-    "novos": 51,
+    "total": 94,
+    "novos": 55,
     "paginasOk": 2,
     "paginasFalhas": 0,
     "parcial": false,
@@ -109,7 +109,7 @@
    {
     "consulta": "estacoes trabalho",
     "linha": "hardware",
-    "total": 28,
+    "total": 26,
     "novos": 6,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -120,19 +120,19 @@
    {
     "consulta": "tablet",
     "linha": "hardware",
-    "total": 213,
-    "novos": 102,
-    "paginasOk": 4,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "total": 205,
+    "novos": 127,
+    "paginasOk": 5,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "tablets",
     "linha": "hardware",
-    "total": 51,
-    "novos": 11,
+    "total": 50,
+    "novos": 13,
     "paginasOk": 2,
     "paginasFalhas": 0,
     "parcial": false,
@@ -142,29 +142,30 @@
    {
     "consulta": "pcaas",
     "linha": "hardware",
-    "total": 33,
-    "novos": 0,
+    "total": 30,
+    "novos": 28,
     "paginasOk": 1,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "locacao computador",
     "linha": "hardware",
-    "total": null,
+    "total": 83,
     "novos": 0,
-    "paginasOk": 0,
+    "paginasOk": 2,
     "paginasFalhas": 0,
-    "parcial": true,
-    "erro": "consulta falhou apos 3 tentativas"
+    "parcial": false,
+    "desistiu": false,
+    "erro": null
    },
    {
     "consulta": "locacao notebook",
     "linha": "hardware",
-    "total": 35,
-    "novos": 0,
+    "total": 34,
+    "novos": 5,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -174,10 +175,10 @@
    {
     "consulta": "locacao equipamentos",
     "linha": "hardware",
-    "total": 664,
-    "novos": 498,
-    "paginasOk": 12,
-    "paginasFalhas": 2,
+    "total": 658,
+    "novos": 520,
+    "paginasOk": 13,
+    "paginasFalhas": 1,
     "parcial": true,
     "desistiu": false,
     "erro": null
@@ -185,8 +186,8 @@
    {
     "consulta": "ged",
     "linha": "ged",
-    "total": 21,
-    "novos": 15,
+    "total": 20,
+    "novos": 13,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -196,8 +197,8 @@
    {
     "consulta": "digitalizacao",
     "linha": "ged",
-    "total": 178,
-    "novos": 71,
+    "total": 173,
+    "novos": 66,
     "paginasOk": 4,
     "paginasFalhas": 0,
     "parcial": false,
@@ -218,19 +219,19 @@
    {
     "consulta": "gestao documental",
     "linha": "ged",
-    "total": 31,
-    "novos": 0,
+    "total": 28,
+    "novos": 14,
     "paginasOk": 1,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "gestao documentos",
     "linha": "ged",
-    "total": 152,
-    "novos": 102,
+    "total": 154,
+    "novos": 93,
     "paginasOk": 4,
     "paginasFalhas": 0,
     "parcial": false,
@@ -240,7 +241,7 @@
    {
     "consulta": "indexacao documentos",
     "linha": "ged",
-    "total": 18,
+    "total": 17,
     "novos": 4,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -251,18 +252,19 @@
    {
     "consulta": "microfilmagem",
     "linha": "ged",
-    "total": null,
+    "total": 2,
     "novos": 0,
-    "paginasOk": 0,
+    "paginasOk": 1,
     "paginasFalhas": 0,
-    "parcial": true,
-    "erro": "consulta falhou apos 3 tentativas"
+    "parcial": false,
+    "desistiu": false,
+    "erro": null
    },
    {
     "consulta": "microfilme",
     "linha": "ged",
-    "total": 2,
-    "novos": 1,
+    "total": 1,
+    "novos": 0,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -273,7 +275,7 @@
     "consulta": "tratamento arquivistico",
     "linha": "ged",
     "total": 5,
-    "novos": 1,
+    "novos": 0,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -283,8 +285,8 @@
    {
     "consulta": "guarda documentos",
     "linha": "ged",
-    "total": 76,
-    "novos": 29,
+    "total": 79,
+    "novos": 34,
     "paginasOk": 2,
     "paginasFalhas": 0,
     "parcial": false,
@@ -294,7 +296,7 @@
    {
     "consulta": "ar condicionado [RJ]",
     "linha": "climatizacao",
-    "total": 37,
+    "total": 38,
     "novos": 27,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -305,7 +307,7 @@
    {
     "consulta": "climatizacao [RJ]",
     "linha": "climatizacao",
-    "total": 10,
+    "total": 9,
     "novos": 1,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -316,8 +318,8 @@
    {
     "consulta": "refrigeracao [RJ]",
     "linha": "climatizacao",
-    "total": 31,
-    "novos": 18,
+    "total": 33,
+    "novos": 19,
     "paginasOk": 1,
     "paginasFalhas": 0,
     "parcial": false,
@@ -327,7 +329,7 @@
    {
     "consulta": "locacao ar [RJ]",
     "linha": "climatizacao",
-    "total": 10,
+    "total": 11,
     "novos": 0,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -338,7 +340,7 @@
    {
     "consulta": "btus [RJ]",
     "linha": "climatizacao",
-    "total": 4,
+    "total": 5,
     "novos": 0,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -347,32 +349,63 @@
     "erro": null
    }
   ],
-  "consultasFalhas": 2,
-  "consultasParciais": 5,
-  "paginasPerdidas": 6,
+  "consultasFalhas": 0,
+  "consultasParciais": 2,
+  "paginasPerdidas": 3,
   "consultasQueDesistiram": 0,
   "buscaInterrompidaPorTempo": false,
-  "minutosBusca": 19.5
+  "minutosBusca": 14.4
  },
  "resumo": {
-  "total": 26,
+  "total": 27,
   "prioridade": 5,
   "avaliar": 8,
   "triar": 3,
-  "semValor": 10,
-  "rj": 6,
-  "urgentes7d": 8,
-  "valorTotal": 83363770.71,
-  "valorRJ": 9650808.15,
-  "valorUrgentes": 9224033.35,
+  "semValor": 11,
+  "rj": 5,
+  "urgentes7d": 12,
+  "valorTotal": 81049188.8,
+  "valorRJ": 473797.76,
+  "valorUrgentes": 39816092.64,
   "suspeitos": 0,
   "porLinha": {
-   "hardware": 17,
-   "ged": 12,
-   "climatizacao": 3
+   "hardware": 18,
+   "ged": 14,
+   "climatizacao": 2
   }
  },
  "editais": [
+  {
+   "id": "76105535000199-2026-391",
+   "orgao": "MUNICIPIO DE ARAUCARIA",
+   "municipio": "Araucária",
+   "uf": "PR",
+   "objeto": "Contratação de empresa especializada na prestação de locação de equipamentos de tecnologia da informação, com fornecimento de desktops, notebooks, monitores, smartphones e tablets, com fornecimento de equipamentos novos, compatíveis com as demandas destinados a atender às necessidades administrativas e operacionais da Prefeitura Municipal de Araucária, com entrega dos equipamentos em perfeitas condições de uso, devidamente configurados e aptos ao funcionamento imediato, observados os padrões do ambiente tecnológico da Prefeitura, inclusive integração de desktops e notebooks ao ambiente corporativo baseado em Active Directory, bem como a inclusão e gestão de smartphones e tablets sob uma solução de Gerenciamento de Dispositivos Móveis (MDM)",
+   "modalidade": "Pregão - Eletrônico",
+   "linhas": [
+    "hardware"
+   ],
+   "numero": null,
+   "fimVigencia": "2027-01-06T09:00",
+   "diasRestantes": 7,
+   "valorEstimado": 16453320.6,
+   "qtdItens": 8,
+   "modulos": [
+    "estacao de trabalho",
+    "notebook",
+    "desktop",
+    "tablet",
+    "locacao"
+   ],
+   "ader": 84,
+   "score": 88,
+   "suspeito": [],
+   "semPiso": false,
+   "valorConhecido": true,
+   "passaPiso": true,
+   "semValor": false,
+   "pncpUrl": "https://pncp.gov.br/app/editais/76105535000199/2026/391"
+  },
   {
    "id": "95422986000102-2026-339",
    "orgao": "MUNICIPIO DE FAZENDA RIO GRANDE",
@@ -386,7 +419,7 @@
    ],
    "numero": "119",
    "fimVigencia": "2027-01-11T09:00",
-   "diasRestantes": 13,
+   "diasRestantes": 12,
    "valorEstimado": 3472285.6,
    "qtdItens": 10,
    "modulos": [
@@ -422,7 +455,7 @@
    ],
    "numero": "120",
    "fimVigencia": "2027-01-11T09:00",
-   "diasRestantes": 13,
+   "diasRestantes": 12,
    "valorEstimado": 3472285.6,
    "qtdItens": 10,
    "modulos": [
@@ -446,68 +479,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/95422986000102/2026/340"
   },
   {
-   "id": "00394452000103-2026-25833",
-   "orgao": "COMANDO DO EXERCITO",
-   "municipio": "Rio de Janeiro",
-   "uf": "RJ",
-   "objeto": "Contratação de serviços contínuos de Solução Integrada de Diagnóstico por Imagem, para implantação e operação de Centro de Imagem na Policlínica Militar do Rio de Janeiro (PMRJ), abrangendo locação e instalação de equipamentos de Ressonância Magnética (RM) e Tomografia Computadorizada (TC), manutenção integral, equipe técnica para operação dos equipamentos, emissão de laudos por telerradiologia, adequações civis e elétricas, climatização de precisão e sistema de gerenciamento/arquivamento de IMG",
-   "modalidade": "Pregão - Eletrônico",
-   "linhas": [
-    "hardware",
-    "climatizacao"
-   ],
-   "numero": "109",
-   "fimVigencia": "2026-12-29T10:00",
-   "diasRestantes": 0,
-   "valorEstimado": 7785892.15,
-   "qtdItens": 3,
-   "modulos": [
-    "climatizacao",
-    "locacao",
-    "computador",
-    "instalacao"
-   ],
-   "ader": 55,
-   "score": 85,
-   "suspeito": [],
-   "semPiso": true,
-   "valorConhecido": true,
-   "passaPiso": true,
-   "semValor": false,
-   "pncpUrl": "https://pncp.gov.br/app/editais/00394452000103/2026/25833"
-  },
-  {
-   "id": "76105535000199-2026-391",
-   "orgao": "MUNICIPIO DE ARAUCARIA",
-   "municipio": "Araucária",
-   "uf": "PR",
-   "objeto": "Contratação de empresa especializada na prestação de locação de equipamentos de tecnologia da informação, com fornecimento de desktops, notebooks, monitores, smartphones e tablets, com fornecimento de equipamentos novos, compatíveis com as demandas destinados a atender às necessidades administrativas e operacionais da Prefeitura Municipal de Araucária, com entrega dos equipamentos em perfeitas condições de uso, devidamente configurados e aptos ao funcionamento imediato, observados os padrões do ambiente tecnológico da Prefeitura, inclusive integração de desktops e notebooks ao ambiente corporativo baseado em Active Directory, bem como a inclusão e gestão de smartphones e tablets sob uma solução de Gerenciamento de Dispositivos Móveis (MDM)",
-   "modalidade": "Pregão - Eletrônico",
-   "linhas": [
-    "hardware"
-   ],
-   "numero": null,
-   "fimVigencia": "2027-01-06T09:00",
-   "diasRestantes": 8,
-   "valorEstimado": 16453320.6,
-   "qtdItens": 8,
-   "modulos": [
-    "estacao de trabalho",
-    "notebook",
-    "desktop",
-    "tablet",
-    "locacao"
-   ],
-   "ader": 84,
-   "score": 82,
-   "suspeito": [],
-   "semPiso": false,
-   "valorConhecido": true,
-   "passaPiso": true,
-   "semValor": false,
-   "pncpUrl": "https://pncp.gov.br/app/editais/76105535000199/2026/391"
-  },
-  {
    "id": "76105535000199-2027-1",
    "orgao": "MUNICIPIO DE ARAUCARIA",
    "municipio": "Araucária",
@@ -519,7 +490,7 @@
    ],
    "numero": "2",
    "fimVigencia": "2027-01-06T09:00",
-   "diasRestantes": 8,
+   "diasRestantes": 7,
    "valorEstimado": 16453320.6,
    "qtdItens": 8,
    "modulos": [
@@ -530,13 +501,43 @@
     "locacao"
    ],
    "ader": 84,
-   "score": 82,
+   "score": 88,
    "suspeito": [],
    "semPiso": false,
    "valorConhecido": true,
    "passaPiso": true,
    "semValor": false,
    "pncpUrl": "https://pncp.gov.br/app/editais/76105535000199/2027/1"
+  },
+  {
+   "id": "29979036000140-2026-198",
+   "orgao": "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+   "municipio": "Brasília",
+   "uf": "DF",
+   "objeto": "Contratação de Serviço de Impressão Corporativa Gerenciada (Outsourcing de Impressão ou Managed Printing Services - MPS), cujo escopo abrange a disponibilização de impressoras de mesa monocromáticas e multifuncionais monocromáticas novas e de primeiro uso para impressão de documentos sob demanda, bem como o fornecimento contínuo de suprimentos, insumos e consumíveis, com exceção de papel, incluindo a manutenção preventiva e corretiva com reposição de peças e componentes, além de solução de gerenciamento de ativos, impressões e bilhetagem, para atender às necessidades do INSS em âmbito nacional, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+   "modalidade": "Pregão - Eletrônico",
+   "linhas": [
+    "hardware"
+   ],
+   "numero": "115",
+   "fimVigencia": "2026-12-30T10:00",
+   "diasRestantes": 0,
+   "valorEstimado": 6862428.48,
+   "qtdItens": 10,
+   "modulos": [
+    "ged",
+    "outsourcing",
+    "locacao",
+    "manutencao preventiva"
+   ],
+   "ader": 66,
+   "score": 82,
+   "suspeito": [],
+   "semPiso": false,
+   "valorConhecido": true,
+   "passaPiso": true,
+   "semValor": false,
+   "pncpUrl": "https://pncp.gov.br/app/editais/29979036000140/2026/198"
   },
   {
    "id": "67996852000151-2026-40",
@@ -550,7 +551,7 @@
    ],
    "numero": "00007326",
    "fimVigencia": "2026-12-31T08:00",
-   "diasRestantes": 2,
+   "diasRestantes": 1,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -583,7 +584,7 @@
    ],
    "numero": "66",
    "fimVigencia": "2027-01-26T10:00",
-   "diasRestantes": 28,
+   "diasRestantes": 27,
    "valorEstimado": 45294.8,
    "qtdItens": 2,
    "modulos": [
@@ -614,7 +615,7 @@
    ],
    "numero": "91",
    "fimVigencia": "2026-12-31T08:00",
-   "diasRestantes": 2,
+   "diasRestantes": 1,
    "valorEstimado": 13200,
    "qtdItens": 2,
    "modulos": [
@@ -634,34 +635,65 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/00394502000144/2026/18616"
   },
   {
-   "id": "29138302000102-2026-261",
-   "orgao": "MUNICIPIO DE ITAGUAI",
-   "municipio": "Itaguaí",
-   "uf": "RJ",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO INTEGRADA DE SOLUÇÂO EDUCACIONAL DE FABRICAÇÃO DIGITAL E PROTOTIPAGEM TRIDIMENSIONAL, COMPOSTA POR IMPRESSORAS 3D, INSTALAÇÃO, CONFIGURAÇÃO, TESTES OPERACIONAIS, TREINAMENTO INICIAL, SUPORTE TÉCNICO REMOTO E PRESENCIAL, MANUTENÇÃO PREVENTIVA E CORRETIVA, REPOSIÇÃO DE BICOS DE IMPRESSÃO, PEÇAS E COMPONENTES, RESERVA TÉCNICA INTEGRADA, ACOMPANHAMENTO OPERACIONAL, GARANTIA DE DISPONIBILIDADE E FORNECIMENTO DE CONSUMÍVEIS, DESTINADA AO ATENDIMENTO DA",
+   "id": "14674337000199-2026-83",
+   "orgao": "BAHIA ASSEMBLEIA LEGISLATIVA",
+   "municipio": "Salvador",
+   "uf": "BA",
+   "objeto": "Contratação de empresa especializada na prestação de serviço de outsourcing de\r\nmicrocomputadores, sob demanda, incluindo instalação, configuração, migração de dados,\r\ngestão de imagens, garantia e assistência técnica on-site, técnico residente, central de\r\nserviços e portal de gestão.",
    "modalidade": "Pregão - Eletrônico",
    "linhas": [
     "hardware"
    ],
-   "numero": "084",
-   "fimVigencia": "2026-12-29T09:59",
+   "numero": "040",
+   "fimVigencia": "2027-01-13T13:30",
+   "diasRestantes": 15,
+   "valorEstimado": 7227504,
+   "qtdItens": 2,
+   "modulos": [
+    "outsourcing",
+    "microcomputador",
+    "computador",
+    "assistencia tecnica",
+    "instalacao"
+   ],
+   "ader": 65,
+   "score": 71,
+   "suspeito": [],
+   "semPiso": false,
+   "valorConhecido": true,
+   "passaPiso": true,
+   "semValor": false,
+   "pncpUrl": "https://pncp.gov.br/app/editais/14674337000199/2026/83"
+  },
+  {
+   "id": "31505068000156-2026-34",
+   "orgao": "CAMARA MUNICIPAL DE QUISSAMA",
+   "municipio": "Quissamã",
+   "uf": "RJ",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada para fornecimento de link secundário de acesso à internet, com velocidade mínima de 300 Mbps, pelo período de 12 (doze) meses, destinado à redundância e contingência do link principal de Internet da Câmara Municipal de Quissamã, mediante utilização de tecnologia de acesso distinta da atualmente empregada (priorizando-se a tecnologia via satélite), compreendendo instalação, configuração, ativação, disponibilização de equipamentos necessários em regime de locação/comodato, suporte técnico 24x7 e manutenção durante toda a vigência contratual, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+   "modalidade": "Pregão - Eletrônico",
+   "linhas": [
+    "hardware"
+   ],
+   "numero": "10",
+   "fimVigencia": "2026-12-30T08:59",
    "diasRestantes": 0,
-   "valorEstimado": 1411153.2,
-   "qtdItens": 3,
+   "valorEstimado": 20034.96,
+   "qtdItens": 1,
    "modulos": [
     "locacao",
-    "manutencao preventiva",
+    "comodato",
     "suporte tecnico",
     "instalacao"
    ],
-   "ader": 31,
-   "score": 71,
+   "ader": 37,
+   "score": 69,
    "suspeito": [],
    "semPiso": true,
    "valorConhecido": true,
    "passaPiso": true,
    "semValor": false,
-   "pncpUrl": "https://pncp.gov.br/app/editais/29138302000102/2026/261"
+   "pncpUrl": "https://pncp.gov.br/app/editais/31505068000156/2026/34"
   },
   {
    "id": "00394502000144-2026-18081",
@@ -675,7 +707,7 @@
    ],
    "numero": "164",
    "fimVigencia": "2027-01-12T09:00",
-   "diasRestantes": 14,
+   "diasRestantes": 13,
    "valorEstimado": 381480,
    "qtdItens": 1,
    "modulos": [
@@ -704,7 +736,7 @@
    ],
    "numero": "2",
    "fimVigencia": "2026-12-30T08:59",
-   "diasRestantes": 1,
+   "diasRestantes": 0,
    "valorEstimado": 13788,
    "qtdItens": 1,
    "modulos": [
@@ -724,37 +756,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/02624843000194/2026/5"
   },
   {
-   "id": "14674337000199-2026-83",
-   "orgao": "BAHIA ASSEMBLEIA LEGISLATIVA",
-   "municipio": "Salvador",
-   "uf": "BA",
-   "objeto": "Contratação de empresa especializada na prestação de serviço de outsourcing de\r\nmicrocomputadores, sob demanda, incluindo instalação, configuração, migração de dados,\r\ngestão de imagens, garantia e assistência técnica on-site, técnico residente, central de\r\nserviços e portal de gestão.",
-   "modalidade": "Pregão - Eletrônico",
-   "linhas": [
-    "hardware"
-   ],
-   "numero": "040",
-   "fimVigencia": "2027-01-13T13:30",
-   "diasRestantes": 16,
-   "valorEstimado": 7227504,
-   "qtdItens": 2,
-   "modulos": [
-    "outsourcing",
-    "microcomputador",
-    "computador",
-    "assistencia tecnica",
-    "instalacao"
-   ],
-   "ader": 65,
-   "score": 65,
-   "suspeito": [],
-   "semPiso": false,
-   "valorConhecido": true,
-   "passaPiso": true,
-   "semValor": false,
-   "pncpUrl": "https://pncp.gov.br/app/editais/14674337000199/2026/83"
-  },
-  {
    "id": "12261228000114-2026-73",
    "orgao": "MUNICIPIO DE SAO JOSE DA TAPERA",
    "municipio": "São José da Tapera",
@@ -767,7 +768,7 @@
    ],
    "numero": "10.022",
    "fimVigencia": "2027-01-14T10:00",
-   "diasRestantes": 16,
+   "diasRestantes": 15,
    "valorEstimado": 2526098.4,
    "qtdItens": 5,
    "modulos": [
@@ -779,44 +780,13 @@
     "prestacao de servicos"
    ],
    "ader": 57,
-   "score": 60,
+   "score": 66,
    "suspeito": [],
    "semPiso": false,
    "valorConhecido": true,
    "passaPiso": true,
    "semValor": false,
    "pncpUrl": "https://pncp.gov.br/app/editais/12261228000114/2026/73"
-  },
-  {
-   "id": "00394460000141-2027-11",
-   "orgao": "MINISTERIO DA FAZENDA",
-   "municipio": "Belém",
-   "uf": "PA",
-   "objeto": "Prestação de serviços de Outsourcing de impressão, cópia e digitalização na modalidade franquia mensal de páginas mais excedente, com disponibilização de equipamentos novos de primeiro uso, suporte técnico, manutenção preventiva/corretiva, peças, todos os suprimentos e insumos essenciais à prestação dos serviços, inclusive papel em tamanho A4 e A3, além de sistema de software especializado no gerenciamento dos serviços de impressão e cópia, pelo prazo de 60 (sessenta) meses.",
-   "modalidade": "Pregão - Eletrônico",
-   "linhas": [
-    "ged"
-   ],
-   "numero": "1",
-   "fimVigencia": "2026-12-29T10:00",
-   "diasRestantes": 0,
-   "valorEstimado": 0,
-   "qtdItens": 1,
-   "modulos": [
-    "digitalizacao",
-    "outsourcing",
-    "manutencao preventiva",
-    "suporte tecnico",
-    "prestacao de servicos"
-   ],
-   "ader": 60,
-   "score": 60,
-   "suspeito": [],
-   "semPiso": false,
-   "valorConhecido": false,
-   "passaPiso": false,
-   "semValor": true,
-   "pncpUrl": "https://pncp.gov.br/app/editais/00394460000141/2027/11"
   },
   {
    "id": "07598618000144-2026-102",
@@ -830,7 +800,7 @@
    ],
    "numero": "0911.01DIV",
    "fimVigencia": "2027-09-18T08:05:45",
-   "diasRestantes": 263,
+   "diasRestantes": 262,
    "valorEstimado": 0,
    "qtdItens": 6,
    "modulos": [
@@ -867,7 +837,7 @@
    ],
    "numero": "117",
    "fimVigencia": "2027-01-20T09:00:12",
-   "diasRestantes": 22,
+   "diasRestantes": 21,
    "valorEstimado": 6070575,
    "qtdItens": 1,
    "modulos": [
@@ -896,7 +866,7 @@
    ],
    "numero": null,
    "fimVigencia": "2027-01-19T08:29:59",
-   "diasRestantes": 21,
+   "diasRestantes": 20,
    "valorEstimado": 5136889.24,
    "qtdItens": 10,
    "modulos": [
@@ -927,7 +897,7 @@
    ],
    "numero": "2",
    "fimVigencia": "2027-01-04T09:00",
-   "diasRestantes": 6,
+   "diasRestantes": 5,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -958,7 +928,7 @@
    ],
    "numero": "14294",
    "fimVigencia": "2027-01-15T08:30",
-   "diasRestantes": 17,
+   "diasRestantes": 16,
    "valorEstimado": 5998800,
    "qtdItens": 1,
    "modulos": [
@@ -987,7 +957,7 @@
    ],
    "numero": null,
    "fimVigencia": "2027-01-04T08:59",
-   "diasRestantes": 6,
+   "diasRestantes": 5,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1018,7 +988,7 @@
    ],
    "numero": "8",
    "fimVigencia": "2027-01-14T09:00",
-   "diasRestantes": 16,
+   "diasRestantes": 15,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -1028,7 +998,7 @@
     "prestacao de servicos"
    ],
    "ader": 62,
-   "score": 45,
+   "score": 51,
    "suspeito": [],
    "semPiso": false,
    "valorConhecido": false,
@@ -1049,7 +1019,7 @@
    ],
    "numero": "0106",
    "fimVigencia": "2027-01-07T10:00",
-   "diasRestantes": 9,
+   "diasRestantes": 8,
    "valorEstimado": 0,
    "qtdItens": 3,
    "modulos": [
@@ -1082,7 +1052,7 @@
    ],
    "numero": "000016",
    "fimVigencia": "2027-07-22T12:59",
-   "diasRestantes": 206,
+   "diasRestantes": 205,
    "valorEstimado": 6901883.52,
    "qtdItens": 8,
    "modulos": [
@@ -1112,7 +1082,7 @@
    ],
    "numero": null,
    "fimVigencia": "2027-01-20T08:59",
-   "diasRestantes": 22,
+   "diasRestantes": 21,
    "valorEstimado": 0,
    "qtdItens": 3,
    "modulos": [
@@ -1138,11 +1108,12 @@
    "objeto": "Contratação de pessoa jurídica especializada na área de informática para prestação de serviços de implantação, instalação, conversão, testes, treinamentos, locação, manutenção e suporte técnico de programas de computador (softwares), com alterações legais, corretivas e evolutivas nos mesmos, cópias de segurança do servidor e manutenção e publicação de informações no portal da transparência do Consórcio.",
    "modalidade": "Pregão - Eletrônico",
    "linhas": [
-    "hardware"
+    "hardware",
+    "ged"
    ],
    "numero": "20",
    "fimVigencia": "2027-01-06T08:59",
-   "diasRestantes": 8,
+   "diasRestantes": 7,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1154,7 +1125,7 @@
     "prestacao de servicos"
    ],
    "ader": 31,
-   "score": 35,
+   "score": 41,
    "suspeito": [],
    "semPiso": false,
    "valorConhecido": false,
@@ -1170,11 +1141,12 @@
    "objeto": "[Portal de Compras Públicas] - Contratação de pessoa jurídica especializada na área de informática para prestação de serviços de implantação, instalação, conversão, testes, treinamentos, locação, manutenção e suporte técnico de programas de computador (softwares), com alterações legais, corretivas e evolutivas nos mesmos, cópias de segurança do servidor e manutenção e publicação de informações no portal da transparência do Consórcio.",
    "modalidade": "Pregão - Eletrônico",
    "linhas": [
-    "hardware"
+    "hardware",
+    "ged"
    ],
    "numero": "20",
    "fimVigencia": "2027-01-06T08:59",
-   "diasRestantes": 8,
+   "diasRestantes": 7,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1186,13 +1158,71 @@
     "prestacao de servicos"
    ],
    "ader": 31,
-   "score": 35,
+   "score": 41,
    "suspeito": [],
    "semPiso": false,
    "valorConhecido": false,
    "passaPiso": false,
    "semValor": true,
    "pncpUrl": "https://pncp.gov.br/app/editais/15344304000143/2026/48"
+  },
+  {
+   "id": "00000000000191-2026-199",
+   "orgao": "BANCO DO BRASIL SA",
+   "municipio": "Brasília",
+   "uf": "DF",
+   "objeto": "Locação de Equipamentos Eletroeletrônicos, compreendendo Painéis de Led e demais Equipamentos Associados, com Instalação, Assistência Técnica e Manutenção Preventiva e Corretiva, Inclusive Peças, poara o Ponto BB Belém/PA",
+   "modalidade": "Pregão - Eletrônico",
+   "linhas": [
+    "hardware"
+   ],
+   "numero": "2026-02062",
+   "fimVigencia": "2027-01-05T09:00",
+   "diasRestantes": 6,
+   "valorEstimado": 0,
+   "qtdItens": 6,
+   "modulos": [
+    "locacao",
+    "assistencia tecnica",
+    "manutencao preventiva",
+    "instalacao"
+   ],
+   "ader": 31,
+   "score": 41,
+   "suspeito": [],
+   "semPiso": false,
+   "valorConhecido": false,
+   "passaPiso": false,
+   "semValor": true,
+   "pncpUrl": "https://pncp.gov.br/app/editais/00000000000191/2026/199"
+  },
+  {
+   "id": "14105704000133-2026-58",
+   "orgao": "MUNICIPIO DE BRUMADO",
+   "municipio": "Brumado",
+   "uf": "BA",
+   "objeto": "Credenciamento de empresa(s) especializada(s) na prestação de serviços técnicos de captação de recursos, elaboração de projetos culturais e gestão documental junto a órgãos da administração pública federal e estadual, visando ao fomento, fortalecimento e desenvolvimento das políticas públicas culturais do Município de Brumado/BA. ",
+   "modalidade": "Credenciamento",
+   "linhas": [
+    "ged"
+   ],
+   "numero": "006",
+   "fimVigencia": "2027-04-28T00:00",
+   "diasRestantes": 119,
+   "valorEstimado": null,
+   "qtdItens": 1,
+   "modulos": [
+    "gestao documental",
+    "prestacao de servicos"
+   ],
+   "ader": 30,
+   "score": 23,
+   "suspeito": [],
+   "semPiso": false,
+   "valorConhecido": false,
+   "passaPiso": false,
+   "semValor": true,
+   "pncpUrl": "https://pncp.gov.br/app/editais/14105704000133/2026/58"
   }
  ]
 }
