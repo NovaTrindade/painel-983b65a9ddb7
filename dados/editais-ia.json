@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-31T05:51:02.800Z",
- "referencia": "2026-12-31",
+ "gerado": "2027-01-01T05:35:56.859Z",
+ "referencia": "2027-01-01",
  "empresa": "IA Tecnologia",
  "criterioVersao": 1,
  "regraValor": {
@@ -10,30 +10,30 @@
   "pisoDemaisUFs": 2000000
  },
  "execucao": {
-  "universoAberto": 1645,
-  "excluidosPorPalavraChave": 759,
-  "excluidosQueSeriamCandidatos": 36,
+  "universoAberto": 1652,
+  "excluidosPorPalavraChave": 762,
+  "excluidosQueSeriamCandidatos": 38,
   "custoPorTermo": {
-   "aquisicao": 33,
+   "aquisicao": 35,
    "fornecimento": 3
   },
   "termosExcluidos": [
    "aquisicao",
    "fornecimento"
   ],
-  "descartadosPorAderencia": 815,
-  "candidatos": 71,
-  "itensObtidos": 71,
+  "descartadosPorAderencia": 817,
+  "candidatos": 73,
+  "itensObtidos": 73,
   "itensFalhou": 0,
   "itensNaoTentados": 0,
-  "foraPorValor": 47,
-  "semValorPublicado": 11,
+  "foraPorValor": 50,
+  "semValorPublicado": 10,
   "consultas": [
    {
     "consulta": "notebook",
     "linha": "hardware",
-    "total": 254,
-    "novos": 254,
+    "total": 255,
+    "novos": 255,
     "paginasOk": 6,
     "paginasFalhas": 0,
     "parcial": false,
@@ -66,7 +66,7 @@
     "consulta": "desktop",
     "linha": "hardware",
     "total": 111,
-    "novos": 44,
+    "novos": 41,
     "paginasOk": 3,
     "paginasFalhas": 0,
     "parcial": false,
@@ -76,8 +76,8 @@
    {
     "consulta": "computador",
     "linha": "hardware",
-    "total": 488,
-    "novos": 315,
+    "total": 482,
+    "novos": 309,
     "paginasOk": 10,
     "paginasFalhas": 0,
     "parcial": false,
@@ -87,8 +87,8 @@
    {
     "consulta": "microcomputador",
     "linha": "hardware",
-    "total": 113,
-    "novos": 34,
+    "total": 114,
+    "novos": 33,
     "paginasOk": 3,
     "paginasFalhas": 0,
     "parcial": false,
@@ -98,8 +98,8 @@
    {
     "consulta": "estacao trabalho",
     "linha": "hardware",
-    "total": 92,
-    "novos": 53,
+    "total": 90,
+    "novos": 51,
     "paginasOk": 2,
     "paginasFalhas": 0,
     "parcial": false,
@@ -109,7 +109,7 @@
    {
     "consulta": "estacoes trabalho",
     "linha": "hardware",
-    "total": 26,
+    "total": 25,
     "novos": 6,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -132,10 +132,10 @@
     "consulta": "tablets",
     "linha": "hardware",
     "total": 50,
-    "novos": 0,
-    "paginasOk": 1,
-    "paginasFalhas": 2,
-    "parcial": true,
+    "novos": 13,
+    "paginasOk": 2,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
@@ -153,7 +153,7 @@
    {
     "consulta": "locacao computador",
     "linha": "hardware",
-    "total": 86,
+    "total": 87,
     "novos": 0,
     "paginasOk": 2,
     "paginasFalhas": 0,
@@ -175,22 +175,22 @@
    {
     "consulta": "locacao equipamentos",
     "linha": "hardware",
-    "total": 647,
-    "novos": 519,
-    "paginasOk": 12,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "total": 628,
+    "novos": 544,
+    "paginasOk": 13,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "ged",
     "linha": "ged",
-    "total": 22,
-    "novos": 0,
+    "total": 21,
+    "novos": 14,
     "paginasOk": 1,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
@@ -198,7 +198,7 @@
     "consulta": "digitalizacao",
     "linha": "ged",
     "total": 170,
-    "novos": 74,
+    "novos": 65,
     "paginasOk": 4,
     "paginasFalhas": 0,
     "parcial": false,
@@ -219,7 +219,7 @@
    {
     "consulta": "gestao documental",
     "linha": "ged",
-    "total": 28,
+    "total": 26,
     "novos": 14,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -230,22 +230,22 @@
    {
     "consulta": "gestao documentos",
     "linha": "ged",
-    "total": 159,
-    "novos": 97,
+    "total": 153,
+    "novos": 89,
     "paginasOk": 4,
-    "paginasFalhas": 1,
-    "parcial": true,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
    {
     "consulta": "indexacao documentos",
     "linha": "ged",
-    "total": 16,
-    "novos": 0,
+    "total": 15,
+    "novos": 4,
     "paginasOk": 1,
-    "paginasFalhas": 2,
-    "parcial": true,
+    "paginasFalhas": 0,
+    "parcial": false,
     "desistiu": false,
     "erro": null
    },
@@ -274,7 +274,7 @@
    {
     "consulta": "tratamento arquivistico",
     "linha": "ged",
-    "total": 5,
+    "total": 4,
     "novos": 0,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -285,11 +285,11 @@
    {
     "consulta": "guarda documentos",
     "linha": "ged",
-    "total": 89,
-    "novos": 37,
-    "paginasOk": 2,
-    "paginasFalhas": 0,
-    "parcial": false,
+    "total": 92,
+    "novos": 16,
+    "paginasOk": 1,
+    "paginasFalhas": 1,
+    "parcial": true,
     "desistiu": false,
     "erro": null
    },
@@ -340,7 +340,7 @@
    {
     "consulta": "btus [RJ]",
     "linha": "climatizacao",
-    "total": 5,
+    "total": 6,
     "novos": 0,
     "paginasOk": 1,
     "paginasFalhas": 0,
@@ -350,28 +350,28 @@
    }
   ],
   "consultasFalhas": 0,
-  "consultasParciais": 5,
-  "paginasPerdidas": 7,
+  "consultasParciais": 1,
+  "paginasPerdidas": 1,
   "consultasQueDesistiram": 0,
   "buscaInterrompidaPorTempo": false,
-  "minutosBusca": 19.3
+  "minutosBusca": 13.7
  },
  "resumo": {
-  "total": 24,
+  "total": 23,
   "prioridade": 5,
   "avaliar": 7,
   "triar": 1,
-  "semValor": 11,
-  "rj": 3,
-  "urgentes7d": 10,
-  "valorTotal": 140707748.6,
-  "valorRJ": 439974.8,
-  "valorUrgentes": 32919841.2,
+  "semValor": 10,
+  "rj": 2,
+  "urgentes7d": 8,
+  "valorTotal": 145831437.84,
+  "valorRJ": 426774.8,
+  "valorUrgentes": 32906641.2,
   "suspeitos": 0,
   "porLinha": {
-   "hardware": 15,
-   "ged": 14,
-   "climatizacao": 2
+   "hardware": 16,
+   "ged": 13,
+   "climatizacao": 1
   }
  },
  "editais": [
@@ -387,7 +387,7 @@
    ],
    "numero": null,
    "fimVigencia": "2027-01-06T09:00",
-   "diasRestantes": 6,
+   "diasRestantes": 5,
    "valorEstimado": 16453320.6,
    "qtdItens": 8,
    "modulos": [
@@ -419,7 +419,7 @@
    ],
    "numero": "119",
    "fimVigencia": "2027-01-11T09:00",
-   "diasRestantes": 11,
+   "diasRestantes": 10,
    "valorEstimado": 3472285.6,
    "qtdItens": 10,
    "modulos": [
@@ -455,7 +455,7 @@
    ],
    "numero": "120",
    "fimVigencia": "2027-01-11T09:00",
-   "diasRestantes": 11,
+   "diasRestantes": 10,
    "valorEstimado": 3472285.6,
    "qtdItens": 10,
    "modulos": [
@@ -490,7 +490,7 @@
    ],
    "numero": "2",
    "fimVigencia": "2027-01-06T09:00",
-   "diasRestantes": 6,
+   "diasRestantes": 5,
    "valorEstimado": 16453320.6,
    "qtdItens": 8,
    "modulos": [
@@ -510,39 +510,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/76105535000199/2027/1"
   },
   {
-   "id": "67996852000151-2026-40",
-   "orgao": "CONSORCIO NACIONAL DE INTEGRACAO FEDERATIVA - CNIF",
-   "municipio": "Brasília",
-   "uf": "DF",
-   "objeto": "Registro de preços para futura e eventual contratação de empresa especializada na execução de solução integrada de gestão documental, tratamento arquivístico, digitalização, indexação, gestão de acervo digital e Gestão Eletrônica de Documentos (GED), conforme as condições e especificações do Termo de Referência, para atendimento às demandas do Consórcio Nacional de Integração Federativa - CNIF e de seus entes filiados, pelo período de 12 (doze) meses.",
-   "modalidade": "Pregão - Eletrônico",
-   "linhas": [
-    "ged"
-   ],
-   "numero": "00007326",
-   "fimVigencia": "2026-12-31T08:00",
-   "diasRestantes": 0,
-   "valorEstimado": 0,
-   "qtdItens": 1,
-   "modulos": [
-    "tratamento arquivistico",
-    "gestao documental",
-    "ged",
-    "digitalizacao",
-    "indexacao",
-    "arquivistic",
-    "acervo"
-   ],
-   "ader": 100,
-   "score": 80,
-   "suspeito": [],
-   "semPiso": false,
-   "valorConhecido": false,
-   "passaPiso": false,
-   "semValor": true,
-   "pncpUrl": "https://pncp.gov.br/app/editais/67996852000151/2026/40"
-  },
-  {
    "id": "27149095000166-2026-55",
    "orgao": "CONSELHO REGIONAL DE ENFERMAGEM DO RIO DE JANEIRO",
    "municipio": "Rio de Janeiro",
@@ -554,7 +521,7 @@
    ],
    "numero": "66",
    "fimVigencia": "2027-01-26T10:00",
-   "diasRestantes": 26,
+   "diasRestantes": 25,
    "valorEstimado": 45294.8,
    "qtdItens": 2,
    "modulos": [
@@ -574,37 +541,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/27149095000166/2026/55"
   },
   {
-   "id": "00394502000144-2026-18616",
-   "orgao": "COMANDO DA MARINHA",
-   "municipio": "Niterói",
-   "uf": "RJ",
-   "objeto": "A realização do serviço corrobora na Desinstalação/instalação, limpeza e transporte de equipamento de ar-condicionado split com condensador em distância aproximada de 15,0 metros (ou áreas sobre lajes, telhados e coberturas). Aparelhos de Ar Condicionado: CAPACIDADE REFRIGERAÇÃO: 24.000 BTU e 36.000 Btu/H BTU",
-   "modalidade": "Dispensa",
-   "linhas": [
-    "climatizacao"
-   ],
-   "numero": "91",
-   "fimVigencia": "2026-12-31T08:00",
-   "diasRestantes": 0,
-   "valorEstimado": 13200,
-   "qtdItens": 2,
-   "modulos": [
-    "ar condicionado",
-    "ar-condicionado",
-    "refrigeracao",
-    "split",
-    "instalacao"
-   ],
-   "ader": 46,
-   "score": 71,
-   "suspeito": [],
-   "semPiso": true,
-   "valorConhecido": true,
-   "passaPiso": true,
-   "semValor": false,
-   "pncpUrl": "https://pncp.gov.br/app/editais/00394502000144/2026/18616"
-  },
-  {
    "id": "14674337000199-2026-83",
    "orgao": "BAHIA ASSEMBLEIA LEGISLATIVA",
    "municipio": "Salvador",
@@ -616,7 +552,7 @@
    ],
    "numero": "040",
    "fimVigencia": "2027-01-13T13:30",
-   "diasRestantes": 14,
+   "diasRestantes": 13,
    "valorEstimado": 7227504,
    "qtdItens": 2,
    "modulos": [
@@ -647,7 +583,7 @@
    ],
    "numero": "164",
    "fimVigencia": "2027-01-12T09:00",
-   "diasRestantes": 12,
+   "diasRestantes": 11,
    "valorEstimado": 381480,
    "qtdItens": 1,
    "modulos": [
@@ -677,7 +613,7 @@
    ],
    "numero": "10.022",
    "fimVigencia": "2027-01-14T10:00",
-   "diasRestantes": 14,
+   "diasRestantes": 13,
    "valorEstimado": 2526098.4,
    "qtdItens": 5,
    "modulos": [
@@ -709,7 +645,7 @@
    ],
    "numero": "6",
    "fimVigencia": "2027-01-18T11:00",
-   "diasRestantes": 18,
+   "diasRestantes": 17,
    "valorEstimado": 71691700.48,
    "qtdItens": 1,
    "modulos": [
@@ -739,7 +675,7 @@
    ],
    "numero": "14294",
    "fimVigencia": "2027-01-15T08:30",
-   "diasRestantes": 15,
+   "diasRestantes": 14,
    "valorEstimado": 5998800,
    "qtdItens": 1,
    "modulos": [
@@ -757,6 +693,37 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/46588950000180/2026/1131"
   },
   {
+   "id": "87990800000185-2027-2",
+   "orgao": "MUNICIPIO DE CACHOEIRINHA",
+   "municipio": "Cachoeirinha",
+   "uf": "RS",
+   "objeto": "Registro de preços para contratação de pessoa jurídica especializada na prestação de serviços continuados de outsourcing de impressão, cópia e digitalização, compreendendo a disponibilização de equipamentos multifuncionais e scanners de rede, fornecimento de papel e demais suprimentos e insumos, manutenção preventiva e corretiva, suporte técnico e solução de gerenciamento e bilhetagem, pelo período de 12 meses, conforme edital e anexos.",
+   "modalidade": "Pregão - Eletrônico",
+   "linhas": [
+    "ged"
+   ],
+   "numero": "2",
+   "fimVigencia": "2027-01-04T09:00",
+   "diasRestantes": 3,
+   "valorEstimado": 0,
+   "qtdItens": 10,
+   "modulos": [
+    "digitalizacao",
+    "outsourcing",
+    "manutencao preventiva",
+    "suporte tecnico",
+    "prestacao de servicos"
+   ],
+   "ader": 60,
+   "score": 60,
+   "suspeito": [],
+   "semPiso": false,
+   "valorConhecido": false,
+   "passaPiso": false,
+   "semValor": true,
+   "pncpUrl": "https://pncp.gov.br/app/editais/87990800000185/2027/2"
+  },
+  {
    "id": "07598618000144-2026-102",
    "orgao": "MUNICIPIO DE COREAU",
    "municipio": "Coreaú",
@@ -768,7 +735,7 @@
    ],
    "numero": "0911.01DIV",
    "fimVigencia": "2027-09-18T08:05:45",
-   "diasRestantes": 261,
+   "diasRestantes": 260,
    "valorEstimado": 0,
    "qtdItens": 6,
    "modulos": [
@@ -805,7 +772,7 @@
    ],
    "numero": "117",
    "fimVigencia": "2027-01-20T09:00:12",
-   "diasRestantes": 20,
+   "diasRestantes": 19,
    "valorEstimado": 6070575,
    "qtdItens": 1,
    "modulos": [
@@ -823,37 +790,6 @@
    "pncpUrl": "https://pncp.gov.br/app/editais/18715599000105/2025/756"
   },
   {
-   "id": "87990800000185-2027-2",
-   "orgao": "MUNICIPIO DE CACHOEIRINHA",
-   "municipio": "Cachoeirinha",
-   "uf": "RS",
-   "objeto": "Registro de preços para contratação de pessoa jurídica especializada na prestação de serviços continuados de outsourcing de impressão, cópia e digitalização, compreendendo a disponibilização de equipamentos multifuncionais e scanners de rede, fornecimento de papel e demais suprimentos e insumos, manutenção preventiva e corretiva, suporte técnico e solução de gerenciamento e bilhetagem, pelo período de 12 meses, conforme edital e anexos.",
-   "modalidade": "Pregão - Eletrônico",
-   "linhas": [
-    "ged"
-   ],
-   "numero": "2",
-   "fimVigencia": "2027-01-04T09:00",
-   "diasRestantes": 4,
-   "valorEstimado": 0,
-   "qtdItens": 10,
-   "modulos": [
-    "digitalizacao",
-    "outsourcing",
-    "manutencao preventiva",
-    "suporte tecnico",
-    "prestacao de servicos"
-   ],
-   "ader": 60,
-   "score": 56,
-   "suspeito": [],
-   "semPiso": false,
-   "valorConhecido": false,
-   "passaPiso": false,
-   "semValor": true,
-   "pncpUrl": "https://pncp.gov.br/app/editais/87990800000185/2027/2"
-  },
-  {
    "id": "87990800000185-2026-424",
    "orgao": "MUNICIPIO DE CACHOEIRINHA",
    "municipio": "Cachoeirinha",
@@ -865,7 +801,7 @@
    ],
    "numero": null,
    "fimVigencia": "2027-01-04T08:59",
-   "diasRestantes": 4,
+   "diasRestantes": 3,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -875,13 +811,44 @@
     "prestacao de servicos"
    ],
    "ader": 54,
-   "score": 53,
+   "score": 57,
    "suspeito": [],
    "semPiso": false,
    "valorConhecido": false,
    "passaPiso": false,
    "semValor": true,
    "pncpUrl": "https://pncp.gov.br/app/editais/87990800000185/2026/424"
+  },
+  {
+   "id": "12092636000190-2026-124",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE",
+   "municipio": "Palhoça",
+   "uf": "SC",
+   "objeto": "Contratação de empresa especializada para a prestação de serviços de informática, para fornecimento de sistema informatizado sob forma de licença, incluindo serviços de implantação, treinamento, suporte técnico especializado, bem como o fornecimento de 253 (duzentos e cinquenta e três) equipamentos tablets em regime comodato destinados à utilização dos aplicativos vinculados à solução tecnológica, conforme especificações do Termo de Referência.",
+   "modalidade": "Pregão - Eletrônico",
+   "linhas": [
+    "hardware"
+   ],
+   "numero": null,
+   "fimVigencia": "2027-01-19T08:29:59",
+   "diasRestantes": 18,
+   "valorEstimado": 5136889.24,
+   "qtdItens": 10,
+   "modulos": [
+    "tablet",
+    "comodato",
+    "informatica",
+    "suporte tecnico",
+    "prestacao de servicos"
+   ],
+   "ader": 48,
+   "score": 55,
+   "suspeito": [],
+   "semPiso": false,
+   "valorConhecido": true,
+   "passaPiso": true,
+   "semValor": false,
+   "pncpUrl": "https://pncp.gov.br/app/editais/12092636000190/2026/124"
   },
   {
    "id": "62577929000135-2026-53",
@@ -896,7 +863,7 @@
    ],
    "numero": "8",
    "fimVigencia": "2027-01-14T09:00",
-   "diasRestantes": 14,
+   "diasRestantes": 13,
    "valorEstimado": 0,
    "qtdItens": 1,
    "modulos": [
@@ -927,7 +894,7 @@
    ],
    "numero": "0106",
    "fimVigencia": "2027-01-07T10:00",
-   "diasRestantes": 7,
+   "diasRestantes": 6,
    "valorEstimado": 0,
    "qtdItens": 3,
    "modulos": [
@@ -960,7 +927,7 @@
    ],
    "numero": null,
    "fimVigencia": "2027-01-20T08:59",
-   "diasRestantes": 20,
+   "diasRestantes": 19,
    "valorEstimado": 0,
    "qtdItens": 3,
    "modulos": [
@@ -991,7 +958,7 @@
    ],
    "numero": "20",
    "fimVigencia": "2027-01-06T08:59",
-   "diasRestantes": 6,
+   "diasRestantes": 5,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1024,7 +991,7 @@
    ],
    "numero": "20",
    "fimVigencia": "2027-01-06T08:59",
-   "diasRestantes": 6,
+   "diasRestantes": 5,
    "valorEstimado": 0,
    "qtdItens": 10,
    "modulos": [
@@ -1056,7 +1023,7 @@
    ],
    "numero": "2026-02062",
    "fimVigencia": "2027-01-05T09:00",
-   "diasRestantes": 5,
+   "diasRestantes": 4,
    "valorEstimado": 0,
    "qtdItens": 6,
    "modulos": [
@@ -1086,7 +1053,7 @@
    ],
    "numero": "000016",
    "fimVigencia": "2027-07-22T12:59",
-   "diasRestantes": 204,
+   "diasRestantes": 203,
    "valorEstimado": 6901883.52,
    "qtdItens": 8,
    "modulos": [
@@ -1116,7 +1083,7 @@
    ],
    "numero": "006",
    "fimVigencia": "2027-04-28T00:00",
-   "diasRestantes": 118,
+   "diasRestantes": 117,
    "valorEstimado": null,
    "qtdItens": 1,
    "modulos": [
